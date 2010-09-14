@@ -1,0 +1,41 @@
+h1. Feed Management
+* includes moderation
+* UI forms structure
+* Upload content
+
+h1. Browse Content
+* split view
+* wall view
+* detail view
+
+h1. Screen Backend
+* simplistic display of content/templates
+* weighting / scheduling
+
+h1. API
+
+h1. Notifications 
+
+h1. Easy Content Creator
+
+h1. Authentication
+* Users
+* Groups
+
+h1. _Plugins_
+
+h2. Dynamic Content
+
+h2. Hardware Management
+*  Power Controls
+* Firmware Upgrades
+
+h2. EMS
+
+h1. Statistics
+
+h1. Frontend JS
+* Plugin Support
+
+h1. Configuration / Installation / Documentation
+* VMWare Image

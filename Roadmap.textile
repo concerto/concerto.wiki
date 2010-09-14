@@ -1,5 +1,7 @@
 h1. First Milestones (MS)
 
+p. This is the start to our Concerto 2 roadmap. We are organizing the roadmap into milestones (MS) based on types of functionality. This roadmap begins this week. We hope that each milestone will take no more than a couple weeks.
+
 h2. MS1: Feed Management
 * Includes moderation
 * UI forms structure

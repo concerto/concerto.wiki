@@ -1,41 +1,36 @@
-h1. Feed Management
-* includes moderation
+h1. First Milestones (MS)
+
+h2. MS1: Feed Management
+* Includes moderation
 * UI forms structure
 * Upload content
 
-h1. Browse Content
-* split view
-* wall view
-* detail view
+h2. MS2: Browse Content
+* Split-View Interface
+* Wall View
+* Detail View
 
-h1. Screen Backend
-* simplistic display of content/templates
-* weighting / scheduling
+h2. MS3: Screen Backend
+* Simplistic display of content/templates
+* Weighting / scheduling
 
-h1. API
-
-h1. Notifications 
-
-h1. Easy Content Creator
-
-h1. Authentication
+h2. MS4: Authentication
 * Users
 * Groups
 
-h1. _Plugins_
+h1. Other Odds and Ends
 
-h2. Dynamic Content
+p. In addition, there are other parts of Concerto 2 that we’ll put on the big board right now without any great sense of organization. These will enter into our roadmap as additional milestones once the four above are completed. In no particular order, they are:
 
-h2. Hardware Management
-*  Power Controls
-* Firmware Upgrades
+* Plugins Architecture
+* API
+* Notifications and Alerts
+* Easy Content Creator
+* Dynamic Content
+* Hardware Management (Power Controls and Firmware Upgrades)
+* EMS
+* Statistics
+* Frontend JS (Plugin Support)
+* Configuration / Installation / Documentation (VMWare Image)
 
-h2. EMS
-
-h1. Statistics
-
-h1. Frontend JS
-* Plugin Support
-
-h1. Configuration / Installation / Documentation
-* VMWare Image
+p. As we get deeper into development, we’ll be talking about other fun things, which may include things like video support. Please continue to give us comments at our "forum":http://groups.google.com/group/concerto-digital-signage and via email at concerto@union.rpi.edu.

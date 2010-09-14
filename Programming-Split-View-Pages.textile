@@ -1,0 +1,16 @@
+Split view format pages need to use the split view layout to include the left sidebar and the main right column area.  All pages share the same common header.  In your controller, this might look something like @render :layout => 'splitview'@ to force the use of this layout.
+
+To put content into a splitview page, you'll need to setup a @content_for :left_sidebar@ portion of your view.  The content stored in left_sidebar will be displayed on the left portion of the page, and the rest of your view will be displayed on the right side of the page.  In many instances it makes sense (and is probably a good DRY practice) to store the left_sidebar content in a partial somewhere so it can be used across all pages for the same controller, like we do for a feed index and show.
+
+For now, all of this code is designed _without_ javascript in mind, and should probably remain that way until we've got a pretty stable system; it would be much harder to debug things if the 500's are getting tossed away by jQuery instead of being shown in the browser.
+
+You could setup a view like this: (borrowed from "here":http://github.com/wtg/concerto/commit/ce5184f61c1f66db569e9816a7786f02bfcbcfdb)
+<pre>
+<code>
+<% content_for :left_sidebar do %>
+  This is the left menu.  Below is a list of feeds.
+  <%= render :partial => 'left_menu', :locals => { :feeds => @feeds } %>
+<% end %>
+Anything rendered here will go into the main right bar.
+</code>
+</pre>

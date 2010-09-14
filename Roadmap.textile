@@ -3,9 +3,10 @@ h1. First Milestones (MS)
 p. This is the start to our Concerto 2 roadmap. We are organizing the roadmap into milestones (MS) based on types of functionality. This roadmap begins this week. We hope that each milestone will take no more than a couple weeks.
 
 h2. MS1: Feed Management
-* Includes moderation
-* UI forms structure
-* Upload content
+* Feed Create / Edit Forms  - Develop application-wide UI forms structure that we can use universally
+* Content Uploading - Rough pass to support ticker, html, and files (images) content uploads.  We'll figure out how to view/render the content in MS2.
+* Content Moderation - Auto approve for feed owners (maybe wait for Auth on this?), otherwise enable duration to be overridden.
+* Feed Hierarchy - (dead simple plugin?, acts_as_tree, nested_set)  The key component is probably a feed selector, which might want to look like the hierarchical view we use in FS docs, which comes from a plugin with tons of overhead ATM.
 
 h2. MS2: Browse Content
 * Split-View Interface

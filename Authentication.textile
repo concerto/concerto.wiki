@@ -1,3 +1,7 @@
+"Authentication" is an important topic in Concerto 2 Development. This in-progress document is an attempt to figure out how to approach it.
+
+h1. Overview
+
 Many aspects of Concerto require authentication. In Concerto 2, authentication will come in three flavors:
 # User Authentication
 # Screen Authentication
@@ -16,7 +20,7 @@ h2. Requirements
 # Allow for easy switching of authentication methods - perhaps a gem and small configuration change.
 # Different methods need storage but will not affect database tables besides their own.
 
-h2. Implementation
+h2. Implementation (DRAFT)
 
 Each authentication method will be implemented as a separate class. The Users controller will manage login, logout, and registration. Lists of required authentication data will be provided by the specific authentication class. The class will also perform validation, and store credentials to its own table. There will be a 1:1 correspondence between authentication entries and users.
 

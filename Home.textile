@@ -1,1 +1,4 @@
-There is nothing to see here.  Move along.
+There is nothing to see here.  Move along...
+
+Unless you're a developer, in which case you might be looking to:
+* [[Render Content|Rendering Content]]

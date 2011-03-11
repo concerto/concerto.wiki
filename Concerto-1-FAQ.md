@@ -13,6 +13,7 @@ This is most likely caused by bad EDID data being returned by your monitor. If y
 
 ## How do I create the initial admin user?
 There are 2 ways to do this: edit the password for the default admin user, or add a new user and grant them access rights. For the latter the procedure is:
+
 1. use the "signup" link to create a new user (without admin rights)
 2. install phpmyadmin
 3. open the concerto database

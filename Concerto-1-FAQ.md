@@ -11,6 +11,8 @@ Check here for more info on this problem: http://www.mozilla.org/unix/dpi.html
 
 This is most likely caused by bad EDID data being returned by your monitor. If you experience this issue frequently, it may be worth reconsidering who you purchase your monitors from. The issue should be fixable by any of the methods described on the Mozilla site linked above, or by calling `xrandr` from `xtasks.pl`: `xrandr --dpi 100` or something similar.
 
+# Server / Admin Panel
+
 ## How do I create the initial admin user?
 There are 2 ways to do this: edit the password for the default admin user, or add a new user and grant them access rights. For the latter the procedure is:
 

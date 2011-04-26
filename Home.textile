@@ -1,5 +1,5 @@
 There is nothing to see here.  Move along...
 
-Oh, but the [[FAQ for Concerto1|Concerto-1-FAQ]] may be of interest.
+Looking for help with Concerto v1... [[https://github.com/concerto/concerto_v1/wiki/FAQ]] may be of interest.
 
 If you're looking to get involved in the development process, it might be worth reading the [[Getting Involved|Getting-Involved]] page.

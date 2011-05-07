@@ -23,8 +23,10 @@ In order to enhance those things at which Concerto really shined, and to address
 
 h3. Goals
 h4. Ease of installation and configuration. 
-*Background:* Concerto 1, being written in PHP, was not a particularly difficult application to install. But getting it running with users, feeds, and the like properly setup could be daunting, even for relatively experienced users.
+*Background:* 
+Concerto 1, being written in PHP, was not a particularly difficult application to install. But getting it running with users, feeds, and the like properly setup could be daunting, even for relatively experienced users.
 
 *Consequences:*
+
 
 h3. Strategic Omissions ("This behavior is by design")

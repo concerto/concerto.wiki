@@ -7,6 +7,8 @@ In the first version of Concerto, we sought to create a basic digital signage sy
 h3. It generally fulfilled the goals of:
 * Promoting distributed moderation and distribution of content (i.e. not your Cisco Digital Signage run by 1 or 2 admins)
 * Allowing anyone in the community of users to quickly and easily submit graphic/text content
+* Delivering graphical content to large televisions in rotation
+* Allowing screen owners to mix and match sources of content for their needs (screen-specific content)
 
 h3. and over time evolved to have some shortcomings, chief among them:
 * Difficulty in administering content from RSS feeds and other external sources
@@ -18,6 +20,8 @@ h3. Key among those omissions were:
 * Video support. This was not (and probably still isn't) an important feature for RPI. The situations in which many of the screens are deployed do not lend themselves to displaying more than a few seconds of video, if any at all. However, massive user demand for video has led many of us to view this no longer as a strategic omission, but one made for time and convenience in Concerto 1.
 
 * In-application Content creation. This is a hard one - and something that was neither a big user demand (graphical content on paper was already prevalent at RPI) nor something we could implement in some reasonable amount of time.
+
+* Timelines/Timed content. Some users have expressed an interest in being able to have content play at a specific time or order pieces of content. While providing for "weighting" of different sources of content, we saw no need to provide (and our front-end code was not equipped to provide) this sort of granular control over the play of content - primarily a characteristic of the application-based DS systems that push timelines to client systems.
 
 h2. Concerto 2
 
@@ -38,7 +42,7 @@ Concerto 1, being written in PHP, was not a particularly difficult application t
 
 *Consequences:*
 * Rails is considerably harder to install and configure than PHP
-* But bizarre error messages, occasionally convoluted webserver configuration, undocumented library requirements that change with each minor release, and a plethora of gem dependencies are all things that can be remedied if we're careful.
+* But bizarre error messages, occasionally convoluted webserver configuration, undocumented library requirements that change with each minor release, and a plethora of gem dependencies are largely things that can be remedied if we're careful.
 * By providing a seed file, bundling all needed plugins (frozen at a version that works), and maybe even an installation script, this process can be made pretty painless. 
 * MySQL is largely the standard for open-source web applications and is well-known to virtually all of our users. In considering other options for a database, we'll need to be careful not to violate the spirit of our goal of easy installation and configuration.
 

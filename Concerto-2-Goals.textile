@@ -37,8 +37,9 @@ h4. Ease of installation and configuration
 Concerto 1, being written in PHP, was not a particularly difficult application to install. But getting it running with users, feeds, and the like properly setup could be daunting, even for relatively experienced users. Concerto 2 should make installation and configuration easier for users.
 
 *Consequences:*
-This goal has to exist in the light of the architectural choices that we've already made (i.e. using a Rails-based stack instead of a PHP-based one). Concerto 2 will depend on many pieces of software being installed, the most prominent being Ruby on Rails and MySQL. Rails installation and configuration is certainly not for the faint of heart. Bizarre error messages, occasionally convoluted webserver configuration, undocumented library requirements that change with each minor release, and a plethora of gem dependencies are some of the challenges one might face in deploying Rails software.
-
-But this is by no means an excuse to make our software hard to install (see Gitorious' 9000-hour install "procedure"). By following best practices such as providing a seed file, bundling all needed plugins (frozen at a version that works), and maybe even an installation script, this process can be made pretty painless. We fail in this goal at our great peril.
+* Rails is considerably harder to install and configure than PHP
+* But bizarre error messages, occasionally convoluted webserver configuration, undocumented library requirements that change with each minor release, and a plethora of gem dependencies are all things that can be remedied if we're careful.
+* By providing a seed file, bundling all needed plugins (frozen at a version that works), and maybe even an installation script, this process can be made pretty painless. 
+* We fail in this goal at our peril.
 
 h3. Strategic Omissions ("This behavior is by design")

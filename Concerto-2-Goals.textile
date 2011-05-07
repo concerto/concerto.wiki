@@ -40,6 +40,6 @@ Concerto 1, being written in PHP, was not a particularly difficult application t
 * Rails is considerably harder to install and configure than PHP
 * But bizarre error messages, occasionally convoluted webserver configuration, undocumented library requirements that change with each minor release, and a plethora of gem dependencies are all things that can be remedied if we're careful.
 * By providing a seed file, bundling all needed plugins (frozen at a version that works), and maybe even an installation script, this process can be made pretty painless. 
-* We fail in this goal at our peril.
+* MySQL is largely the standard for open-source web applications and is well-known to virtually all of our users. In considering other options for a database, we'll need to be careful not to violate the spirit of our goal of easy installation and configuration.
 
 h3. Strategic Omissions ("This behavior is by design")

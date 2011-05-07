@@ -5,7 +5,7 @@ h2. Concerto 1
 In the first version of Concerto, we sought to create a basic digital signage system that fit the needs of communicating information and events at RPI.
 
 h3. It generally fulfilled the goals of:
-* Promoting distributed moderation and distribution of content
+* Promoting distributed moderation and distribution of content (i.e. not your Cisco Digital Signage run by 1 or 2 admins)
 * Allowing anyone in the community of users to quickly and easily submit graphic/text content
 
 h3. and over time evolved to have some shortcomings, chief among them:
@@ -16,6 +16,8 @@ It also omitted some things users might expect in a digital signage system. Some
 h3. Key among those omissions were:
 
 * Video support. This was not (and probably still isn't) an important feature for RPI. The situations in which many of the screens are deployed do not lend themselves to displaying more than a few seconds of video, if any at all. However, massive user demand for video has led many of us to view this no longer as a strategic omission, but one made for time and convenience in Concerto 1.
+
+* In-application Content creation. This is a hard one - and something that was neither a big user demand (graphical content on paper was already prevalent at RPI) nor something we could implement in some reasonable amount of time.
 
 h2. Concerto 2
 

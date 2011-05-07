@@ -1,5 +1,5 @@
-h1.Concerto 2 Goals
-h2.In The Beginning
+h1. Concerto 2 Goals
+h2. In The Beginning
 
 In the first version of Concerto, we sought to create a basic digital signage system that fit the needs of communicating information and events at RPI.
 

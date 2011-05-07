@@ -25,6 +25,9 @@ h3. Goals (Each explained in detail below)
 
 * Ease of installation and configuration 
 * Flexible plugin architecture 
+* Design for display devices that aren't large LCD screens
+* Have "Concerto Wall" as primary way for users to browse content
+* Have an easy way to add and administer sources of dynamic content (ie. RSS feeds)
 
 h4. Ease of installation and configuration 
 

@@ -1,8 +1,8 @@
 # In The Beginning
 In the first version of Concerto, we sought to create a basic digital signage system that fit the needs of communicating information and events at RPI.
 It generally fulfilled the goals of:
-*Promoting distributed moderation and distribution of content
-*Allowing anyone in the community of users to quickly and easily submit graphic/text content
+* Promoting distributed moderation and distribution of content
+* Allowing anyone in the community of users to quickly and easily submit graphic/text content
 
 and over time evolved to have some shortcomings, chief among them:
 * Difficulty in administering content from RSS feeds and other external sources

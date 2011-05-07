@@ -19,8 +19,12 @@ h3. Key among those omissions were:
 
 h2. Bravo Chicken
 
-In order to enhance those things at which Concerto really shined, and to address its shortcomings, Concerto 2 seeks to fulfill the a number of key goals and address a number of proposed improvements to Concerto 1. Those goals, listed below, all have consequences. Each design and implementation choice we make has real consequences. And that's not a bad thing. With clear objectives to guide us, arguments can be resolved and decisions can be made by going back to these goals. If a choice we're making or something we're doing doesn't satisfy one of our key goals in some way, then it should be reconsidered or a new goal should be added. 
+In order to enhance those things at which Concerto really shined, and to address its shortcomings, Concerto 2 seeks to fulfill the a number of key goals and address a number of proposed improvements to Concerto 1. Those goals, listed below, all have consequences. Each design and implementation choice we make has real consequences - which will be stated herein as clearly as possible. And that's not a bad thing. With clear objectives to guide us, arguments can be resolved and decisions can be made by going back to these goals. If a choice we're making or something we're doing doesn't satisfy one of our key goals in some way, then it should be reconsidered or a new goal should be added. 
 
 h3. Goals
+h4. Ease of installation and configuration. 
+**Background:** Concerto 1, being written in PHP, was not a particularly difficult application to install. But getting it running with users, feeds, and the like properly setup could be daunting, even for relatively experienced users.
+
+**Consequences:**
 
 h3. Strategic Omissions ("This behavior is by design")

@@ -23,4 +23,4 @@ In order to enhance those things at which Concerto really shined, and to address
 
 h3. Goals
 
-Strategic Omissions ("This behavior is by design")
+h3. Strategic Omissions ("This behavior is by design")

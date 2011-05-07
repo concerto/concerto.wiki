@@ -1,5 +1,5 @@
-h2. Concerto 2 Development Resources
-
 If you're looking for help with Concerto v1... [[https://github.com/concerto/concerto_v1/wiki/FAQ]] may be of interest.
 
-If you're looking to get involved in the development process, it might be worth reading the [[Getting Involved|Getting-Involved]] page.
+h2. Concerto 2 Development Resources
+* [[Concerto 2 Goals|Concerto 2 Goals]]
+* [[Getting Involved|Getting-Involved]]

@@ -3,3 +3,4 @@ If you're looking for help with Concerto v1... [[https://github.com/concerto/con
 h2. Concerto 2 Development Resources
 * [[Concerto 2 Goals|Concerto 2 Goals]]
 * [[Getting Involved|Getting-Involved]]
+* [[Database Schema|Database Schema]]

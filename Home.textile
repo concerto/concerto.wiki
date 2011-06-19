@@ -5,3 +5,5 @@ h2. Concerto 2 Development Resources
 * [[Roadmap|Roadmap]]
 * [[Getting Involved|Getting-Involved]]
 * [[Database Schema|Database Schema]]
+* [[Authentication|Authentication]]
+* [[Authorization|Authorization]]

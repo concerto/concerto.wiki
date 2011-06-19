@@ -42,21 +42,41 @@ Group membership information (at least in the Rubenstein branch) includes two da
 * **Regular members** do not perform a particular role within a group. They exist for organizational purposes, and so that users who are members of organizations with private content but are not entrusted to edit that content may still browse the content, and lookup details about contents posted on private screens.
 
 
-## Feeds
+## Feeds (misinformation)
+*This section is all made up. Currently, no branch has public/private feeds... presumably Rubenstein intends to inherit this information from the group. However, I feel that this creates unneeded "content silo" risks.*
 
-...
+**Public feeds** have the following behavior:
+
+* Anyone can view general information about the feed, including the name of the group that controls it, regardless of the public/private status of the group.
+* Anyone can see a list of all content which is approved on the feed (including expired content)
+* Only admins and moderators of the group that owns the feed may see the list of pending and rejected content
+* Anyone may submit new content (if not submitted by a group moderator/admin, it must be moderated before becoming active on the feed)
+
+**Private feeds**, however, are somewhat more restricted:
+
+* Only members of the owning group may browse the feed and view its general information
+* Only screens controlled by the same group may subscribe to the feed and access its contents
+* Only admins and moderators of the group that owns the feed may see the list of pending and rejected content
+* Only group members may submit new content (if not submitted by a group moderator/admin, it must be moderated before becoming active on the feed)
+
 
 ## Content
+*Yes, will need to work on consistency with whatever happens with public/private feeds.*
 
-...
+Content with the `is_public` field set to true is considered public. All other content is considered private.
 
+Any logged-in member may submit content, and choose to make it public or private. However, if they mark their content as public, they will be unable to submit it to private feeds. Note that only members of the group that owns a private feed may submit to that feed, so most users will not be submitting private content).
+
+Anyone may access public content after it has been approved on one or more feeds. This includes the content's general metadata (such as the title and owner), the content (image, text, or what have you), and the list of public feeds on which it is approved.
+
+Private content is accessible to its creator, and, once it has been approved on one or more feeds, to members of any private groups that own feeds to which the content was submitted.
 
 # Implementation
 
-This is the big question. Currently, we are in the process of evaluating appropriate technology to handle the dynamic roles that exist in Concerto. Technologies under consideration include:
+This is a big question. Currently, we are in the process of evaluating appropriate technology to handle the dynamic roles that exist in Concerto. Technologies under consideration include:
 
 * ActiveRecord's new "roles" feature (this will likely be too limited)
-* CanCan, a widely used authorization tool which stores role-based information in a central file
+* can_can, a widely used authorization tool which stores role-based information in a central file
 * Authenticates Access, a rails 2.x solution developed by some of the current Concerto 2 developers (would need to be updated)
 * A custom solution involving passing authenticated accessor information to the model along with each request to manipulate data
 

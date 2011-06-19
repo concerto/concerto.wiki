@@ -2,12 +2,54 @@
 
 # Overall strategy
 
-All interaction with data in Concerto 2 is performed through HTTP requests. HTTP requests might not be authenticated, in which case the data that may be read or modified will be very limited. To gain more access to the system, requests may be authenticated, in which case additional privileges may be granted depending on the user's role and their connection to the data they are accessing. See [[authentication]] for more information.
+All interaction with data in Concerto 2 is performed through HTTP requests. HTTP requests might not be authenticated, in which case the data that may be read or modified will be very limited. To gain more access to the system, requests may be authenticated, in which case additional privileges may be granted depending on the accessor type (user, screen, or API), and the accessor's connections to the data they are accessing (group member, feed moderator, etc.). See [[authentication]] for more information.
 
 For each of the following types of data, we will want to specify a clear set of rules so that no matter what controller and action is used to access the data, privileges will be consistent.
 
 * Rows in the database themselves, and their general existence
 * The particular fields within each row
+
+# Access (draft)
+
+We will define authorization on a model-by-model basis. For convenience, we'll consider some join tables to simply be properties of the tables they connect.
+
+(So far we only cover the core CMS: user data, content, and feeds. Eventually, policies must be developed for all data, but let's focus on these first.)
+
+## Users
+
+* **Public access:** the first and last name of a user may be seen by anyone who can view a piece of data owned by the user. For example, if a piece of content is available publicly (by non-authenticated users), then no log-on is required to see the author's name. 
+* **Access by other users:** logged on users may view a user's profile page, which will include their name and associated data (group memberships, submitted content that is accessible to the accessor, etc.). No one besides the super user will be able to view a list of all the users. E-mail addresses are still private.
+* **Private access:** users may see and edit all data about themselves. However, password resets and e-mail address changes will involve e-mail verification. Password changes will require password re-entry for verification.
+* **Super user access:** system administrators may see and edit all data about a user, excluding the password. E-mail changes need not be verified. System administrators may initiate a password reset, but that process must be completed by the user: the administrator may not choose the user's password at any time.
+* **User creation:** a system configuration object will determine whether sign-up is open to all comers, or whether users must be invited/approved (this procedure is not yet fleshed out).
+
+In development on the Rubenstein branch, the `is_super_user` boolean field may be set to true for users to grant them administrative privileges, which grant the ability to elevate permissions and read and write all data in the system. It is not yet determined whether these privileges will apply always, or only after a "sudo" feature is activated.
+
+An important system requirement is that on installation, the installer may easily achieve the necessary privileges to configure the system. Similarly, if the administrator ever gets locked out, there must be a procedure to regain control of the system.
+
+## Groups
+
+Access to basic group data should be fairly straightforward.
+
+* Group membership rosters will only be available to group members.
+* The group's ownership of public feeds and public screens should be freely viewable.
+* The `is_public` field is in development on the Rubenstien branch (no idea what that does).
+
+Group membership information (at least in the Rubenstein branch) includes two data fields: `is_admin` and `is_moderator`.
+
+* **Administrators** may edit all group information, and add or remove members, moderators, and other admins. Admins may revoke the adminship of themselves or other group members, so they should be a trusted subset of group members.
+* **Moderators** may approve and reject content (including rejection of already-approved content) submitted to their feed.
+* **Regular members** do not perform a particular role within a group. They exist for organizational purposes, and so that users who are members of organizations with private content but are not entrusted to edit that content may still browse the content, and lookup details about contents posted on private screens.
+
+
+## Feeds
+
+...
+
+## Content
+
+...
+
 
 # Implementation
 

@@ -27,6 +27,8 @@ In development on the Rubenstein branch, the `is_super_user` boolean field may b
 
 An important system requirement is that on installation, the installer may easily achieve the necessary privileges to configure the system. Similarly, if the administrator ever gets locked out, there must be a procedure to regain control of the system.
 
+_I think super users should be renamed to admin users, and the boolean to `is_admin`.  It's consistent with our Concerto 1 naming and also the broader suite of applications we develop. --BAM_
+
 ## Groups
 
 Access to basic group data should be fairly straightforward.
@@ -41,6 +43,7 @@ Group membership information (at least in the Rubenstein branch) includes two da
 * **Moderators** may approve and reject content (including rejection of already-approved content) submitted to their feed.
 * **Regular members** do not perform a particular role within a group. They exist for organizational purposes, and so that users who are members of organizations with private content but are not entrusted to edit that content may still browse the content, and lookup details about contents posted on private screens.
 
+_I don't understand how a group could be private or public.  The `is_public` field makes no sense to me.  I'm also not sold on the concept of Regular members.  I don't think we gain any value from adding this membership class to the system except for bloating us to look more and more like a full-fledged CMS and less of a lean signage system. The simpler groups are the less people have to understand about them.  I'd revisit this discussion later if we had users felt strongly that they needed this level of security/privacy, but I've seen 0 use cases for this in the wild. --BAM_
 
 ## Feeds (misinformation)
 *This section is all made up. Currently, no branch has public/private feeds... presumably Rubenstein intends to inherit this information from the group. However, I feel that this creates unneeded "content silo" risks.*
@@ -59,6 +62,7 @@ Group membership information (at least in the Rubenstein branch) includes two da
 * Only admins and moderators of the group that owns the feed may see the list of pending and rejected content
 * Only group members may submit new content (if not submitted by a group moderator/admin, it must be moderated before becoming active on the feed)
 
+_I think there is a valid use case for what Concerto 1 calls "restricted" feeds, where a feed needs to be open for anyone to subscribe but only a few can submit to it.  Examples include feeds where an "authoritative source" for information is important, like a Public Safety feed, or a feed who's content is automatically populated and therefore never moderated.  Perhaps we decompose public and private into public/private submittable and public/private subscribable --BAM_
 
 ## Content
 *Yes, will need to work on consistency with whatever happens with public/private feeds.*
@@ -70,6 +74,8 @@ Any logged-in member may submit content, and choose to make it public or private
 Anyone may access public content after it has been approved on one or more feeds. This includes the content's general metadata (such as the title and owner), the content (image, text, or what have you), and the list of public feeds on which it is approved.
 
 Private content is accessible to its creator, and, once it has been approved on one or more feeds, to members of any private groups that own feeds to which the content was submitted.
+
+_I think the publicity of content should be inherited from the feeds it's submitted it.  If a piece of content appears on >1 publicly viewable feeds it is public.  How would a `is_public` field manifest in the UI?  Wouldn't it confused content owners to choose "is this public content" first before seeing what the available feeds are?  I don't know if the average user cares enough to make an extra choice. --BAM_
 
 # Implementation
 

@@ -29,6 +29,8 @@ An important system requirement is that on installation, the installer may easil
 
 _I think super users should be renamed to admin users, and the boolean to `is_admin`.  It's consistent with our Concerto 1 naming and also the broader suite of applications we develop. --BAM_
 
+_I renamed it to super users because of the fact that we got confused between system admins and group admins (which is what we called them sometimes ... instead of leaders).  This is a trivial change that definitely clears up confusion in my opinion. --Rubenstein_
+
 ## Groups
 
 Access to basic group data should be fairly straightforward.
@@ -44,6 +46,8 @@ Group membership information (at least in the Rubenstein branch) includes two da
 * **Regular members** do not perform a particular role within a group. They exist for organizational purposes, and so that users who are members of organizations with private content but are not entrusted to edit that content may still browse the content, and lookup details about contents posted on private screens.
 
 _I don't understand how a group could be private or public.  The `is_public` field makes no sense to me.  I'm also not sold on the concept of Regular members.  I don't think we gain any value from adding this membership class to the system except for bloating us to look more and more like a full-fledged CMS and less of a lean signage system. The simpler groups are the less people have to understand about them.  I'd revisit this discussion later if we had users felt strongly that they needed this level of security/privacy, but I've seen 0 use cases for this in the wild. --BAM_
+
+_I am fine with removing the `is_public` from there.  I thought this would be a group where people could invite themselves (i.e. E-club, to see e-club announcements) but it bloats the system too much.  Let me just say something about "regular" members: The reason we have them is because content on private feeds can only be seen by group members.  Therefore to browse a private feed, you need to be a member of the group (admin, moderator, or regular).  Also, I feel very very strongly that we need this sort of functionality in the system.  It was one of the selling points of Concerto 2 from the start. --Rubenstein_
 
 ## Feeds (misinformation)
 *This section is all made up. Currently, no branch has public/private feeds... presumably Rubenstein intends to inherit this information from the group. However, I feel that this creates unneeded "content silo" risks.*
@@ -64,6 +68,8 @@ _I don't understand how a group could be private or public.  The `is_public` fie
 
 _I think there is a valid use case for what Concerto 1 calls "restricted" feeds, where a feed needs to be open for anyone to subscribe but only a few can submit to it.  Examples include feeds where an "authoritative source" for information is important, like a Public Safety feed, or a feed who's content is automatically populated and therefore never moderated.  Perhaps we decompose public and private into public/private submittable and public/private subscribable --BAM_
 
+_Brian has a good point.  I say we should change `is_read_only` as it stands now in the schema to `is_restricted`.  The way that it would work is that public feeds can be seen by anyone and private feeds can only be seen by group members.  The restricted feeds can only allow submission from group members and "open" feeds allow submissions from anyone.  Maybe we should just collapse this into one integer test (OPEN = 1, RESTRICTED = 2, PRIVATE = 3) but I am open for suggestions on that.  I think whatever plugins we have, we should NEVER populate them automatically.  If a plugin wants to submit content to a feed, they have to go through the workflow like every other user (therefore access checking along the way).  Let's make the workflow standardized for everything we do and not try to hack around it. --Rubenstein_
+
 ## Content
 *Yes, will need to work on consistency with whatever happens with public/private feeds.*
 
@@ -76,6 +82,8 @@ Anyone may access public content after it has been approved on one or more feeds
 Private content is accessible to its creator, and, once it has been approved on one or more feeds, to members of any private groups that own feeds to which the content was submitted.
 
 _I think the publicity of content should be inherited from the feeds it's submitted it.  If a piece of content appears on >1 publicly viewable feeds it is public.  How would a `is_public` field manifest in the UI?  Wouldn't it confused content owners to choose "is this public content" first before seeing what the available feeds are?  I don't know if the average user cares enough to make an extra choice. --BAM_
+
+_The `is_public` on the content was a denormalization to make the check very fast what content is public (therefore browsable on the concerto wall) and what is not.  I don't care how we handle this in the UI but if a piece of content has been accepted on a public feed, this field should change to public.  Maybe it starts out as private and we warn the user that if they are submitting to a public feed, it will become public.  But the field needs to be there to make the queries faster and not join on every content fetch. --Rubenstein_
 
 # Implementation
 

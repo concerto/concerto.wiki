@@ -49,8 +49,9 @@ _I don't understand how a group could be private or public.  The `is_public` fie
 
 _I am fine with removing the `is_public` from there.  I thought this would be a group where people could invite themselves (i.e. E-club, to see e-club announcements) but it bloats the system too much.  Let me just say something about "regular" members: The reason we have them is because content on private feeds can only be seen by group members.  Therefore to browse a private feed, you need to be a member of the group (admin, moderator, or regular).  Also, I feel very very strongly that we need this sort of functionality in the system.  It was one of the selling points of Concerto 2 from the start. --Rubenstein_
 
-## Feeds (misinformation)
-*This section is all made up. Currently, no branch has public/private feeds... presumably Rubenstein intends to inherit this information from the group. However, I feel that this creates unneeded "content silo" risks.*
+_I think we're all on-board with what were called Private or Restricted feeds in Concerto 1, it's just become a question of clarifying what we mean by public and private and other fuzzy terms. Removing the public designation should simplify things here a bit. --August_
+
+## Feeds
 
 **Public feeds** have the following behavior:
 
@@ -70,6 +71,8 @@ _I think there is a valid use case for what Concerto 1 calls "restricted" feeds,
 
 _Brian has a good point.  I say we should change `is_read_only` as it stands now in the schema to `is_restricted`.  The way that it would work is that public feeds can be seen by anyone and private feeds can only be seen by group members.  The restricted feeds can only allow submission from group members and "open" feeds allow submissions from anyone.  Maybe we should just collapse this into one integer test (OPEN = 1, RESTRICTED = 2, PRIVATE = 3) but I am open for suggestions on that.  I think whatever plugins we have, we should NEVER populate them automatically.  If a plugin wants to submit content to a feed, they have to go through the workflow like every other user (therefore access checking along the way).  Let's make the workflow standardized for everything we do and not try to hack around it. --Rubenstein_
 
+_Agreed. To clarify things and be more Rails-y, would it make more sense to just have 3 boolean fields - is_open, is_restricted, and is private? Brian rightly points out that the "magic integer" confused many people in Concerto 1. --August_
+
 ## Content
 *Yes, will need to work on consistency with whatever happens with public/private feeds.*
 
@@ -84,6 +87,8 @@ Private content is accessible to its creator, and, once it has been approved on 
 _I think the publicity of content should be inherited from the feeds it's submitted it.  If a piece of content appears on >1 publicly viewable feeds it is public.  How would a `is_public` field manifest in the UI?  Wouldn't it confused content owners to choose "is this public content" first before seeing what the available feeds are?  I don't know if the average user cares enough to make an extra choice. --BAM_
 
 _The `is_public` on the content was a denormalization to make the check very fast what content is public (therefore browsable on the concerto wall) and what is not.  I don't care how we handle this in the UI but if a piece of content has been accepted on a public feed, this field should change to public.  Maybe it starts out as private and we warn the user that if they are submitting to a public feed, it will become public.  But the field needs to be there to make the queries faster and not join on every content fetch. --Rubenstein_
+
+_If we retrieve most of our content by what feed it's in, will there really be many cases where the join to feeds would be an extraneous one? I'm all for efficiency in this case, but maybe what we're taking trouble to denormalize for almost never happens. --August_
 
 # Implementation
 

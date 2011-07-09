@@ -30,4 +30,25 @@ One architecture that may support the easy modification of authentication method
 
 Under consideration: "Devise":https://github.com/plataformatec/devise
 
-... to be continued..
+h1. Screen Authentication
+
+Concerto will support two primary types of screens:
+
+# _Provisional screens_ consisting of a web browser open on a generic computer, and
+# Screens that are running the full _Concerto Player_ software.
+
+Different implementation options for Screen authentication provide various several levels of security:
+
+# A simple identifier (as in Concerto 1), based on a system attribute such as MAC address. This would provide no meaningful security for the content, but this may not be harmful to an open system.
+# HTTP Basic, where the password is not derived from an observable system attribute, but still transmitted in plain text
+# End-to-end encryption, not available for Provisional screens, would allow confidence in the identity of the client and server, and potentially harden the system against eavesdropping and man-in-the-middle attacks.
+
+Until the Concerto Player software for Concerto 2 begins to congeal, it may be best to screen authentication at level 1 or 2.
+
+_This section very much in progress --mike_
+
+h1. API Authentication
+
+In general, credentials should be provided with each request, rather than relying on the client to store cookies for session-based authentication.
+
+Common practices for API authentication seem to either use a long secret key to identify the requestor, or HTTP basic. Either of these methods could be enhanced with SSL. Our requirements will develop as we gain a better understanding of what an API to Concerto 2 will provide.

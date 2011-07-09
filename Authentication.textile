@@ -7,22 +7,27 @@ Many aspects of Concerto require authentication. In Concerto 2, authentication w
 # Screen Authentication
 # API Keys
 
-User Authentication, at least in protocol, will be straightforward from a protocol perspective and secured by session cookies. It will however, need to provide flexible methods for authenticating a user to the server. Screen Authentication has issues in both directions: screen content and software payloads must be authenticated to know that they are coming from the genuine Concerto server. Further, Private feeds and private installs should not be open to anyone's screen to see. Finally, we will need to verify the owner of an API key to appropriate appropriate permissions.
+The authenticated entity will be known as an "accessor", and the associated record (User, Screen, etc.) will be available to the application for presentation of user data and so that [[authorization]] checks may be performed.
 
-The current leaning is to use a custom authentication solution, with authenticates_access for authorization.
+Screen Authentication has issues in both directions: screen content and software payloads must be authenticated to know that they are coming from the genuine Concerto server. Further, Private feeds and private installs should not be open to anyone's screen to see. Finally, we will need to verify the owner of an API key to appropriate appropriate permissions.
 
 h1. User Authentication
 
+User Authentication will be straightforward from a protocol perspective and secured by session cookies. 
+
 h2. Requirements
 
-# Save user data to session, and access with a consistent API.
-# Provide seamless login, logout, and registration flows with appropriate credentials.
-# Allow for easy switching of authentication methods - perhaps a gem and small configuration change.
-# Different methods need storage but will not affect database tables besides their own.
+# Save user data to session, and access with a consistent API
+# Provide seamless login, logout, and registration flows with appropriate credentials
+# Support locally stored passwords out-of-the box
+# Straightforward modifications to support alternate authorization methods:
+#* Passwords entered into the site but verified elsewhere (such as an LDAP backend)
+#* Third-party authentication/single sign-on (CAS, OpenID, etc.)
 
 h2. Implementation (DRAFT)
 
-Each authentication method will be implemented as a separate class. The Users controller will manage login, logout, and registration. Lists of required authentication data will be provided by the specific authentication class. The class will also perform validation, and store credentials to its own table. There will be a 1:1 correspondence between authentication entries and users.
+One architecture that may support the easy modification of authentication methods would be to store authentication credentials in a separate table from the rest of user data, with a 1:1 correspondence between Users and Credentials when local passwords are used.
 
+Under consideration: "Devise":https://github.com/plataformatec/devise
 
 ... to be continued..

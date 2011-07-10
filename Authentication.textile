@@ -9,7 +9,7 @@ Many aspects of Concerto require authentication. In Concerto 2, authentication w
 
 The authenticated entity will be known as an "accessor", and the associated record (User, Screen, etc.) will be available to the application for presentation of user data and so that [[authorization]] checks may be performed.
 
-Screen Authentication has issues in both directions: screen content and software payloads must be authenticated to know that they are coming from the genuine Concerto server. Further, Private feeds and private installs should not be open to anyone's screen to see. Finally, we will need to verify the owner of an API key to appropriate appropriate permissions.
+Concerto uses "Devise":https://github.com/plataformatec/devise to authenticate Users. We are currently investigating whether this technology will meet our other authentication needs.
 
 h1. User Authentication
 
@@ -26,9 +26,7 @@ h2. Requirements
 
 h2. Implementation (DRAFT)
 
-One architecture that may support the easy modification of authentication methods would be to store authentication credentials in a separate table from the rest of user data, with a 1:1 correspondence between Users and Credentials when local passwords are used.
-
-Under consideration: "Devise":https://github.com/plataformatec/devise
+One architecture that may support the easy modification of authentication methods would be to store authentication credentials in a separate table from the rest of user data, with a 1:1 correspondence between Users and Credentials when local passwords are used."Devise":https://github.com/plataformatec/devise
 
 h1. Screen Authentication
 
@@ -41,7 +39,7 @@ Different implementation options for Screen authentication provide various sever
 
 # A simple identifier (as in Concerto 1), based on a system attribute such as MAC address. This would provide no meaningful security for the content, but this may not be harmful to an open system.
 # HTTP Basic, where the password is not derived from an observable system attribute, but still transmitted in plain text
-# End-to-end encryption, not available for Provisional screens, would allow confidence in the identity of the client and server, and potentially harden the system against eavesdropping and man-in-the-middle attacks.
+# End-to-end encryption, not available for Provisional screens, would allow confidence in the identity of both the client and server, and potentially harden the system against eavesdropping and man-in-the-middle attacks.
 
 Until the Concerto Player software for Concerto 2 begins to congeal, it may be best to screen authentication at level 1 or 2.
 

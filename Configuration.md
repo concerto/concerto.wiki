@@ -37,4 +37,4 @@ _What sorts of heavy modifications do we foresee organizations needing? What can
 
 ## Different authentication methods
 
-Likely, this will be not quite as simple as changing a configuration parameter, but with the Devise system being used for [[authentication]]
+Likely, this will be not quite as simple as changing a configuration parameter, but with the Devise system being used for [[authentication]], several swappable plugins are available to provide different authentication methods (generally requiring making a change to the Gemfile and adding a settings file).

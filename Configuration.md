@@ -15,18 +15,21 @@ _This list is at least initially based on the Concerto 1 configuration parameter
 
 * **Preferred URL** - the base domain (and optional path scope) to be used in places where an absolute path is needed, such as e-mail notifications.
 * **System Email Address**
+* **Open Sign-up** - Will users be able to sign themselves up and participate, or will they require an invite or at least confirmation? 
+* **Notification configuration** - This may pan out to include enabling digests, etc.
 * **Require SSL** - The webserver will have to be configured to support SSL, but we can force rails to refuse requests when SSL is not in use.
 * **Default Content Duration** - Is this still relevant?
 * **Default Subscription Weight** - Is this still relevant?
 * **Ticker Character Limit**
-* **Notification configuration** - This may pan out to include enabling digests, etc.
-
+* **Media size limit**
+* **Deletion policy** - some instances may want to automatically remove old content.
 
 Basic Rails configuration could still be handled through the traditional channels
 
 * Database configuration in config/database.yml
 * Advanced Caching
 
+_Additional topics for configuration include things related to Screen Hardware management, settings for plugins, and branding._
 
 # Concerto Modification
 

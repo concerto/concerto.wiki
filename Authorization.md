@@ -9,6 +9,13 @@ For each of the following types of data, we will want to specify a clear set of 
 * Rows in the database themselves, and their general existence
 * The particular fields within each row
 
+# Testing
+The test plan for authorization is simple, and two-fold:
+1. Unit tests should extensively flex the can? and cannot? methods for each target (Any model with permissions) given each possible accessor (User, User.new, Screen, Screen.new)
+2. Integration tests should extensively flex the workflow and make sure people can't actually do that stuff
+
+**Unit tests are written in the targets unit test file.  So a test exercising if a user can write to feed belongs in the test/unit/feed_test.rb, and a test exercising if a screen can write to a user (it shouldn't) would be stored in test/unit/user_test.rb.**
+
 # Access (Nearly Final)
 
 We will define authorization on a model-by-model basis. For convenience, we'll consider some join tables to simply be properties of the tables they connect.

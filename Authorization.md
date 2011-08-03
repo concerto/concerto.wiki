@@ -11,6 +11,7 @@ For each of the following types of data, we will want to specify a clear set of 
 
 # Testing
 The test plan for authorization is simple, and two-fold:
+
 1. Unit tests should extensively flex the can? and cannot? methods for each target (Any model with permissions) given each possible accessor (User, User.new, Screen, Screen.new)
 2. Integration tests should extensively flex the workflow and make sure people can't actually do that stuff
 

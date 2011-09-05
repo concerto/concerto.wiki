@@ -36,4 +36,4 @@ p. In addition, there are other parts of Concerto 2 that we’ll put on the big 
 * Frontend JS (Plugin Support)
 * Configuration / Installation / Documentation (VMWare Image)
 
-p. As we get deeper into development, we’ll be talking about other fun things, which may include things like video support. Please continue to give us comments at our "forum":http://groups.google.com/group/concerto-digital-signage and via email at concerto@union.rpi.edu.
+p. As we get deeper into development, we’ll be talking about other fun things, which may include things like video support. Please continue to give us comments at our "forum":http://groups.google.com/group/concerto-digital-signage and via email at concerto-digital-signage@googlegroups.com.

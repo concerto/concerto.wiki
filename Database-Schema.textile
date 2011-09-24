@@ -1,2 +1,2 @@
-Below is a graphic of the current database design:
+Below is an *OUTDATED* graphic of database design, there have been some small tweaks but the general relationships still hold true.
 !http://farm3.static.flickr.com/2721/4433841250_11ae41928a.jpg!:http://farm3.static.flickr.com/2721/4433841250_254e0a4d29_o.png

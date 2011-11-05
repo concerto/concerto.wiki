@@ -33,12 +33,13 @@ h1. Screen Authentication
 Concerto will support two primary types of screens:
 
 # _Provisional screens_ consisting of a web browser open on a generic computer, and
-# Screens that are running the full _Concerto Player_ software.
+# Screens that are running the full [[Concerto Player software]].
 
 Different implementation options for Screen authentication provide various several levels of security:
 
-# A simple identifier (as in Concerto 1), based on a system attribute such as MAC address. This would provide no meaningful security for the content, but this may not be harmful to an open system.
+# A simple identifier (as in Concerto 1), based on a system attribute such as MAC address. This would provide no meaningful security for the content, and while security implications are minimal, could disrupt monitoring. This solution may be reserved for provisional screens.
 # HTTP Basic, where the password is not derived from an observable system attribute, but still transmitted in plain text
+# HTTP Basic with signed requests, relying on both the client and server to have a secret string.
 # End-to-end encryption, not available for Provisional screens, would allow confidence in the identity of both the client and server, and potentially harden the system against eavesdropping and man-in-the-middle attacks.
 
 Until the Concerto Player software for Concerto 2 begins to congeal, it may be best to screen authentication at level 1 or 2.

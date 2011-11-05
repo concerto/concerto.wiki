@@ -23,6 +23,8 @@ At the first boot, the screen will need to be given an instance url by the user.
 
 At the same time, any non-default network configuration, as well as security configuration, should be entered. Once complete, it may be desirable to disable certain modes of access. Potentially, a unique password could be generated to allow reconfiguration at a later point in time.
 
+This entire step could be bypassed if you generate a custom firmware image containing connectivity information for your Concerto install. This might make sense in cases where a large number of screens were to be deployed.
+
 ### Player setup
 
 The next steps in configuring the software could happen in a variety of ways. Here is one proposal; feel free to add your ideas.
@@ -51,9 +53,25 @@ It may also be desirable for the Player's local webserver to be accessible in a 
 
 There are various levels of security to consider:
 
-* The screen must be able to verify the identity of the server, so that unauthorized content and configuration data are not received. Further, important messages could be signed to make sure that the data hasn't been modified in transit.
-* It may also be desirable that the server be able to verify the identity of the screen. Potential features like screen status reporting will also benefit from this level of security.
-* Finally, it may be desirable that all communications are encrypted end-to-end to prevent eavesdropping that might disclose private content or sensitive configuration information.
+1. Server verification
+2. Client verification
+3. Disclosure prevention
+
+### Server verification
+
+The screen must be able to verify the identity of the server, so that unauthorized content and configuration data are not received. Further, important messages could be signed to make sure that the data hasn't been modified in transit.
+
+### Client verification
+
+It may be desirable that the server be able to verify the identity of the screen. This may not be required in all cases, but potential features like screen status reporting will benefit from this level of security.
+
+One way to accomplish this may be adding a signature to requests. In an SSL environment, that key could be generated and via HTTPS during configuration. In an unencrypted environment, the user could type it in on one side or the other.
+
+### Encryption
+
+It may be desirable that all communications are encrypted end-to-end to prevent eavesdropping that might disclose private content or sensitive configuration information.
+
+The most obvious solution is SSL. The downsides, of course, are dealing with certificates and the increased processing required.
 
 # Components
 

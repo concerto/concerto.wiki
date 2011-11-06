@@ -30,6 +30,8 @@ I recognize this is more verbose than BrZ's [three questions](https://groups.goo
 * Misc
   - Concerto Signage site
       - Concerto Blog: Concerto 2 UX series, other authors
-  - Tracker (Lighthouse vs Github)
+  - How to track our work (Lighthouse vs Github)
   - If Brian hasn't mentioned it, please write **tests** so we can keep your code working.
 * Pick next meeting date / time / frequency.
+  - How do we structure future meetups?
+      - Proposal: first 15 minutes for check-in on current and completed work (BrZ's three questions), then remaining time for coordination and planning for upcoming work

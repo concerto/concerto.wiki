@@ -9,14 +9,17 @@ I recognize this is more verbose than BrZ's [three questions](https://groups.goo
 
 **Agenda** (add stuff plz!)
 
-* Current Progress of V2 WebApp
+* Current Progress of V2 WebApp (Concerto 2 Panel)
   - Architecture
   - "V1" implementation
   - Authentication / Authorization
   - APIs / Extendability
   - Screen / JS / Displays
-* Next Steps for V2 WebApp
+* Next Steps for V2 WebApp (Concerto 2 Panel)
   - Implementation++
+  - UX development
+      - Conceptual design: Browse Content, Moderation, Screen Subscriptions
+      - Implementation of CRUD forms, mini screen mechanism
   - Screen / JS / Displays
   - Authentication? / Authorization?
   - ^^ add dates + times + steps + milestones to above categories
@@ -26,6 +29,7 @@ I recognize this is more verbose than BrZ's [three questions](https://groups.goo
   - Google TV App
 * Misc
   - Concerto Signage site
+      - Concerto Blog: Concerto 2 UX series, other authors
   - Tracker (Lighthouse vs Github)
   - If Brian hasn't mentioned it, please write **tests** so we can keep your code working.
 * Pick next meeting date / time / frequency.

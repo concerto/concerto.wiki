@@ -17,3 +17,9 @@ h1. Feeds
 * Users can submit to submittable feeds
 * Users can read and submit to feeds via a shared group
 * Screen can read feeds via a shared group
+
+h1. Memberships (Users in Groups)
+* Leaders of groups are public
+* Leaders can manage a group's membership
+* New users can only join as pending group members
+* Users can remove themselves as members of a group

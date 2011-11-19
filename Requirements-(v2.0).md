@@ -20,6 +20,9 @@ Each list of stories starts with the most basic requirements for that part of Co
 * I want to be able to see any sub-feeds that are children of the current feed in the user interface, so that I can quickly navigate to them from the parent feed.
 * I want to see a breadcrumb view of all feeds that are ancestors of the current feed, so that I can understand how this feed fits into the overall hierarchy AND quickly jump from this feed to any other within the breadcrumb bar.
 
+> TLDR: Non-authenticated content browsing; "Wall" view of content; Breadcrumb view of feed hierarchy
+
+
 ## Moderating Content
 * I want to approve a piece of content submitted to one of my feeds, so that I can act as the gatekeeper for whether or not that content should appear within feeds for which I have moderation privileges.
 

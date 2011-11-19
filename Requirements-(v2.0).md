@@ -16,12 +16,17 @@ Each list of stories starts with the most basic requirements for that part of Co
 * I want to be able to view Concerto 2 in grid and table views, so that I can browse content both visually and with an extra level of key details (e.g. title, submitter, date submitted, moderator(s), moderation status).
 
 ## Moderating Content
-* I want to approve a piece of content submitted to one of my feeds, so that 
+* I want to approve a piece of content submitted to one of my feeds, so that I can act as the gatekeeper for whether or not that content should appear within feeds for which I have moderation privileges.
 
 ## Viewing and Changing Screens
-* I want to change the name, 
+* I want to change the screen resolution for a screen inside Concerto 2, so that I can make the resolution match hardware settings or other size constraints of the screen outside of the Concerto 2 Panel.
 
 ## Modifying Screen Subscriptions
 * I want my field subscriptions to be saved to a particular template, so that the same subscriptions are recalled when I switch back to a template I have previously set up.
 * In cases where I change from one screen template to another screen template with equivalent fields (i.e. fields that accept the same type of content, such as graphics), I want Concerto 2 to carry over my field settings for those equivalent fields and automatically populate my new template with the same subscription settings, so that I do not have to tediously recreate the same subscriptions myself.
+
 > These previous two stories might create conflicts, so we may want to just pick one to use as our strategy when changing from one template to another and remove the other story. /brz
+
+
+## Users and Groups
+* I want to add one or more other existing users in my Concerto 2 instance to my group, so that these other people can gain access privileges as part of the group.

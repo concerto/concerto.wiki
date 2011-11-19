@@ -43,3 +43,5 @@ Each list of stories starts with the most basic requirements for that part of Co
 * I want to be able to see content my screen has subscribed to by opening a web browser on a computer (whose MAC address I've entered in the web application) so that I can display Concerto content on any platform that supports web access.
 * I want to have an easy-to-install Linux distribution that's customized to include an easy setup wizard, screen control, and support for private feeds so that I have a simple way of deploying Concerto to many screens easily while accessing some more advanced features.
 * I want an easy setup wizard for newly deployed screens that allows me to configure them (locally via mouse/keyboard or via HTTP over my network) to connect to my Concerto installation so that I don't need to spend time taking down locations and MAC addresses for each screen I deploy.
+
+> TLDR: Basic web browser access to screen content; customized Concerto Linux distro; setup wizard for new screens

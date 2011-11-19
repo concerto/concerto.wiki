@@ -11,6 +11,9 @@ Each list of stories starts with the most basic requirements for that part of Co
 * I want to create private feeds that can only accept submissions of my own and from other members of my group, so that I can have exclusive access to these feeds and keep them hidden from basic users within Concerto 2.
 * I want to create a feed as a child of another feed, so that I can define a hierarchy of Concerto 2 feeds that gradually hold more specific subjects of content (e.g. Entertainment > Music > Concerts).
 
+> TLDR: Content mapped to one or more feeds; Field titles editable; Private feeds; Nested feeds
+
+
 ## Browsing Content
 * I want to be able to browse content without having to log into Concerto 2, so that I can view content without even having to create an account (i.e. as a "visitor").
 * I want to be able to view Concerto 2 in grid and table views, so that I can browse content both visually and with an extra level of key details (e.g. title, submitter, date submitted, moderator(s), moderation status).

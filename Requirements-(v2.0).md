@@ -1,13 +1,27 @@
 # Requirements (v2.0 initial release)
 
-Requirements define the functionality we expect to appear in this release of the software.  They are written as _user stories_ in the following format: "**I want to** <an explanation of the functionality that is to be provided>, **so that** <an explanation of the value created by this functionality>."  This format keeps us focused on the value that each requirement provides to the end user.
+Requirements define the functionality we expect to appear in this release of the software.  They are written as _user stories_ in the following format: "**I want to** _[an explanation of the functionality that is to be provided]_, **so that** _[an explanation of the value created by this functionality]_."  This format keeps us focused on the value that each requirement provides to the end user.
+
+Each list of stories starts with the most basic requirements for that part of Concerto 2 and then moves into more specific requirements.
+
+
+## Structuring Content into Feeds
+* I want to map each piece of content into one or more feeds, so that I can associate messages of similar context and type together as collections.
+* I want to be able to change the title of a feed, so that I can change it to better reflect its contents without having to delete and recreate the same feed.
+* I want to create private feeds that can only accept submissions of my own and from other members of my group, so that I can have exclusive access to these feeds and keep them hidden from basic users within Concerto 2.
 
 ## Browsing Content
 
-* I want to be able to browse content without having to log into Concerto 2, so that I can view content without even having to create an account.
+* I want to be able to browse content without having to log into Concerto 2, so that I can view content without even having to create an account (i.e. as a "visitor").
+* I want to be able to view Concerto 2 in grid and table views, so that I can browse content both visually and with an extra level of key details (e.g. title, submitter, date submitted, moderator(s), moderation status).
 
 ## Moderating Content
+* I want to approve a piece of content submitted to one of my feeds, so that 
 
 ## Viewing and Changing Screens
+* I want to change the name, 
 
 ## Modifying Screen Subscriptions
+* I want my field subscriptions to be saved to a particular template, so that the same subscriptions are recalled when I switch back to a template I have previously set up.
+* In cases where I change from one screen template to another screen template with equivalent fields (i.e. fields that accept the same type of content, such as graphics), I want Concerto 2 to carry over my field settings for those equivalent fields and automatically populate my new template with the same subscription settings, so that I do not have to tediously recreate the same subscriptions myself.
+> These previous two stories might create conflicts, so we may want to just pick one to use as our strategy when changing from one template to another and remove the other story. /brz

@@ -14,6 +14,10 @@ Each list of stories starts with the most basic requirements for that part of Co
 > TLDR: Content mapped to one or more feeds; Field titles editable; Private feeds; Nested feeds
 
 
+## Adding Content
+* I want to have the capability to batch upload multiple images at a time so that I don't have to manually (and tediously) upload large collections of photos and other graphics one at a time.
+
+
 ## Browsing Content
 * I want to be able to browse content without having to log into Concerto 2 so that I can view content without even having to create an account (i.e. as a "visitor").
 * I want to be able to view Concerto 2 in grid and table views so that I can browse content both visually and with an extra level of key details (e.g. title, submitter, date submitted, moderator(s), moderation status).

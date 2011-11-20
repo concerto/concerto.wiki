@@ -45,3 +45,5 @@ Each list of stories starts with the most basic requirements for that part of Co
 * I want an easy setup wizard for newly deployed screens that allows me to configure them (locally via mouse/keyboard or via HTTP over my network) to connect to my Concerto installation so that I don't need to spend time taking down locations and MAC addresses for each screen I deploy.
 
 > TLDR: Basic web browser access to screen content; customized Concerto Linux distro; setup wizard for new screens
+
+> We need to establish/reaffirm the distinct roles that the client and server play with respect to displaying content.  My current feeling is that it makes sense for the server to figure out the ordering of content that must be displayed by the client within a certain window of time in the future by applying the shuffle algorithm and incorporating specific overrides that need to be taken into account.  Then the client can just be responsible for figuring out how to display that content correctly.  But I won't claim to understand the specifics here - we should discuss together.  /brz

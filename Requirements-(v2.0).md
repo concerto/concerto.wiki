@@ -25,6 +25,10 @@ Each list of stories starts with the most basic requirements for that part of Co
 
 ## Moderating Content
 * I want to approve a piece of content submitted to one of my feeds so that I can act as the gatekeeper for whether or not that content should appear within feeds for which I have moderation privileges.
+* Approve All
+* Trusted Sources
+* I want to have a grid view and table view for all content that is in my moderation queue so that I can flip between a more visual presentation and one that presents more overt details for each submission.
+
 
 ## Viewing and Changing Screens
 

@@ -27,7 +27,6 @@ Each list of stories starts with the most basic requirements for that part of Co
 * I want to approve a piece of content submitted to one of my feeds so that I can act as the gatekeeper for whether or not that content should appear within feeds for which I have moderation privileges.
 
 ## Viewing and Changing Screens
-* I want to change the screen resolution for a screen inside Concerto 2 so that I can make the resolution match hardware settings or other size constraints of the screen outside of the Concerto 2 Panel.
 
 ## Modifying Screen Subscriptions
 * I want my field subscriptions to be saved to a particular template so that the same subscriptions are recalled when I switch back to a template I have previously set up.

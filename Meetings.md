@@ -1,5 +1,25 @@
 https://plus.google.com/hangouts/extras/talk.google.com/concerto-dev _or_ #concerto-dev on freenode (if the hangout doesn't work).
 
+2011-11-20
+----------
+4:00 PM EST
+
+August is pushing through workflow and requirement identification, similar to the path he was on a few weeks ago.  He spent much time working on the screen end of things, discussing content time lining and screen event scheduling.
+
+* Special timed events, like EMS and template rotation, are going to be handled via plugins instead of being core functionality.  The thought being that these are exceptions to everyday use cases, and developing a UI to facilite these generic actions will be really confusing to people.  A strong plugin system should make things very transparent  (i.e. tell you the EMS system is active, how it's configured) and give you controls to change them (i.e. registering the template rotation form on the screen#edit page).
+* Content will be shuffled on the server, and again will be something that can be changed with different modules.  A sample interface would might take an array of subscriptions and return an array of content (or something like that).  We'll likely start with a port of Concerto 1's quantity weighting (vs the earlier frequency weighting).  Server-side shuffling makes it easier to introduce additional sorting types, and lets us implement it much more consistently across devices (i.e screensaver).
+
+Brian M is carrying the authorization torch, flushing out more of the system-wide authorization and sample implementations.  Progress is being tracked [here](https://github.com/concerto/concerto/wiki/Auth-Implementation).  This should be done in two weeks.
+
+Brian Z has been leading the wireframe effort, holding hangouts with approximately everyone to review designs and get others involved in the process.  He's revisited the browse content system and is pretty comfortable with it, but has started the requirement documentation to help get everyone on the same page with what Concerto 1 will do for users.
+
+* BrZ's going to work to finish up a first pass requirements over the next few days, at which point BAM will integrate them into GitHub Issues.
+* He (BrZ) will also be blogging about some of the content/feed requirements that we've agreed upon for approximately ever.
+
+Haris has been working on lots of wireframes, and doing some exciting stuff with content moderation.  He's cooking up a 'Trusted Submitter' system that would bubble content from frequently approved users to the top of a moderation list for faster approval under the premise that they know what they're doing and are more likely to follow the rules.  Not so much progress on screen.js to report, but he's going to start brainstorming.
+
+Kenley is exploring hardware for Con Moto, and Zach has taken ownership of the Concerto Screensaver project.  Good luck to both :-P
+
 
 2011-11-06
 ----------

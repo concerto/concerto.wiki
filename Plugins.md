@@ -4,6 +4,9 @@ To make sure that Concerto is both flexible and uncluttered, some functionality 
 
 _If you have any ideas for something that might make a useful plugin, please list below even if you think it is kind of far-out. This way, we can make sure that the architecture is as flexible as it will need to be._
 
+## VIDEO CONTENT
+Concerto will support video uploads via  plugin, because approximately everyone wants them but we don't want to require the additional overhead of the ffmpeg setup for everyone by default.  This is also serving as the proof-of-concept for *content type* plugins.
+
 ## Emergency Broadcast (EMS)
 
 This plugin would allow for taking over all screens to display an emergency message. It should be highly configurable, allowing automated polling of a local system, but also allowing users with sufficient privileges to log in and post an alert.

@@ -23,3 +23,9 @@ To avoid cluttering admin panel code areas, the interface can be implemented in 
 1. Screen requests /frontend. The result is the generic Frontend application. Once loaded, the Screen will never navigate away from this page.
 2. The Frontend application makes a request to /frontend/config, passing along identification/credentials, to get data about the screen, including template background and style info, and field arrangement and types. This request will recur periodically to make sure that any changes to the screen are reflected in a timely manner. 
 3. For each field, the Frontend application makes a request to /frontend/timeline, sending information about the field. The response will consist of a sequence of content (as determined by the appropriate sorting algorithms) and the duration for which each piece of content is to be displayed. When any field is almost at the end of its timeline, it will request a new timeline. If the server is not reachable, however, the old timeline may simply be repeated.
+
+***
+
+* I'm fairly not sure I'm a fan of downloading the timeline client side, or even relying on an exposed timeline by default because it forces any content ordering algorithm to operate on the entire set of available content and has consequences for moderation and expiration.  I like next_content better, or something less stateful, where we can build a historical timeline client-side for offline / rewind purposes. ~BAM
+
+* Maybe we can do this RESTfully by using URLs like /frontend (handles auth/ident/bootstrap only), then to /frontend/<screen_id>/config, /frontend/<screen_id>/fields/<field_id>/next_content. ~BAM

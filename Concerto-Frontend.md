@@ -26,6 +26,6 @@ To avoid cluttering admin panel code areas, the interface can be implemented in 
 
 ***
 
-* I'm fairly not sure I'm a fan of downloading the timeline client side, or even relying on an exposed timeline by default because it forces any content ordering algorithm to operate on the entire set of available content and has consequences for moderation and expiration.  I like next_content better, or something less stateful, where we can build a historical timeline client-side for offline / rewind purposes. ~BAM
+* I'm not sure I'm a fan of downloading the timeline client side, or even relying on an exposed timeline by default because it forces any content ordering algorithm to operate on the entire set of available content and has consequences for moderation and expiration.  I like next_content better, or something less stateful, where we can build a historical timeline client-side for offline / rewind purposes. ~BAM
 
 * Maybe we can do this RESTfully by using URLs like /frontend (handles auth/ident/bootstrap only), then to /frontend/<screen_id>/config, /frontend/<screen_id>/fields/<field_id>/next_content. ~BAM

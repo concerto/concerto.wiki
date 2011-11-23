@@ -1,6 +1,5 @@
 To make sure that Concerto is both flexible and uncluttered, some functionality not directly related to the general case of putting content on screens will be relegated to plugins. "Plugin" is a pretty broad term, but for us really does mean any piece of code or content that extends Concerto's functionality.
 
-
 # Potential Plugins
 
 _If you have any ideas for something that might make a useful plugin, please list below even if you think it is kind of far-out. This way, we can make sure that the architecture is as flexible as it will need to be._
@@ -16,6 +15,12 @@ This plugin would need to hook into the [[Frontend|Concerto Frontend]] settings 
 This plugin would allow screen administrators to enable "alternate configurations" of their screens. This might include changing templates for special events, or switching to a dedicated feed during a particular period of time.
 
 This plugin would need to hook into the [[Frontend|Concerto Frontend]] settings action in order to replace the template and subscriptions on screen for which it is enabled.
+
+## Ordered Feeds
+
+Basically, allow feed moderators to determine a pre-set order for content in their feed.
+
+This would require getting into either the moderation view or a different view to allow a UI for changing the feed's order. The order would need to be stored either in a new table or in a new attribute on the Submission table. Finally, there would need to be a hook into the [[Frontend|Concerto Frontend]] timeline generator to decide the order for the content and define how to merge with other feeds appearing in the same field as this one.
 
 ## Plasma Burnout Prevention
 

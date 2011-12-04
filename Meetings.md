@@ -1,5 +1,25 @@
 https://plus.google.com/hangouts/extras/talk.google.com/concerto-dev _or_ #concerto-dev on freenode (if the hangout doesn't work).
 
+2011-12-04
+----------
+4:00 PM EST
+
+August has been having some technical discussions on the plugin architecture and the screen frontend.
+
+Brian M has been doing much of the same as August, with some additional work on the Google TV front.
+
+Brian Z was busy with Thanksgiving, but has picked up the Browse Content torch and is leading efforts on that front.  He'll have some exciting changes soon.  He also posted a blog about our use of Github.
+
+Haris is a bit tired, perhaps hungover.  He's been swamped with work, but will be starting the Wiki page to discuss the screen JS by this Wednesday.
+
+Kenley is busy with finals.
+
+Kyle is working in the kiosk but is running into a roadblock because it is locked in the server closet in Troy and Kyle is in New Hampshire.
+
+Zach is working on graduating, but as he wraps that up he'll focus on the user/group membership.  The screensaver's on his radar, which is good because it's off of Brian M's.
+
+We're going to try meeting weekly instead of bi-weekly, so we'll chat next Sunday as well.
+
 2011-11-20
 ----------
 4:00 PM EST

@@ -20,11 +20,12 @@ Each list of stories starts with the most basic requirements for that part of Co
 
 ## Browsing Content
 * I want to be able to browse content without having to log into Concerto 2 so that I can view content without even having to create an account (i.e. as a "visitor").
-* I want to be able to view Concerto 2 in grid and table views so that I can browse content both visually and with an extra level of key details (e.g. title, submitter, date submitted, moderator(s), moderation status).
+* I want to be able to view Concerto 2 content in a tabular view by default that shows a thumbnail (if applicable) and other details so that I can quickly peruse content in a manner that combines a visual element with essential CMS details.
+* I want to be able to click on any Concerto 2 content in a table view to enter an enlarged view that takes up most of the screen and also includes controls applicable to the part of the application I am viewing so that I can concentrate exclusively on this single piece of content and look at a whole string of content without ever leaving the zoomed-in view.
 * I want to be able to see any sub-feeds that are children of the current feed in the user interface so that I can quickly navigate to them from the parent feed.
 * I want to see a breadcrumb view of all feeds that are ancestors of the current feed so that I can understand how this feed fits into the overall hierarchy AND quickly jump from this feed to any other within the breadcrumb bar.
 
-> TLDR: Non-authenticated content browsing; "Wall" view of content; Breadcrumb view of feed hierarchy
+> TLDR: Non-authenticated content browsing; tabular view of content plus a zoomed-in view; Breadcrumb view of feed hierarchy
 
 
 ## Moderating Content

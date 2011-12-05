@@ -25,7 +25,6 @@ To avoid cluttering admin panel code areas, the interface can be implemented in 
 3. For each field, the Frontend application makes a request to /frontend/timeline, sending information about the field. The response will consist of a sequence of content (as determined by the appropriate sorting algorithms) and the duration for which each piece of content is to be displayed. When any field is almost at the end of its timeline, it will request a new timeline. If the server is not reachable, however, the old timeline may simply be repeated.
 
 ***
+*  Maybe we can do this RESTfully by using URLs like /frontend (handles auth/ident/bootstrap only), then to /frontend/:screen_id/config, /frontend/:screen_id/fields/:field_id/next_content. ~BAM
 
 * I'm not sure I'm a fan of downloading the timeline client side, or even relying on an exposed timeline by default because it forces any content ordering algorithm to operate on the entire set of available content and has consequences for moderation and expiration.  I like next_content better, or something less stateful, where we can build a historical timeline client-side for offline / rewind purposes. ~BAM
-
-* Maybe we can do this RESTfully by using URLs like /frontend (handles auth/ident/bootstrap only), then to /frontend/<screen_id>/config, /frontend/<screen_id>/fields/<field_id>/next_content. ~BAM

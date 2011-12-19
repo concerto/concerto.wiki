@@ -4,6 +4,8 @@
 
 /brz: I've thought for a while that this is an interesting case for a plugin that adds functionality to screen hardware and the Concerto front end (screen.js territory).  While I don't personally see this as core functionality, I think the use cases are compelling.
 
+--BAM: I agree, it's certainly not a piece of core functionality; but I think it's something we can certainly handle with a well designed screen.js / plugin system.
+
 A few use cases that come to mind - 
 
 1. Screen hanging in dining location showing a portion of the menu.  Sidebar / Ticker / etc shows "For the full menu, including nutrtitional information, scan the QR code below".  Upon scanning the code you're taken to a page external to Concerto, like menu.html#pasta if the slide was currently highlighting the pasta options.

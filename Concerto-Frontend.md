@@ -16,13 +16,41 @@ Use of third-party libraries will likely be critical to developing the Frontend.
 
 # Application Interface Proposal
 
-_Still a rough idea, let's see if we can't flesh this out a little more._
+For a basic Concerto Screen, the browser will first load the [[Concerto HTML/javascript application|Screen----JS]]. For full security, the application should be provided the following from a local data source (or hash-argument to the browser) 
 
-To avoid cluttering admin panel code areas, the interface can be implemented in a dedicated Frontend controller. Normal operation would consist of the following steps:
+* Screen ID
 
-1. Screen requests /frontend. The result is the generic Frontend application. Once loaded, the Screen will never navigate away from this page.
-2. The Frontend application makes a request to /frontend/config, passing along identification/credentials, to get data about the screen, including template background and style info, and field arrangement and types. This request will recur periodically to make sure that any changes to the screen are reflected in a timely manner. 
-3. For each field, the Frontend application makes a request to /frontend/timeline, sending information about the field. The response will consist of a sequence of content (as determined by the appropriate sorting algorithms) and the duration for which each piece of content is to be displayed. When any field is almost at the end of its timeline, it will request a new timeline. If the server is not reachable, however, the old timeline may simply be repeated.
+* Pre-shared secret key unique to this screen
+
+
+ The application will act as the client for the upcoming transactions, which will take place using asynchronous requests.
+
+
+1. Client GETs /frontend/:screen_id/auth_request.json?host_challenge=:host_challenge
+
+    * :screen_id is a unique identifier for the Concerto Screen
+
+    * :host_challenge is a randomly generated challenge string for the screen to sign
+
+    * Response from host:
+
+        * :host_hash, which is :host_challenge hashed with the secret key for this screen
+
+        * :client_challenge, a randomly generated string that the client must now hash
+
+2. If the host's hash matches, the client GETs /frontend/:screen_id/auth_complete.json?client_hash=:client_hash
+
+    * :client_hash is the hash of the pre-shared screen key with the :client_challenge
+
+    * If the hash matches, the host responds by indicating a successful status and setting a session cookie for the host
+
+3. The client GETs /frontend/:screen_id/config.json (with configuration cookie).
+
+    * If the cookie is valid, the host responds with general settings, backgroud information, and field information.
+
+    * This request will recur periodically to make sure that any changes to the screen are reflected in a timely manner. 
+
+4. For each field, the client will make a request to /frontend/:screen_id/fields/:get_content?num=:num. The response will consist of an array of the next :num items (as determined by the appropriate sorting algorithms) to be displayed and the duration for each. If :num is omitted, it will default to 1. The request will be repeated every time more content is needed. If the server is not reachable the client may loop previously-shown content for that field. 
 
 ***
 *  Maybe we can do this RESTfully by using URLs like /frontend (handles auth/ident/bootstrap only), then to /frontend/:screen_id/config, /frontend/:screen_id/fields/:field_id/next_content. ~BAM

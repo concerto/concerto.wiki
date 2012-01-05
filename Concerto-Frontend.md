@@ -45,7 +45,7 @@ For a basic Concerto Screen, the browser will first load the [[Concerto HTML/jav
 
     * If the hash matches, the host responds by indicating a successful status and setting a session cookie for the host
 
-3. The client GETs /frontend/:screen_id/config.json (with configuration cookie).
+3. The client GETs /frontend/:screen_id/setup.json (with configuration cookie).
 
     * If the cookie is valid, the host responds with general settings, backgroud information, and field information.
 

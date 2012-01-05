@@ -17,6 +17,7 @@ Zach has a few bugs on his plate.
 Andrew has made significant progress on a Fedora-based client.  He's going to keep fine-tuning it and start exploring the client-side configuration server soon.
 
 **screen.js**
+
 * Will likely be written in a stronger OO framework that forces better principles than jQuery alone.  Brian M has suggested Google's Closure library while BrZ has suggested Backbone.  Mike D knows the names of a few others, and we'll start discussing what we want to use on the Concerto dev mailing list.
 * Can render content differently [i.e. different calendar views] by storing rendering "options" (intentionally vague) in the subscriptions model.  These options could be used to render the content in JavaScript on the screens or server-side in the Rails app.
 * The frontend will be integrated into the Rails app like anything else, but it'll likely be mostly static.

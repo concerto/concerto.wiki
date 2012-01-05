@@ -13,6 +13,7 @@ Use of third-party libraries will likely be critical to developing the Frontend.
 
 * JQuery (which was used by Concerto v1)
 * Google's Closure
+* Backbone
 
 # Application Interface Proposal
 

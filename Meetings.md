@@ -1,5 +1,27 @@
 https://plus.google.com/hangouts/extras/talk.google.com/concerto-dev _or_ #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-01-04
+----------
+9:00 PM EST
+
+Brian M has been working on the concerto-signage server, it's having stability problems.  He's also spent a few minutes cleaning up graphical content rendering, and will likely keep cleaning things up as they get developed.  Zach has pointed out that the ci app isn't working, Brian needs to restart the delayed_job thingy.
+
+Brian Z is feeling sick, but has been working on some widgets for quick drop-down selection of things like feeds which we'll be able to use application-wide, but specifically in the browse content and moderate content pages where you might want to "jump" to a feed quickly.
+
+Haris is working on the date/time picker; the same one that has been broken for months.
+
+Mike D has drawn up some documentation for the [Concerto Frontend](https://github.com/concerto/concerto/wiki/Concerto-Frontend) which is pretty cool.  He's going to think about implementing it.
+
+Zach has a few bugs on his plate.
+
+Andrew has made significant progress on a Fedora-based client.  He's going to keep fine-tuning it and start exploring the client-side configuration server soon.
+
+**screen.js**
+* Will likely be written in a stronger OO framework that forces better principles than jQuery alone.  Brian M has suggested Google's Closure library while BrZ has suggested Backbone.  Mike D knows the names of a few others, and we'll start discussing what we want to use on the Concerto dev mailing list.
+* Can render content differently [i.e. different calendar views] by storing rendering "options" (intentionally vague) in the subscriptions model.  These options could be used to render the content in JavaScript on the screens or server-side in the Rails app.
+* The frontend will be integrated into the Rails app like anything else, but it'll likely be mostly static.
+
+
 2011-12-04
 ----------
 4:00 PM EST

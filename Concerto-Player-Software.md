@@ -92,3 +92,32 @@ This is a new idea since Concerto V1. The proposal is to use a lightweight local
 ## Local control daemon
 
 This process would be responsible for launching and monitoring the web browser, as well as turning the screen on and off. It will also likely have responsibilities related to configuration and firmware updates; these functions may or may not be tied in with the configuration server.
+
+# Development / Implementation Details
+
+## Base System
+We've created a Fedora kickstart file, based on the XFCE spin, that will generate a live CD starting Chrome in kiosk mode, pointing at a given URL. This needs to be extended to include the configuration server. The `unclutter` package is installed to hide the cursor. X11 settings are presently autodetected by the live CD's built-in facilities. The live CD can be installed to a flash drive using an included shell script provided by Fedora.
+
+## Boot Process (current)
+Boot process is provided by the Fedora live CD; existing code does not modify the default Fedora boot process. gdm is started in auto-login mode and starts xfce. A `chrome-kiosk.desktop` file in `~/.config/autostarts` runs Chromium as `chromium-browser --kiosk --app <url>`.
+
+## Initialization
+When a user powers on the screen, the browser should be pointed at some 'magic' URL on the local configuration server. This will determine whether the screen has been configured or not. If it has been configured, the configuration server will redirect the user to the appropriate URL. If not, the user will be redirected to a configuration form.
+
+The initial configuration display should prominently display the client's IP address. Fields should also be provided for inputting static IP configuration data.
+
+Oddball use case: what if we're on a network without DHCP, and local entry isn't feasible? Is this a use case we want to consider? APIPA or IPv6 link-local addressing come to mind as possible solutions to this problem.
+
+## Configuration server
+If the configuration file is JSON, the configuration server can be super simple. It just needs to be able to GET and PUT the configuration file (only for authenticated users of course), and serve up static HTML and JavaScript.
+
+When the configuration file is saved, data in system configuration files (network settings, etc.) needs to be updated somehow. 
+
+## Networking
+NetworkManager may have to go, unless we can figure out how to generate a NetworkManager config from the configuration server. If this approach does work, wifi should be easy to support.
+
+## Local control daemon
+This will need to receive data from the server, either by HTTP polling or some other method, regarding whether the screen is supposed to be on or off.
+
+## X Configuration
+The player needs to be able to pull down X configuration files before gdm starts up. This can maybe happen from /etc/rc.local.

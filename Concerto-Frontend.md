@@ -26,6 +26,7 @@ For a basic Concerto Screen, the browser will first load the [[Concerto HTML/jav
 
  The application will act as the client for the upcoming transactions, which will take place using asynchronous requests.
 
+0. /frontend/:screen_id bootstraps this entire process.
 
 1. Client GETs /frontend/:screen_id/auth_request.json?host_challenge=:host_challenge
 
@@ -51,7 +52,7 @@ For a basic Concerto Screen, the browser will first load the [[Concerto HTML/jav
 
     * This request will recur periodically to make sure that any changes to the screen are reflected in a timely manner. 
 
-4. For each field, the client will make a request to /frontend/:screen_id/fields/:field_id/get_content?num=:num. The response will consist of an array of the next :num items (as determined by the appropriate sorting algorithms) to be displayed and the duration for each. If :num is omitted, it will default to 1. The request will be repeated every time more content is needed. If the server is not reachable the client may loop previously-shown content for that field. 
+4. For each field, the client will make a request to /frontend/:screen_id/fields/:field_id/content?num=:num. The response will consist of an array of the next :num items (as determined by the appropriate sorting algorithms) to be displayed and the duration for each. If :num is omitted, it will default to 1. The request will be repeated every time more content is needed. If the server is not reachable the client may loop previously-shown content for that field. 
 
 ***
 *  Maybe we can do this RESTfully by using URLs like /frontend (handles auth/ident/bootstrap only), then to /frontend/:screen_id/config, /frontend/:screen_id/fields/:field_id/next_content. ~BAM

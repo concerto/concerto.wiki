@@ -15,6 +15,7 @@ h2. Concerto 2 Detailed Design Resources
 _Remember, nothing is set in stone at this point, so take what you read with a grain of salt._
 
 * [[Database Schema|Database Schema]]
+* [[Concerto Frontend (screen JS, shuffle algorithms, display of content)|Concerto-Frontend]]
 * [[Rendering Content]]
 * [[Authentication|Authentication]]
 * [[Authorization|Authorization]] and [[Auth Implementation]]

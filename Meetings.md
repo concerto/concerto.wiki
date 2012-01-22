@@ -1,5 +1,22 @@
 https://plus.google.com/hangouts/extras/talk.google.com/concerto-dev _or_ #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-01-22
+----------
+4:00 PM EST
+
+August - Not much to report.
+Brian M - Implemented the routes for the Frontend.  Working with BrZ on writing jQuery plugins for simple UI tasks.
+BrZ - Would like to _finish browse content next week_.  Would like everyone to start filling in issues in GitHub.  Work is being intense.
+Charlie - Successfully built LiveCD, going to sync with Andrew to clarify some steps.  Going to refresh hardware spec ASAP.
+Haris - Has been fixing the date and time pickers.  Will be cleaning up the buttons a bit too.
+Mike D - Firmly grounded, but will be playing with the Rails behind Frontend.
+
+**Frontend** - Brian M is going to move forward with Google Closure, which we'll re-evaluate in 2 weeks to see if he's being crazy or not.
+
+**Coding Standards** - We should use 2 spaces for indentations everywhere!!!!
+
+**Content Shuffling** - We discussed this extensively.  Mike D will be putting up a wiki page outlining what we agreed on.
+
 2012-01-04
 ----------
 9:00 PM EST

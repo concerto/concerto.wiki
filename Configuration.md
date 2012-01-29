@@ -18,7 +18,7 @@ _This list is at least initially based on the Concerto 1 configuration parameter
 * **Open Sign-up** - Will users be able to sign themselves up and participate, or will they require an invite or at least confirmation? 
 * **Notification configuration** - This may pan out to include enabling digests, etc.
 * **Require SSL** - The webserver will have to be configured to support SSL, but we can force rails to refuse requests when SSL is not in use.
-* **Default Content Duration** - Is this still relevant?
+* **Default Content Duration** - Is this still relevant? Yes. ~BAM
 * **Default Subscription Weight** - Is this still relevant?
 * **Ticker Character Limit**
 * **Media size limit**

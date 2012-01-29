@@ -18,6 +18,8 @@ Kenley - Nothing to report.
 
 Zach - Making progress on Membership#new.  Going to be picking the correct membership level based on who creates the membership (i.e. group owner auto approved, others enter pending state).
 
+Mike D - Spent the week getting Rails 3.2 working on his laptop.
+
 
 2012-01-22
 ----------

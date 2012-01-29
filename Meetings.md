@@ -1,5 +1,24 @@
 https://plus.google.com/hangouts/extras/talk.google.com/concerto-dev _or_ #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-01-29
+----------
+4:00 PM EST
+
+August - Not much to report.  Chatted with DiTore about multipart content.
+
+Brian M - Small commits this week on Rails 3.2.1
+
+BrZ - Hoping to finish content browse over the next day or two.  Going to be adding in some system-wide UI elements to facilitate this.
+
+Haris - Finished up work on date time controls.  Going to be working instep with BrZ to finish up Browse Content.
+
+Jon - Nothing to report.
+
+Kenley - Nothing to report.
+
+Zach - Making progress on Membership#new.  Going to be picking the correct membership level based on who creates the membership (i.e. group owner auto approved, others enter pending state).
+
+
 2012-01-22
 ----------
 4:00 PM EST

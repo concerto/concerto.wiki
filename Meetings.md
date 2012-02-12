@@ -1,5 +1,23 @@
 https://plus.google.com/hangouts/extras/talk.google.com/concerto-dev _or_ #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-02-12
+----------
+4:00 PM EST
+
+August - Siting on two tickets, might do some work now that he's conquered Disney again.
+
+BrZ - Finishing Browse Content today, going to be working on a bit more of overall architecture.  Also chatted with Michael O'Neill @ RPI, we'll try and see if he'll be a Trusted Tester for V2.
+
+Brian M - Supporting the Browse Content work, also working on the Frontend.  Needs to write more JavaScript.
+
+Charlie - Working on a hardware spec.
+
+Kenley - Would like to see ConMoto as a plugin for the Frontend.  Brian M will keep this in mind.
+
+Mike D - Working on random content retrieval for frontend, will implement more formal shuffling mechanism later.
+
+Zach - Making substantial progress on his tickets.
+
 2012-01-29
 ----------
 4:00 PM EST

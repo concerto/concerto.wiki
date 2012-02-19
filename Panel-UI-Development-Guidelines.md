@@ -1,6 +1,6 @@
 ### The guidelines below have been established to ensure that all views within the Concerto 2 Panel follow consistent conventions.  Look below for markup samples and general pointers about the way the Concerto 2 user interface is designed.
 
-# The Concerto Panel
+# Primary Interface Patterns
 
 ## Content Cells
 The primary UI construct for views in the Concerto 2 Panel is the **content cell**.  The main stylesheet attributes for these content cells are defined in `app/assets/stylesheets/application/layout/contentcell.scss.erb`.  The main element to create the content cell is a `<section>` tag with CSS class `C`.
@@ -43,6 +43,8 @@ And here's a variant that only has one large content column and no left sidebar:
 
 ## Top Bar
 The Top Bar is the global navigation within the Concerto 2 Panel.  All major parts of the application are linked through this navigation bar, which floats at the top of every page.
+
+# Specific Views
 
 ## Browse Content
 Browse Content is the interface for finding and viewing all content in the Concerto 2 Panel.  This interface is designed to be fast and flexible.

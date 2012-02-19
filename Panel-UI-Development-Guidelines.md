@@ -1,4 +1,4 @@
-### The guidelines below have been established to ensure that all views within the Concerto 2 Panel follow consistent conventions.  Look below for markup samples and general pointers about the way the Concerto 2 user interface is designed.
+### Work in Progress: These guidelines have been established to ensure that all views within the Concerto 2 Panel follow consistent conventions.  Look below for markup samples and general pointers about the way the Concerto 2 user interface is designed.
 
 ***
 

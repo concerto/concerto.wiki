@@ -46,8 +46,6 @@ And here's a variant that only has one large content column and no left sidebar:
 ## Top Bar
 The Top Bar is the global navigation within the Concerto 2 Panel.  All major parts of the application are linked through this navigation bar, which floats at the top of every page.
 
-
-
 ***
 
 # Specific Views

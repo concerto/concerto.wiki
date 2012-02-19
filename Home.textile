@@ -9,6 +9,7 @@ h2. Concerto 2 Development Resources
 * [[Concerto 2 Goals|Concerto 2 Goals]]
 * [[Roadmap|Roadmap]]
 * [[Requirements (v2.0)]]
+* [[User Interface Development Guidelines]]
 
 h2. Concerto 2 Detailed Design Resources
 

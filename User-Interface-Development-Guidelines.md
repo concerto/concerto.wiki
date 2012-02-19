@@ -3,7 +3,7 @@
 # The Concerto Panel
 
 ## Content Cells
-The primary UI construct for views in the Concerto 2 Panel is the **content cell**.  The main stylesheet attributes for these content cells are defined in `app/assets/stylesheets/application/layout/contentcell.scss.erb`.
+The primary UI construct for views in the Concerto 2 Panel is the **content cell**.  The main stylesheet attributes for these content cells are defined in `app/assets/stylesheets/application/layout/contentcell.scss.erb`.  The main element to create the content cell is a `<section>` tag with CSS class `C`.
 
 Here's an example of some markup that creates a content cell with a sidebar:
 
@@ -25,6 +25,21 @@ Here's an example of some markup that creates a content cell with a sidebar:
       </div>
     </section>
 
+And here's a variant that only has one large content column and no left sidebar:
+
+    <section class="C no">  # add the CSS class 'no' to the content cell 
+                            # to adjust spacing to account for a lack of sidebar
+      <header>
+        Header Text Goes Here
+      </header>
+      <div class="C-cont"> 
+        <article>
+          Content for page goes here
+        </article>
+
+        <div class="clear"></div>  # this is used to clear the two floated columns
+      </div>
+    </section>
 
 ## Top Bar
 The Top Bar is the global navigation within the Concerto 2 Panel.  All major parts of the application are linked through this navigation bar, which floats at the top of every page.

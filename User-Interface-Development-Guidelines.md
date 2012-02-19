@@ -48,5 +48,6 @@ The Top Bar is the global navigation within the Concerto 2 Panel.  All major par
 Browse Content is the interface for finding and viewing all content in the Concerto 2 Panel.  This interface is designed to be fast and flexible.
 
 ## Basic View + Edit Pages
-All basic pages for CRUD operations (Create, Read, Update, Delete) follow a similar layout within the Panel. 
+All basic pages for CRUD operations (Create, Read, Update, Delete) follow a similar layout within the Panel.
+ 
 * Only use the light blue left sidebar for presenting information, action buttons, and inline edit forms that you want to present on the same page as something that appears in the main content area to the right of the screen.  **Never use the sidebar for navigational elements other than action buttons (for example, don't put a vertical tab menu in the sidebar!).  Instead of placing navigation in the sidebar, use horizontal tabs like you see on the Browse Content pages for listing out sub-feeds.**

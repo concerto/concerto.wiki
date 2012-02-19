@@ -1,5 +1,7 @@
 ### The guidelines below have been established to ensure that all views within the Concerto 2 Panel follow consistent conventions.  Look below for markup samples and general pointers about the way the Concerto 2 user interface is designed.
 
+***
+
 # Primary Interface Patterns
 
 ## Content Cells
@@ -43,6 +45,8 @@ And here's a variant that only has one large content column and no left sidebar:
 
 ## Top Bar
 The Top Bar is the global navigation within the Concerto 2 Panel.  All major parts of the application are linked through this navigation bar, which floats at the top of every page.
+
+***
 
 # Specific Views
 

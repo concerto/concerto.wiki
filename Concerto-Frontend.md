@@ -7,13 +7,7 @@ The Concerto Frontend is the software that does the actual display of content on
 
 # Technology
 
-The Concerto Frontend will use HTML and Javascript to render content.
-
-Use of third-party libraries will likely be critical to developing the Frontend. Some ideas to consider:
-
-* JQuery (which was used by Concerto v1)
-* Google's Closure
-* Backbone
+The Concerto Frontend will use HTML and Javascript to render content.  Currently we are using Google Closure, but consideration was given to jQuery (used in Concerto 1) and Backbone.
 
 # Application Interface Proposal
 

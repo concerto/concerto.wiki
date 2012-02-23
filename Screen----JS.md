@@ -30,11 +30,3 @@
 * Touch-based UI elements:
 * Web View (iFrame-esque.....BUT NOT THOSE RUDDY iFRAMES) for Google Maps, anything else we might want to show
 * Hardware-based input (buttons, Kinect, etc)
-
-## Content Events
-1. FIRE Start Loading Content, start loading the content.
-2. FIRE Finish Loading Content when the content has been "loaded".  Meter loading time.
-3. Field catches finish loading.  content.render() => div for field.
-4. FIRE Start Rendering Content, field begin transitions to content.
-5. FIRE Finish Rendering Content.
-6. FIRE Stop Rendering Content (for the old piece of content).

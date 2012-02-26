@@ -1,5 +1,23 @@
 https://plus.google.com/hangouts/extras/talk.google.com/concerto-dev _or_ #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-02-26
+----------
+4:00 PM EST
+
+Brian M - Making lots of progress on the frontend, showing some fake boxes in his boxes and stuff.
+
+BrZ - To help Brian M get real boxes in his boxes he's working on the screen controller with subscription management.
+
+Haris - Nothing that BrZ hasn't mentioned.
+
+Kenley - Working on recruiting RPI students to work on Concerto.
+
+Mike D - Going to start working on the frontend content retrieval code.
+
+Zach - Finishing up his bugs with tests.
+
+We also briefly discussed using the Screen Frontend JavaScript for pages where we'd like to show a mini screen, but agreed to put this off a bit until we've developed the JS a bit more.
+
 2012-02-12
 ----------
 4:00 PM EST

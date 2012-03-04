@@ -1,5 +1,21 @@
 https://plus.google.com/hangouts/extras/talk.google.com/concerto-dev _or_ #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-03-05
+----------
+4:00 PM EST
+
+Brian M - Added some code to render different content types in the frontend.  Also added logging to figure out what's going on.  Needs to write documentation and setup and hardware meeting.
+
+BrZ - Haris and he will be finishing up the Screens, Templates, and Subscriptions area of the application tomorrow; at least pushing out a solid first pass (nothing fancy).
+
+Kenley - Working on getting some Concerto Motion build information up to date.  Also working on recruiting some RPI students.
+
+Mike B - Suggests we pitch Concerto to RCOS, Brian M will follow up on this.  Going to work on updating / creating setup docs.  BrZ will get him up to speed on the project later this week.
+
+Zach - Is working on writing some tests.  He know understands the magic that is test driven development, which is somewhat ironic since he already wrote & committed untested code.
+
+Brian M and Brian Z are going to coordinate Google Summer of Code stuff.
+
 2012-02-26
 ----------
 4:00 PM EST

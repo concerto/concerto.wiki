@@ -30,6 +30,11 @@ _Difficulty_: Medium.  _Language_: RoR + JavaScript w/ jQuery. Currently users h
 _Difficulty_: Easy to Hard, depending on the use case.  _Language_: RoR + JavaScript w/ jQuery. Concerto 2 will support a modular plugin architecture intended to allow developers to extend what gets displayed on Concerto screens and how in novel and powerful ways.  If you could create the most impactful broadcast medium in the world - a 21st century interactive billboard - how would it work?  This would involve proposing one or more plugins, fleshing out the requirements, and building them to work with the architecture.  Some common themes might include social media integration (displaying Google Plus, Facebook, Twitter, and other feeds on the screens dynamically), novel user interactivity (touch, gestures, NFC in smartphones to "save" something on a display for later), and distinct ways of displaying certain types of information (for instance, how should date-based events be displayed across the current week for readability and to make them most accessible to people looking at screens?).  The sky's the limit here.
 
 
+**Hardware Integrations**
+
+_Difficulty_: Medium to Hard.  Concerto operates with different types of display hardware: flat panel television screens, monitors, and small form factor PCs.  For accessibility by people who own and operate these hardware displays, integration of core functions into the Concerto 2 Web Panel is key.  Concerto PCs run Concerto Player software, a lightweight, Linux-based operating system distribution that allows the devices to drive the display of the Concerto frontend interface.  Part of this work may include the incorporation of hardware controls and remote management functions directly into the Concerto 2 Panel to enable auto-on, system reboots, and diagnostic reporting from within the browser.
+
+
 # Google TV Player
 
 **Native Content Rendering**

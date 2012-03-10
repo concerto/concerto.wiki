@@ -15,13 +15,19 @@ We're involved in 5 different codebases at the moment:
 
 # Concerto 2
 
+**Easy Content Creator**
+
+_Difficulty_: Hard.  _Language_: Ruby on Rails (RoR) + JavaScript w/ jQuery.  With the first version of the software, users often used desktop software (Adobe Photoshop, Illustrator, and InDesign; Powerpoint) to create graphical flyers to upload to Concerto as advertisements.  But they often asked for easier ways to create content for the platform.  What if we could build a content creator that would allow them to create advertisements without ever leaving the browser?  Perhaps we could develop a simple drag-and-drop interface that would support image uploads and save to common upload formats.  Users could even save their works of art as templates and reuse them later.
+
+
 **Template Creation Wizard** 
 
-_Difficulty_: Medium.  _Language_: RoR + JavaScript w/ jQuery. Currently users have to create an XML template descriptor manually and upload that with a template.  It would be really neat if users could just upload the graphic and drag-and-drop positions onto the Template.
+_Difficulty_: Medium.  _Language_: RoR + JavaScript w/ jQuery. Currently users have to create an XML template descriptor manually and upload that with a template.  It would be really neat if users could just upload the graphic and drag-and-drop positions onto the Template.  This could potentially work similarly to the Easy Content Creator above, just with fewer requirements since templates are basically image backgrounds with one or several fields drawn over the top to define where and how content can be displayed.
 
-**Graphical Content Creator**
 
-_Difficulty_: Hard.  _Language_: RoR + JavaScript w/ jQuery.  This is not easy, but BrZ dreamt of it once.
+**Plugins!**
+
+_Difficulty_: Easy to Hard, depending on the use case.  _Language: RoR + JavaScript w/ jQuery. Concerto 2 will support a modular plugin architecture intended to allow developers to extend what gets displayed on Concerto screens and how in novel and powerful ways.  If you could create the most impactful broadcast medium in the world - a 21st century interactive billboard - how would it work?  This would involve proposing one or more plugins, fleshing out the requirements, and building them to work with the architecture.  Some common themes might include social media integration (displaying Google Plus, Facebook, Twitter, and other feeds on the screens dynamically), novel user interactivity (touch, gestures, NFC in smartphones to "save" something on a display for later), and distinct ways of displaying certain types of information (for instance, how should date-based events be displayed across the current week for readability and to make them most accessible to people looking at screens?).  The sky's the limit here.
 
 
 # Google TV Player
@@ -30,7 +36,7 @@ _Difficulty_: Hard.  _Language_: RoR + JavaScript w/ jQuery.  This is not easy, 
 
 _Difficulty_: Medium.  _Language_: Java (Android SDK).  Instead of rendering all the content natively in the WebView browser, performance would likely improve if we used the native Java elements to render pieces of content we identified, like Concerto Graphic ->  Android Drawable (instead of HTML tag).
 
-**Cross Device Support**
+**Cross Device Support / Responsive Design**
 
 _Difficulty_: Easy.  _Language_: Java (Android SDK).  Concerto doesn't have to be limited to a TV, it could be displayed on a tablet (easily) or even a phone (with some work).
 

@@ -1,5 +1,21 @@
 https://plus.google.com/hangouts/extras/talk.google.com/concerto-dev _or_ #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-03-11
+----------
+4:00 PM EDT
+
+Brian M - Adding some logging code to the frontend.  Starting to render templates, need to move to content.
+
+Brian Z - Flushed out the wiki page for Google Summer of Code.  Also been working on the template / screen / subscription views.  The functionality is there but there are some enhancements to follow up on.
+
+Mike B - Working through the setup process and fixing encountered during the process.  Going to start documenting the setup process in the wiki so people have a guide to follow. 
+
+Haris - Pretty much done with the subscriptions partial, going to commit it like after the meeting.
+
+Zach - Got sidetracked this week.  Any trust and respect is probably lost, Zach got overwhelmed with recruiters this week.  As a result he'll be busy with interviews this week, but should be able to make some progress this upcoming week.
+
+Nathaniel - Finally on spring break, has time to do things. Has been working on the depthJS stuff that Kenley developed over the summer.  Looks like it'll need a lot of refactoring to work with the current version of things.
+
 2012-03-05
 ----------
 4:00 PM EST

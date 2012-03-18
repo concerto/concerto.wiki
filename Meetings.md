@@ -1,5 +1,17 @@
 https://plus.google.com/hangouts/extras/talk.google.com/concerto-dev _or_ #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-03-18
+----------
+4:00 PM EDT
+
+Brian M - The frontend now renders real content from the system.  Starting to extract some repeated code (image resizing) into libraries, needs to do more work on this front.
+
+Brian Z - Did a bunch of work earlier in the week enhancing the UI with a new tooltip plugin being used for jump-to-feed, template previews, and moderation.  He's going to go through and document some of the styling for this.  The subscription module is the biggest component to finish up, Brian is going to chase down Haris to finish this up over the next week or so.
+
+Mike B - Made some updates to the wiki cleaning up some of the installation documents.  Brian M + Brian Z are going to toss some documentation + simple bugs his way.
+
+Zach R - Finished implementing the content moderation tests, going to be heading back to the membership stuff.
+
 2012-03-11
 ----------
 4:00 PM EDT

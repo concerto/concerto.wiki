@@ -1,5 +1,17 @@
 https://plus.google.com/hangouts/extras/talk.google.com/concerto-dev _or_ #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-03-25
+----------
+4:00 PM EDT
+
+Haris K - Working to finish up the screen subscription partials.  Should have more time this week to finish stuff up.
+
+Brian Z - Integrating the qTip plugin, has exposed 2 different themes.  Need to document how to use it across the UI.  Will be working on Haris with the screen subscription stuff.
+
+Zach - Has been re-implementing the group membership stuff with tests.  He's been making good progress.
+
+Brian M - Going to be working on the android app, demo server, nightly, and some V1 updates.
+
 2012-03-18
 ----------
 4:00 PM EDT

@@ -4,15 +4,15 @@ https://plus.google.com/hangouts/extras/talk.google.com/concerto-dev _or_ #conce
 ----------
 7:30 PM EDT
 
-August - 
+August - Going to press forward on authentication implementation in the controllers and working with Mike D to spec out the Concerto Player Configuration app.
 
-Brian M - 
+Brian M - Lots of work on the Android app, a few more bugfixes to work out + in app stats.  Also finishing up the ability definitions which will involve extensive test refactoring.
 
-Brian Z - 
+Brian Z - Going to be working with Zach to clean up the group membership pages and making progress on the subscriptions page with or without Haris.
 
-Kenley - 
+Kenley - Fixing bookstore.
 
-Haris - 
+Zach - Expanding template import testing.  Going to be adding more functional, unit, and integration testing to ensure templates import correctly.
 
 2012-03-25
 ----------

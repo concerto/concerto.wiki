@@ -1,5 +1,19 @@
 https://plus.google.com/hangouts/extras/talk.google.com/concerto-dev _or_ #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-04-15
+----------
+7:30 PM EDT
+
+August - 
+
+Brian M - 
+
+Brian Z - 
+
+Kenley - 
+
+Haris - 
+
 2012-03-25
 ----------
 4:00 PM EDT

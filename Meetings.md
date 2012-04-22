@@ -1,5 +1,21 @@
 https://plus.google.com/hangouts/extras/talk.google.com/concerto-dev _or_ #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-04-22
+----------
+7:30 PM EDT
+
+August - Working on getting configuration up and running.  To do this he'll be working on a system-wide global configuration.  Brian Z wants him to make sure Browse Content remains public, which will be the default in the system-wide config.
+
+Brian M - Finished up defining the user abilities, going to define screen abilities and try to fix up the Android app bugs as well.
+
+Brian Z - Working with Zach on user and group views.  Probably going to use the sidebar for showing your current status in a group.  Also cleaning up the lame tables listing out user roles and such.  Once Haris is "finished" with his "work" he'll be working with Haris on finishing up the subscriptions.
+
+Kenley - Survived Kenley.  Working on ordering parts for the bookstore screen.
+
+Mike D - Won't likely be committing code for another week or so, but will be working on the plugin callbacks to integrate things like hardware management into the application.
+
+Zach - Tightened up the template import testing.  Working on the groups#show page, introducing role specific actions on the groups page.
+
 2012-04-15
 ----------
 7:30 PM EDT

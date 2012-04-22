@@ -10,7 +10,7 @@ Brian M - Finished up defining the user abilities, going to define screen abilit
 
 Brian Z - Working with Zach on user and group views.  Probably going to use the sidebar for showing your current status in a group.  Also cleaning up the lame tables listing out user roles and such.  Once Haris is "finished" with his "work" he'll be working with Haris on finishing up the subscriptions.
 
-Kenley - Survived Kenley.  Working on ordering parts for the bookstore screen.
+Kenley - Survived GM Week.  Working on ordering parts for the bookstore screen.
 
 Mike D - Won't likely be committing code for another week or so, but will be working on the plugin callbacks to integrate things like hardware management into the application.
 

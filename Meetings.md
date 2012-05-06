@@ -1,5 +1,19 @@
 https://plus.google.com/hangouts/extras/talk.google.com/concerto-dev _or_ #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-05-06
+----------
+4:00 PM EDT
+
+August - A lot of commits, but not major new features.  Working on a first use wizard.  Upon setup you're directed through a setup process for creating a user, group, etc and directing users to the Dashboard.  Also working through a lot of permissions.  Nothing big on the todo list next, will be watching tickets, working towards public instance.
+
+Brian M - 1.8.7 test fixes, going to be going through and adding tests for all of the code that was written this week before diving back into tickets.
+
+Brian Z - Working on the subscriptions UI, still playing around with a few different implementations using tooltips.  Working to finish it up over the next week or so and Haris will be leading up the controller work to support implementation.
+
+Mike D - Nothing too exciting to report on the Concerto front.
+
+Zach - Cleaning up submissions to use update instead of custom unmoderate / approve / deny messages.
+
 2012-04-22
 ----------
 7:30 PM EDT

@@ -1,5 +1,20 @@
 https://plus.google.com/hangouts/extras/talk.google.com/concerto-dev _or_ #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-05-13
+----------
+4:00 PM EDT
+
+Only August, Zach, and Brian Z showed up.
+
+**Discussion Topic:** Brian M merged the Browse Content home page (was contents#index) into feeds#index.  Brian Z stated that this was probably preferable, since the old feeds#index listing would otherwise completely duplicate what's already presented on contents#index.  Brian Z will layer a manage link on all feeds in the new Browse Content homepage which the logged in user controls.  
+
+This brought up some interesting discussion: what about feed deletion?  The Three Amigos discussed this and came up with the following consensus: a feed owner can delete a feed that she manages if, and only if, all submissions mapped to that feed are deactivated.  This could be done by automatic system expiration of the submissions based on date range, but we should also consider providing an "Expire All" button to automatically mark all active submissions in one click (maybe we don't want to do this, actually).
+
+When a feed is deleted, all submissions for that feed would automatically be deleted as well.  This could lead to a situation where a piece of content no longer has any submissions mapped to it.  After some more discussion, it was decided that a piece of content should always stay in Concerto 2 until the person who uploaded it chooses to delete it from the system.  The submitter may want to download the file or copy text for reuse down the road.  The submitter, however, must go back and add the content again through Add Content if they wish to resubmit it, because providing a resubmit feature for a piece of content in the database opens up a lot of other implications.
+
+Brian Z will write some issues in Github to keep track of and prioritize the features stemming from this discussion.
+
+
 2012-05-06
 ----------
 4:00 PM EDT

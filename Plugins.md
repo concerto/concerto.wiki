@@ -12,7 +12,7 @@ Concerto will support video uploads via  plugin, because approximately everyone 
 ## Functional Plugins
 These plugins will load an additional directory tree over the existing one. In some cases, they may also copy files into the existing application directory tree (partials to add to forms. For these cases, care should be taken to remove those files upon plugin uninstallation.
 
-###Basic functional plugins
+###Basic functional plugins (plugins that are isolated in their own Gem-based directory tree)
 
 #### Plasma Burnout Prevention
 

@@ -5,6 +5,9 @@ While plugins will likely all be distributed as Rails engines encapsulated in Ru
 ## Content-Type Plugins
 These plugins will allow a new type of content to be uploaded,processed, and displayed by Concerto. This sort of plugin will involve registration of the new Content type.
 
+### Video Content
+Concerto will support video uploads via  plugin, because approximately everyone wants them but we don't want to require the additional overhead of the ffmpeg setup for everyone by default.  This is also serving as the proof-of-concept for *content type* plugins.
+
 ## Functional Plugins
 These plugins will load an additional directory tree over the existing one. In some cases, they may also copy files into the existing application directory tree (partials to add to forms. For these cases, care should be taken to remove those files upon plugin uninstallation.
 
@@ -12,8 +15,7 @@ These plugins will load an additional directory tree over the existing one. In s
 
 _If you have any ideas for something that might make a useful plugin, please list below even if you think it is kind of far-out. This way, we can make sure that the architecture is as flexible as it will need to be._
 
-## Video Content
-Concerto will support video uploads via  plugin, because approximately everyone wants them but we don't want to require the additional overhead of the ffmpeg setup for everyone by default.  This is also serving as the proof-of-concept for *content type* plugins.
+
 
 ## Emergency Broadcast (EMS)
 

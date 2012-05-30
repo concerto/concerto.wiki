@@ -34,3 +34,23 @@ This plugin would need to hook into the [[Frontend|Concerto Frontend]] settings 
 Basically, allow feed moderators to determine a pre-set order for content in their feed.
 
 This would require getting into either the moderation view or a different view to allow a UI for changing the feed's order. The order would need to be stored either in a new table or in a new attribute on the Submission table. Finally, there would need to be a hook into the [[Frontend|Concerto Frontend]] timeline generator to decide the order for the content and define how to merge with other feeds appearing in the same field as this one.
+
+### Hardware Management
+
+For clients running the Concerto Hadrware Stack, this plugin will provide the ability to manage firmware updates, hardware configuration, and screen operation (on/off times, etc.). It will be an Engine that provides a number of controllers, and contains a model to represent a hardware computer.
+
+This plugin is being developed as Concerto-Hardware on Github: https://github.com/concerto/concerto-hardware
+
+# Hooks needed for Plugins
+
+Plugins will hook into the main application in a number of ways (this list is non-comprehensive):
+
+* Configuration (that is, settings that can be managed through the dashboard)
+* Routing (for controllers contained within the Engine)
+* UI Authorization
+* Menu Links
+* Views (For example, linking to hardware management from the screen configuration page)
+* Javascript/assets to be included in the frontend
+* Models (For example, querying 
+
+Comprehensive specs for integration points are forthcoming.

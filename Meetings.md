@@ -1,4 +1,4 @@
-https://plus.google.com/hangouts/extras/talk.google.com/concerto-dev _or_ #concerto-dev on freenode (if the hangout doesn't work).
+Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't _or_ #concerto-dev on freenode (if the hangout doesn't work).
 
 2012-05-13
 ----------

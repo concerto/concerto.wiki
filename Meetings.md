@@ -18,6 +18,7 @@ Haris - Keeping busy with work.
 
 Charlie - "Let me think here, no not really."
 
+We're going to try moving the meetings to Tuesday at 9:30 Eastern.
 
 2012-05-13
 ----------

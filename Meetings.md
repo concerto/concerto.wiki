@@ -1,5 +1,24 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't _or_ #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-06-03
+----------
+4:00 PM EDT
+
+August - Working on 2 interrelated tasks for the past week or so, working on a Concerto server image letting someone download a ready-to-use image to boot Concerto in a virtual machine.  The second part of this is the mechanism to update the server, so August is creating a Debian package.  There's now a concerto.deb package out there which pulls in the various dependencies.  Might be modeling this deb approach based on phpMyAdmin or a Django app he found.  Next up is working on the player.  On the concerto-hardware gem front, we can not route requests to the app and have yet to figure out the database generator stuff.
+
+Brian M - Setup the nightly instance, filed and fixed a bunch of tickets associated with that.
+
+Brian Z - Just yesterday restyled the login and devise views, which are now in the content-cell blocks.  Going to work on logging in use Javascript via  tooltip.  Spoke with Haris about the subscriptions stuff, still waiting on Haris to cleanup the form and form tags so Brian can finish making the subscription page pretty.  Additionally, starting to document some of the UI library we use for people who work on plugins.
+
+Kenley - Not much, moved to California.  Going to deploy Concerto at Cisco on routers.
+
+Zach - Maintaining the pirate.yml file, ran into some byte order marker errors which he fixed.  Also cleaning up the i18n work.  Worked on rough drafts of User#show, also cleaned up the moderation partials.  Moderation popovers work for denied / approved content but the pending moderation buttons to approve / deny don't yet work.  Looking for more tickets this week, Brian and August will file some under the MVP milestone.
+
+Haris - Keeping busy with work.
+
+Charlie - "Let me think here, no not really."
+
+
 2012-05-13
 ----------
 4:00 PM EDT

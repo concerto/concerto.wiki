@@ -4,10 +4,14 @@ Look for a hangout from [Brian Michalski](https://plus.google.com/11798888105652
 ----------
 9:30 PM EDT
 August - Sign-in and production bugs fixed last night.  No progress on Debian package, need version number scheme.
+
 Brian Z - nothing new
+
 Haris - nothing new, has been sick
+
 Mike - existential crisis of migrations.  removing create_player and remove_player.
-Zach - squashing bugs.  taking names.
+
+Zach - squashing bugs, putting in checks for the top menu
 
 2012-06-03
 ----------

@@ -1,4 +1,13 @@
-Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't _or_ #concerto-dev on freenode (if the hangout doesn't work).
+Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
+
+2012-06-05
+----------
+9:30 PM EDT
+August - Sign-in and production bugs fixed last night.  No progress on Debian package, need version number scheme.
+Brian Z - nothing new
+Haris - nothing new, has been sick
+Mike - existential crisis of migrations.  removing create_player and remove_player.
+Zach - squashing bugs.  taking names.
 
 2012-06-03
 ----------

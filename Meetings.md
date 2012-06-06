@@ -3,6 +3,7 @@ Look for a hangout from [Brian Michalski](https://plus.google.com/11798888105652
 2012-06-05
 ----------
 9:30 PM EDT
+
 August - Sign-in and production bugs fixed last night.  No progress on Debian package, need version number scheme.
 
 Brian Z - nothing new

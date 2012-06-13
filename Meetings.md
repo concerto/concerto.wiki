@@ -1,5 +1,25 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-06-12
+----------
+9:30 PM EDT
+
+August - Not too much to report.  Working with Mike on restructuring how ConcertoConfig works.  Adding additional metadata to the keys and values, and setting them in the initializers in the event they aren't set.  This work should facilitate plugins registering there config stuff.
+
+Brian - 
+
+Brian Z - Haven't had a terribly productive week.  Working with Haris to motivate some subscription stuff out of him.  Subscriptions should be a short term goal.  Also going to work on a blog post this week, it's time to start keeping it up to date consistently.
+
+Charlie - No particular updates, on vacation at the moment.
+
+Haris - Catching up from being sick.  Hoping to hop on subscriptions over the next 2-3 days.
+
+Mike - A little progress on plugins, the goal for the next week or so is to get 3 main points of integration working: Registering the plugin, routes that work, and configuration settings.  UI integration is probably a bit further out.
+
+Zach - Worked on some views, cleaned up users#show.  Also cleaning up flash[:alerts] and the errors during sign in and registration.
+
+Andrew - Working web interface for the LiveCD, playing around with the Concerto Configurator https://github.com/asquared/concerto-configurator-v2
+
 2012-06-05
 ----------
 9:30 PM EDT

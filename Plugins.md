@@ -41,6 +41,17 @@ For clients running the Concerto Hadrware Stack, this plugin will provide the ab
 
 This plugin is being developed as Concerto-Hardware on Github: https://github.com/concerto/concerto-hardware
 
+# Plugin Installation
+
+In general, plugins will be distributed as Gems. The following procedure outlines installation and initialization of a plugin.
+
+1. The plugin must first be added to the Gemfile. If the gem is not installed system wide, bundler must be used to then install the Gem.
+2. For some plugins, it next may be necessary to run a rake task or generator to add database migrations (which would then need to be applied, of course) or provide file structures.
+3. Many plugins will be Rails Engines. When the application boots, the plugin will register itself with Concerto. A well-behaved plugin will not do anything else (extend classes, etc.) until prompted by concerto. Registration will tell Concerto several important things about the plugin:
+* Whether there are routes that need to be mounted
+* Any configuration options that should be made available through the Dashboard and saved in ConcertoConfiguration
+* Any additional hooks that will be used throughout the application.
+
 # Hooks needed for Plugins
 
 Plugins will hook into the main application in a number of ways (this list is non-comprehensive):

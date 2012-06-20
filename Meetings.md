@@ -1,5 +1,17 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-06-19
+----------
+9:30 PM EDT
+
+Andrew - Working out more bugs in the LiveCD, fixed persistant storage on RW media.  Falls back to a mode where things are written to a temp location i.e. LiveCD.
+
+Brian M - Implemented auth for subscriptions, ready when the controller is.  Also looking into test coverage.
+
+Brian Z - CSS consolidation, also working on blog post for browse content which will link into the nightly.
+
+Mike - Still trying to bring some unity to the hardware stuff, figuring out what to do with Bandshell and getting plugins up and running.
+
 2012-06-12
 ----------
 9:30 PM EDT

@@ -4,20 +4,20 @@ The Concerto Team owns and oversees the trademarks for the Concerto name and log
 
 ##Use of the Concerto logo
 ###The Concerto logo may be used:
-to refer to any Concerto product or service
-to indicate potential use or compatibility with other products
-on any items of merchandise, provided that either no profit is made from the sale or the sale is made by a not-for-profit organization
+* to refer to any Concerto product or service
+* to indicate potential use or compatibility with other products
+* on any items of merchandise, provided that either no profit is made from the sale or the sale is made by a not-for-profit organization
 
 The Concerto logo may not be used for products or services totally unrelated to Concerto, nor as the primary mark or logo of any organization.
 
 
 ##Use of the Concerto name
 ###The Concerto name may be used:
-to describe Concerto itself
-to describe or market any installation or derivative version of Concerto for sale or use
-to describe or market related products and services
-to indicate potential use or compatibility with other products
-to advertise your Concerto product or service, but only when the Concerto name is used secondarily to the name of the company or the related product
+* to describe Concerto itself
+* to describe or market any installation or derivative version of Concerto for sale or use
+* to describe or market related products and services
+* to indicate potential use or compatibility with other products
+* to advertise your Concerto product or service, but only when the Concerto name is used secondarily to the name of the company or the related product
 
 The Concerto name may not be used as part of any company or organization name.
 

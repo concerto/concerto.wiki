@@ -1,5 +1,17 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-06-26
+----------
+9:47 PM EDT
+
+Brian M - Working on refactoring authentication per #120.
+
+Brian Z - Came to the realization that hasn't been active enough helping the team figure out the interface.  If there are any areas where we don't have well developed views he'll try to push out some wireframes and mockups to provide some direction.  Also working to make the content#new selector something we can expand to use application wide (template#new comes to mind).  Hoping to make Concerto 2 responsive on mobile devices.
+
+Mike D - Nothing particularly new to report.  Future goals are bandshell merging and moar plugin work.
+
+Zach - Got into a bit of a stir with the work he may or may not have done with templates, going to be pushing forward with this effort.  His laptop screen has gone black, but he'll press on giving a status update.
+
 2012-06-19
 ----------
 9:30 PM EDT

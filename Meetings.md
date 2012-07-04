@@ -1,5 +1,27 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-07-03
+----------
+6:28 PM EDT
+
+Kenley - Nothing exciting on the Concerto end, just waiting for the light-rail.
+
+August - Talking on email about the trademark policy, everyone has loved the idea and the policy is now featured along with a source with colors and media, etc.  Revamped the concerto-signage app, planning progress with Mike on Bandshell and plugins.
+
+Brian M - Making progress on the auth stuff from last week.
+
+Brian Z - Going to drink on Wed, Thus, and Friday and then going to complete the UI review.  Also working on selector control, to be committed tonight or tomorrow w/ more UI changes coming soon.
+
+Haris - Made some progress with subscriptions. Running into a bunch of bugs / errors, hopefully having something to go by the end of the week.
+
+Mike D - No progress so far, but the chain of events will be to get the Hardware plugin working, then moving onto the hardware API and bringing the focus back to merging Andrew's app w/ bandshell.
+
+Zach - Made a few commits this week, not too many.  Create your own template is working, import process still nears ironing out.  The pirate translations look good so far, approximately 100% coverage.
+
+BrZ chatted with John from DigitalDraw, also posted a blog covering the trademark stuff.
+
+
+
 2012-06-26
 ----------
 9:47 PM EDT

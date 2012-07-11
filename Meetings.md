@@ -6,11 +6,21 @@ Look for a hangout from [Brian Michalski](https://plus.google.com/11798888105652
 
 August - Not a whole lot going on here.  Working with Mike on plugins, created interface to add lines to a gemfile so we can add plugins via the web interface.  Moving forward with the plugin interface and hardware plugin.
 
-Brian - We lack RSS support right now, I will work on that.
+Brian - We lack RSS support right now, I will work on that.  Auth is in a good state.
 
 Charlie - Not a whole lot.  Going to get up to some work soon.
 
 BrZ - A whole mess of updates.  Sent out a revised information architecture for the app, the UI for the basic functionality is organized pretty solidly.  Retooling top menus and views to conform to that, also wireframed out a moderate process which has a big ol' moderate button.  Concerto still looks solid in IE8+, and should be responsive to look good on desktop, phones, and tablets.  Also cleaned up the CSS to make all the classes consistent, should be easier to write plugins.  Want to finish up subscriptions with Haris and then start working on Hardware plugin UI.  Mike advises that the infrastructure might not be there yet for UI development.
+
+Haris - Subscriptions can now be added and deleted, gotta make them more JavaScripty to enhance the static pages.
+
+Kenley - Nothing terribly exciting.
+
+Mike - Hoping to commit some structure for plugins to register and boot over the next few days.
+
+Zach - Going slow this week, only 1 commit this week.  Had a work session with BrZ last Thursday, we should have more work sessions.  Perhaps we should create more milestones.
+
+Andrew - Lots of exciting stuff, but not really related to Concerto.
 
 2012-07-03
 ----------

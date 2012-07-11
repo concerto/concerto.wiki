@@ -1,5 +1,17 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-07-10
+----------
+6:32 PM EDT
+
+August - Not a whole lot going on here.  Working with Mike on plugins, created interface to add lines to a gemfile so we can add plugins via the web interface.  Moving forward with the plugin interface and hardware plugin.
+
+Brian - We lack RSS support right now, I will work on that.
+
+Charlie - Not a whole lot.  Going to get up to some work soon.
+
+BrZ - A whole mess of updates.  Sent out a revised information architecture for the app, the UI for the basic functionality is organized pretty solidly.  Retooling top menus and views to conform to that, also wireframed out a moderate process which has a big ol' moderate button.  Concerto still looks solid in IE8+, and should be responsive to look good on desktop, phones, and tablets.  Also cleaned up the CSS to make all the classes consistent, should be easier to write plugins.  Want to finish up subscriptions with Haris and then start working on Hardware plugin UI.  Mike advises that the infrastructure might not be there yet for UI development.
+
 2012-07-03
 ----------
 6:28 PM EDT

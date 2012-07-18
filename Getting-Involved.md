@@ -8,7 +8,7 @@
    * One of the packages we use is ImageMagick. We recommend you install this first, as it takes a while to install. You can find the info here: [[http://www.imagemagick.org/script/index.php]].
    * If you are using a Mac, we recommend using MacPorts. You can find the info here: [[http://www.macports.org/install.php]] and run the command: sudo port install ImageMagick.
 3. Create a config/database.yml.  You can `cp config/database.yml.sample config/database.yml` to use the sample SQLite one.
-4. Run `rake db:migrate`.
+4. Run `rake db:setup`.
 5. Setup your webserver, or run `rails s` to launch the build in one.
    * If you're on a Mac, we recommend using the Pow webserver. See the website here: [[http://pow.cx/]] or the short screencast here: [[http://get.pow.cx/media/screencast.mov]]
 6. Start developing!

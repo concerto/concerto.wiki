@@ -1,5 +1,25 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-07-17
+----------
+6:35 PM EDT
+
+August - Made a few more changes to the plugin architecture.  Working on the ConcertoPlugins controller and making the Gem install process not break everything.  Also built a cute little install script @ http://get.concerto-signage.org.  Going to keep moving forward on that stuff.
+
+Brian M - Going to hop on RSS importing and Frontend (to track screens offline).  Will work on tracking recently displayed content too.
+
+Charlie - Nothing really exciting in Concerto-land.  Coordinating things with Andrew.  Need to define the schema / what information we need to store about hardware and we'll implement it when the plugin architecture is ready.
+
+Brian Z - We completed the Moderation milestone, which closed Sunday morningish.  Next milestone is User and Groups pages, we're going to follow the same model to get this done soon.  Also experimenting with a TaskBoard to see if it helps manage GitHub issue / tasks.
+
+Kenley - Doing some WTG maintenance this week, going to be undergoing some scrum master training next week.
+
+Mike D - Work on plugins are underway.  Currently that includes the initialization and installation (getting near done), then moving to routes, configuration, and integration.
+
+Zach - Worked with BrZ to finish out the moderation milestone.  Work sessions are very productive, they should continue.  Added some scopes, closed some bugs, etc.  Working on group membership stuff at the moment.
+
+Haris - Has no exciting updates to share, hopefully this week he won't be so drunk erm motivated.
+
 2012-07-10
 ----------
 6:32 PM EDT

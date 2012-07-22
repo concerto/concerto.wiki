@@ -4,47 +4,29 @@
 
 # Primary Interface Patterns
 
-## Content Cells
-The primary UI construct for views in the Concerto 2 Panel is the **content cell**.  The main stylesheet attributes for these content cells are defined in `app/assets/stylesheets/application/layout/contentcell.scss.erb`.  The main element to create the content cell is a `<section>` tag with CSS class `C`.
+## Fluid Grid System
 
-Here's an example of some markup that creates a content cell with a sidebar:
+## Viewblocks
+The primary UI construct for views in the Concerto 2 Panel is the **viewblock**.  The main stylesheet attributes for these content cells are defined in `app/assets/stylesheets/application/layout/display-blocks.scss.erb`.  The main element to create the content cell is a `<section>` tag with CSS class `viewblock`.
 
-    <section class="C">
-      <header>  # creates a gray header that can store all kinds of things, including the title of the cell
-        Header Text Goes Here
+Here's an example of some markup that creates a viewblock with a sidebar:
+
+    <section class="viewblock">
+      <header class="viewblock-header">  # creates a gray header that can store all kinds of things, including the title of the cell
+        <h1 class="default-padding">Header Text Goes Here</div>
       </header>
-      <div class="C-cont"> 
-        <article>  # this is where the main content in the right, much larger column will be located
+      <div class="viewblock-cont">
+          # this is where the main content in the right, much larger column will be located
+          
           Content for page goes here
-        </article>
-        
-        <aside>  # this is for the optional sidebar that appears as the left, smaller column
-          <div class="form-stacked">  # this is a general div used for a stacked form in the sidebar
-            Inset form in sidebar is located here
-          </div>
-        </aside>
-        <div class="clear"></div>  # this is used to clear the two floated columns
+
       </div>
     </section>
 
-And here's a variant that only has one large content column and no left sidebar:
+## Top Menu
+The Top Menu is the global navigation within the Concerto 2 Panel.  All major parts of the application are linked through this navigation bar, which floats at the top of every page.
 
-    <section class="C no">  # add the CSS class 'no' to the content cell 
-                            # to adjust spacing to account for a lack of sidebar
-      <header>
-        Header Text Goes Here
-      </header>
-      <div class="C-cont"> 
-        <article>
-          Content for page goes here
-        </article>
-
-        <div class="clear"></div>  # this is used to clear the two floated columns
-      </div>
-    </section>
-
-## Top Bar
-The Top Bar is the global navigation within the Concerto 2 Panel.  All major parts of the application are linked through this navigation bar, which floats at the top of every page.
+## Tooltips
 
 ***
 

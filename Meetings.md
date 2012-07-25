@@ -1,8 +1,26 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-07-24
+----------
+9:35 PM EDT
+
+August - Jammed with Zach and Zaiks, cleaned up a few forms and some bug busting.  Also thinking about the installation process.  Participated in #161, the essay challenge.  Would like to sit down with DiTore and Andrew to talk about plugins, specifically hardware stuff.
+
+Brian M - Participated in the essay contest, #161.  Wrote some code to implement it.  Also made some progress on multipart content, which will be the precursor to RSS feeds.
+
+Brian Z - Did a whole lot of work on the Users / Groups milestones.  Lots of progress made on users#show, going to build interface for #161 once the backend is in place.  Should be finish-able by the end of this weekend.
+
+Charlie - Nothing particularly exciting to report.  Keeping in touch with Andrew.
+
+Kenley - Nothing really exciting going on.
+
+Zach R - Last Wednesday August and Zach did fun things, close #114.  On Thursday the weekly work session wasn't as successful, will try again this Thursday.  Also did some UI work on groups#index or users#index, whatever we are using.  Would like to take a look at internationalization to keep on top of that.
+
+
+
 2012-07-17
 ----------
-6:35 PM EDT
+9:35 PM EDT
 
 August - Made a few more changes to the plugin architecture.  Working on the ConcertoPlugins controller and making the Gem install process not break everything.  Also built a cute little install script @ http://get.concerto-signage.org.  Going to keep moving forward on that stuff.
 
@@ -22,7 +40,7 @@ Haris - Has no exciting updates to share, hopefully this week he won't be so dru
 
 2012-07-10
 ----------
-6:32 PM EDT
+9:32 PM EDT
 
 August - Not a whole lot going on here.  Working with Mike on plugins, created interface to add lines to a gemfile so we can add plugins via the web interface.  Moving forward with the plugin interface and hardware plugin.
 
@@ -44,7 +62,7 @@ Andrew - Lots of exciting stuff, but not really related to Concerto.
 
 2012-07-03
 ----------
-6:28 PM EDT
+9:28 PM EDT
 
 Kenley - Nothing exciting on the Concerto end, just waiting for the light-rail.
 

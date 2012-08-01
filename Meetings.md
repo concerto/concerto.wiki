@@ -1,5 +1,23 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-07-31
+----------
+9:35 PM EDT
+
+August - Told several people he would be joining but has not yet joined.  Brian M reported that he has been working on a Windows installer, because Windows will be the platform of choice for Concerto servers of the future.
+
+Brian M - Finished the implementation of the essay content w/ tests.  Work got busy, hoping to pick up dynamic content stuff / multipart content this week.
+
+Brian Z - Finishing up the Group permission interface today / tomorrow.  Been making steady progress on the group milestone with Zach.  BrZ might hijack subscriptions if he doesn't hear back from Haris.
+
+Charlie - Nothing really exciting to report.  Still likes digital signage.  Also played mini golf, which was running Powerpoint digital signage.
+
+Kenley - Is doing fine.  Has seen a 404 page.
+
+Mike D - Things are going good, has nothing new to report.  Has a very high quality video signal this week.
+
+Zach R - Refactored the helper method that he wrote before to be slightly more efficient.  Working on reducing the number of queries some pages make.  Also worked with BrZ on the Group milestone, lots of commits were made in that direction.
+
 2012-07-24
 ----------
 9:35 PM EDT

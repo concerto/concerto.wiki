@@ -1,5 +1,17 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-08-21
+----------
+9:45 PM EDT
+
+August - Believes that initializers are all setup.  The inflections were not getting loaded properly resulting   in medium instead of media(s).  Mike reminds August that we're using rake db:migrate instead of db:setup, but perhaps we can combine approaches.
+
+Brian M - Finished up the basic UI for group membership editing.  Also cleaning up the frontend a bit.
+
+Mike D - Unfortunately nothing exciting to report.
+
+Zach - I18n and a bunch of small typos.  It's been a light week for Zach, hopefully finishing up some more 
+
 2012-07-31
 ----------
 9:35 PM EDT

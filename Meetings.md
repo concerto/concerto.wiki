@@ -1,5 +1,18 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-08-28
+----------
+9:30 PM EDT
+
+Brian M - Kept busy working on the frontend, also added a sample content type plugin to verify it works.
+
+Brian Z - Does not have good news to report, caught up with a bunch of other stuff.  Going to put together a batch form for group permissions so you can update all the group members at once.  May reach out to Zach and August to help out on the tickets.
+
+Mike D - Progress on plugins is slow as ever, but working to make plugins work without isolated namespaces (to support multitenant environments).
+
+Zach - Is making progress, but not really on Concerto related stuff.  Was too busy interviewing to focus on Concerto issues, hopefully catching up on Concerto 2 stuff this week.
+
+
 2012-08-21
 ----------
 9:45 PM EDT

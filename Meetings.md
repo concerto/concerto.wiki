@@ -1,5 +1,17 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-09-04
+----------
+9:30 PM EDT
+
+Charles E - Feels very good about the way Concerto works on the nightly. Keeping channels of communication open with a vendor, but nothing exciting to report.
+
+Brian Z - August is off and working on the bulk update rails form and we're hoping it will be done soon. Planning and milestones will be important as we pull through the MVP tasks - possible email on the topic pending.
+
+Mike D - Solution discovered for getting the plugin running (including mounting from an intializer). After an API cleanup, this will be committed (hopefully by the weekend). If, after review, we're happy with the result, we'll press ahead with the hardware plugin.
+
+Zach - Will continue working on internationalization, but also looking at doing some tickets and investigating HTML 5 storage.
+
 2012-08-28
 ----------
 9:30 PM EDT

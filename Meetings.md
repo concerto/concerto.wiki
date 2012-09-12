@@ -1,5 +1,19 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-09-11
+----------
+9:40 PM EDT
+
+August - Have no real updates going on.  Hoping to sort out the forms for groups adding bulk update code.
+
+Brian M - Working on improving some of the performance in Concerto, particularly with the Config stuff.  Also working on building out a test suite for the frontend.
+
+Brian Z - Has not been terribly exciting, Kristen is texting him at the moment about her website.  Late this week he should be in a good position to wrap up the groups milestone and make good progress on the subscriptions.
+
+Mike D - The first plugin commit was this week, it supports the Concerto Hardware plugin for setting up routing and configuration.  The install process needs some smoothing out, like the migration, and UI hooks.  He is making progress.
+
+Zach - Umm, it's going alright on the whole.  This was the third weekend in a row he spent travelling.  Now he has job offers in front of him.  Zach will write code soon, hopefully for Concerto.
+
 2012-09-04
 ----------
 9:30 PM EDT

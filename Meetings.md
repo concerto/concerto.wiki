@@ -1,5 +1,24 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-09-25
+----------
+9:36 PM EDT
+
+August - Has been working on the group edit page to add bulk membership editing.  Brian M is going to help with that, there are some problems with the perm updates.
+
+Brian M - Thinking about an iOS app for Concerto, also working to import V1 data into Concerto.  We debate the Concerto trademark policy a bit.
+
+Brian Z - Recently he has been doing some exciting stuff, trying to get done with some stupid stuff at work.  Building out the interface for the group management area.  We're going to remove the :supporter level and replace it with :regular (:supporter w/ no perms = :regular).  Going to spend most of October and November on Concerto, will be home for a bulk of December to do work too.
+
+Haris - Making headway on subscriptions, hopefully having a commit over the next day or two.
+
+Mike D - Continue to making progress on plugins, work underway to call into views.
+
+Mike Lind - Has been busy these past few weeks, doesn't really have anything to report.  Might be interested in helping out.
+
+Zach - Over the weekend, or maybe yesterday, he did more work on i18n for screens and the related views.  Going through and putting in some work now; now that he's not unemployed he has much more free time.
+
+
 2012-09-11
 ----------
 9:40 PM EDT

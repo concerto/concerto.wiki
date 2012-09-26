@@ -6,7 +6,7 @@ Look for a hangout from [Brian Michalski](https://plus.google.com/11798888105652
 
 August - Has been working on the group edit page to add bulk membership editing.  Brian M is going to help with that, there are some problems with the perm updates.
 
-Brian M - Thinking about an iOS app for Concerto, also working to import V1 data into Concerto.  We debate the Concerto trademark policy a bit.
+Brian M - Thinking about an iOS app for Concerto, also working to import V1 data into Concerto.  We debated the Concerto trademark policy a bit too.
 
 Brian Z - Recently he has been doing some exciting stuff, trying to get done with some stupid stuff at work.  Building out the interface for the group management area.  We're going to remove the :supporter level and replace it with :regular (:supporter w/ no perms = :regular).  Going to spend most of October and November on Concerto, will be home for a bulk of December to do work too.
 

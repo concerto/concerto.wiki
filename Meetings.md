@@ -1,5 +1,18 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-10-02
+----------
+9:45 PM EDT
+
+August - Working with BrZ on the group interface, almost done with the bulk group editing group.
+
+Brian M - Going to do more work on the import tool and figure out some performance improvements.
+
+Mike D - Not much to report at the moment.  Still exploring plugins callbacks for views.
+
+Zach - Made a few small commits, also looked at concerto-signage.  Nothing got done on internationalization.
+
+
 2012-09-25
 ----------
 9:36 PM EDT

@@ -1,5 +1,19 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-10-16
+----------
+9:42 PM EDT
+
+August - Nothing to inform us about software-wise.  RPI is going to be deploying some more Concertos for use in dining environments.
+
+Brian M - Pushing some unit tests for the frontend, also cleaning up some strange delays along the way.
+
+Brian Z - Closing out the groups milestone this week.  Going to follow up with Haris on the Subscriptions stuff.  Going to send out email for future milestone planning session perhaps this weekend.  Going to start kicking out suggestions for larger pools of content, which will be a bit more involved in the analysis / design.
+
+Mike - Stalled plugin deployment due to academic engagements.
+
+Zach - 3/4 of the way finished with <inaudible>.    Going to dry up something after he finished internationalizing all the strings.
+
 2012-10-02
 ----------
 9:45 PM EDT

@@ -1,5 +1,19 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-10-23
+----------
+9:44 PM EDT
+
+Brian M - Made a handful of small tweaks.  Trouble running golden image tests for template conversion.  Need to work more on Frontend and perhaps integrate configurable error catching.
+
+Brian Z - Going to look at Haris's subscription backend, going to finally close that out soon (within the next two weeks).  Then going to move on to assist with plugins,
+
+Haris - Finally committed the subscriptions stuff.  Apparently you can add and delete subscriptions in bulk, that is nice.  Going forward he'd like to look at some of the smaller issues that no one is working on.
+
+Mike - Has created tickets for lots of the plugin development tasks per the milestone discussion.  Going to be working on the infrastructure ones and how we can expand / improve the dashboard.
+
+Zach - Things are going good, except for when he went to work on Concerto today he ran into some kind of RMagick trouble.  Got a few more views to internationalize, then going to hop into the mass assignment stuff with August.
+
 2012-10-16
 ----------
 9:42 PM EDT

@@ -1,5 +1,19 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-10-30
+----------
+9:42 PM EDT
+
+BrZ - Brian Z is on the West Coast atm, we're going to schedule a work session for later in the week.
+
+Brian M - Replaced jQuery Tools date picker with jQuery UI date picker, working to integrate Airbrake.
+
+Haris - Styled the calendar and fixed some CSS on the range input.  Going to finish up the group milestone ASAP.
+
+Mike D - Is AFK, we'll jump to Zach.
+
+Zach - Hoping expedite his development on a different computer.  Almost done with the last group of views for internationalization, will finish them up during Thursdays work session.  Need to sync up with August on Mass Assignment.
+
 2012-10-23
 ----------
 9:44 PM EDT

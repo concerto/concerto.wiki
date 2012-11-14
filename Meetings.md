@@ -1,5 +1,22 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-11-13
+----------
+9:40 PM EST
+
+August - Working on the Concerto Version ticket, we discussed this at length.  See the issue for more details.
+
+Brian M - Made some improvements to the frontend, it draws content smarter.
+
+BrZ - Working on the UI for subscriptions right now, making progress on it this week.
+
+Haris - Hasn't really done much <yawns>, should be free after Friday.  Going to tackle it this weekend.
+
+Mike - Has been making slow progress on the plugin interface to make things better, just gotta work on more code.  Should have some time over Thanksgiving.
+
+Zach - Did some additional internationalization work, thinking about Mass Assignment next.
+
+
 2012-10-30
 ----------
 9:42 PM EDT

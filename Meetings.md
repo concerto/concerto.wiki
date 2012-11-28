@@ -1,5 +1,25 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-11-27
+----------
+9:47 PM EST
+
+August - Dealt with versioning, the Concerto app can use the Github API to tell someone if they need to upgrade.
+
+Brian M - Working to move JS out of the views, introduced a few bugs as a result.
+
+Brian Z - Needs help with subscriptions, doesn't have a lot of time before he goes to NY next week.  Wants to put out the wireframe, we discuss and review https://dl.dropbox.com/u/22838/Concerto2Wireframes/Subscriptions.pdf.
+
+Haris - Had a busy Thanksgiving, was working on Groups earlier.  Will try to finish that up.
+
+Kenley - Submitted a patch for V1 fixing iPad rendering tweaks.  Really close to getting Concerto working on iPads, finished his SD&D final project (implementing video support).
+
+Mike - Doesn't have much to report, things are where they stand.
+
+Zach - Can't remember exactly where we last spoke, but he finished up some internationalization.  Now he's working on security work whitelisting attributes for mass assignment.
+
+Brian discusses the end of November Alpha release.  Subscriptions & V1 importing are the two key blockers.  Lets try and hack out a workable subscription interface and fixing the v1 import before EOM and see where we are.
+
 2012-11-13
 ----------
 9:40 PM EST

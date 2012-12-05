@@ -1,5 +1,19 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-12-04
+----------
+9:36 PM EST
+
+August - Updated the Debian installer, package, and various helper scripts to pull the latest tag released.  Will be standing by to lend a hand with subscriptions when BrZ gets around to it.
+
+Brian M - Released the Early Preview, finished the importing code.  Tidying up the frontend so it works.
+
+Haris - Finished his work on groups, waiting to sync with BrZ on subscriptions.
+
+Mike - No new commits, but did lots of wonderful learning about a cleaner plugins api including view hooks.  Hopefully we can get some of the more practical matters sorted out soon.
+
+Zach - Continuing the mass assignment battle, struggling to remove the non-whitelisted params (eta this weekend).
+
 2012-11-27
 ----------
 9:47 PM EST

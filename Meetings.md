@@ -1,5 +1,21 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-12-11
+----------
+9:30 PM EST
+
+Brian M - Added client time to frontend, removed important! tags
+
+Brian Z - Working on the subscriptions UI, hoping to crank that out over the weekend with August.  Might try to meet up at a hackerspace in the NYC area.  Going to make the subscriptions form match the behavior of the groups form client side vs server side.
+
+Haris - Nothing too exciting on his front, will be light coming up.
+
+Kenley - Working on deploying Concerto @ RPI with the iPads.  Also submitted the two line patch.
+
+Mike D - Nothing too exciting to report until Dec 18.  Has a rough infrastructure working for a plugin to register a controller callback as well as view callbacks.
+
+Zach - Personally has been great, but hasn't been making tons of success making progress on the mass assignment.
+
 2012-12-04
 ----------
 9:36 PM EST

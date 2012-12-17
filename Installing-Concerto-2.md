@@ -16,10 +16,10 @@ Active Concerto VHost: sudo a2ensite concerto && sudo sudo apache2ctl restart
 
 ###What the Package Does
 In addition to the dependencies listed at https://github.com/concerto/concerto-debian/Readme.md, the Concerto package drops the Concerto source code in /usr/share/concerto and then performs a few post-install tasks:
-  Installation of global gem dependencies listed below
-  Compilation of Passenger Apache extensions
-  bundle install in the vendor/bundle directory of Concerto
-  Creation of sqlite-based database.yml in the Concerto config directory
+* Installation of global gem dependencies listed below
+* Compilation of Passenger Apache extensions
+* bundle install in the vendor/bundle directory of Concerto
+* Creation of sqlite-based database.yml in the Concerto config directory
 
 ##Installing Concerto from Source Using Install Script:
 Generic Linux/Mac: curl get.concerto-signage.org | ruby

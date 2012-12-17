@@ -9,10 +9,10 @@ Concerto can be installed via 3 main methods
 * Manual Installation: Download the latest stable build of Concerto and build and install Concerto and its dependencies. No database configuration is necessary - as Concerto performs that upon startup.
 
 ##Installing Concerto as a Debian Package:
-Add Concerto repository using: curl get.concerto-signage.org/add_repo.sh | sh
-Install Concerto via APT: sudo apt-get install concerto
-Configure Concerto Vhost in /etc/apache2/sites-available/concerto as needed
-Active Concerto VHost: sudo a2ensite concerto && sudo sudo apache2ctl restart
+* Add Concerto repository using: curl get.concerto-signage.org/add_repo.sh | sh
+* Install Concerto via APT: sudo apt-get install concerto
+* Configure Concerto Vhost in /etc/apache2/sites-available/concerto as needed
+* Active Concerto VHost: sudo a2ensite concerto && sudo sudo apache2ctl restart
 
 ###What the Package Does
 In addition to the dependencies listed at https://github.com/concerto/concerto-debian/Readme.md, the Concerto package drops the Concerto source code in /usr/share/concerto and then performs a few post-install tasks:

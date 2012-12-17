@@ -15,7 +15,7 @@ Concerto can be installed via 3 main methods
 * Active Concerto VHost: sudo a2ensite concerto && sudo sudo apache2ctl restart
 
 ###What the Package Does
-In addition to the dependencies listed at https://github.com/concerto/concerto-debian/Readme.md, the Concerto package drops the Concerto source code in /usr/share/concerto and then performs a few post-install tasks:
+In addition to the dependencies listed at https://github.com/concerto/concerto-debian/blob/master/README, the Concerto package drops the Concerto source code in /usr/share/concerto and then performs a few post-install tasks:
 * Installation of global gem dependencies listed below
 * Compilation of Passenger Apache extensions
 * bundle install in the vendor/bundle directory of Concerto

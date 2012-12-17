@@ -28,8 +28,6 @@ Generic Linux/Mac with MySQL: Download http://get.concerto-signage.org/install.r
 
 Windows: Download http://get.concerto-signage.org/install.rb and run it
 
-OR
-
 ##Manual Installation:
 NB: Upon startup, Concerto will create and configure a SQLite database. If you wish to alter this, edit config/database.yml appropriately. 
 A sample MySQL database configuration file is provided in config/database.yml.mysql - it can replace config/database.yml when edited.
@@ -41,6 +39,5 @@ Upon its next startup, Concerto will populate whatever database you've specified
 4. Set up the appropriate webserver configuration (VHosts and such) and start using Concerto
 5. Go the the Concerto URL to setup the initial admin user.
 
-##
-Installation Notes:
+##Installation Notes:
 When running Concerto in production mode, be sure to compile your assets with: bundle exec rake assets:precompile or Sprockets will be used as a fallback, with performance consequences.

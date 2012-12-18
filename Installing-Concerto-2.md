@@ -8,6 +8,15 @@ Concerto can be installed via 3 main methods
 
 * Manual Installation: Download the latest stable build of Concerto and build and install Concerto and its dependencies. No database configuration is necessary - as Concerto performs that upon startup.
 
+##Prerequisites
+In general, Concerto 2 requires a webserver capable of serving Ruby on Rails applications and a recent version of Ruby, RubyGems, and the Bundler gem to get started. Its many other requirements are satisfied through installing the gems specified in the Gemfile via Bundler. Depending on your installation method, much of this may be done for you. Some requirements of note:
+
+* A webserver (Apache 2 is highly recommended for this and Concerto provides VHost configurations for Apache to make this as simple as possible)
+
+* A database (by default, SQLite is used, but this can be altered by changing config/database.yml as suggested in config/database.yml.mysql, using the install script with the MySQL option, or using the Virtual Machine Image)
+
+* Delayed Job is used to process certain long-running tasks asynchronously. It will be installed with all the other Concerto gems and run in the background unless disables in the Dashboard.
+
 ##Installing Concerto as a Debian Package:
 * Add Concerto repository using: curl get.concerto-signage.org/add_repo.sh | sh
 * Install Concerto via APT: sudo apt-get install concerto

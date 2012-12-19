@@ -5,6 +5,7 @@ For information on Concerto V1 (the stable, PHP-based version of the platform), 
 h2. Getting Started Resources
 
 * [[Installation Guide|Installing-Concerto-2]]
+* [[Migrating from V1|Importing-from-V1]]
 
 h2. Concerto 2 Development Resources
 

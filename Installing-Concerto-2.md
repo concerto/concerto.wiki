@@ -27,7 +27,7 @@ In general, Concerto 2 requires a webserver capable of serving Ruby on Rails app
 * Add Concerto repository using: curl get.concerto-signage.org/add_repo.sh | sh
 * Install Concerto via APT: sudo apt-get install concerto
 * Configure Concerto Vhost in /etc/apache2/sites-available/concerto as needed
-* Active Concerto VHost: sudo a2ensite concerto && sudo sudo apache2ctl restart
+* Active Concerto VHost: sudo a2ensite concerto && sudo apache2ctl restart
 
 ###What the Package Does
 In addition to the dependencies listed at https://github.com/concerto/concerto-debian/blob/master/README, the Concerto package drops the Concerto source code in /usr/share/concerto and then performs a few post-install tasks:

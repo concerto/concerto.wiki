@@ -1,5 +1,23 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-12-18
+----------
+9:30 PM EST
+
+Zach - Did a little bit of work this morning to help out August with his first user, the new admin user form.  Also made some progress on his ongoing internationalization battle.  Has no accomplished much over the past week in regards to mass assignment, Brian M forgot as well.
+
+Mike D - Has resume work on Concerto Plugins, will have some commits within the next 15-20 minutes for view hooks.  Authentication and integrating seeing if content-type plugins and other types of plugins can get melded together as well.
+
+Kenley - Will be started work on Video and Dynamic Content next week.
+
+Brian M - Minor frontend stuff.
+
+Brian Z - Most of the work has been on the subscriptions user interface, which is now looking pretty great.  Also redesigned the first-time user page and started to clean up the dashboard layout with some status / badges / etc.  Will be cleaning up the area to add individual plugin settings to the global plugins layout.  Ready to help with the frontend, dynamic content, and integrating the plugin stuff when it's ready.
+
+August - Has been cleaning up the dashboard and the initializers, currently working on backup up a user's database making some first steps on an update process.
+
+We will be cutting a new release this week.
+
 2012-12-11
 ----------
 9:30 PM EST

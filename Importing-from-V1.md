@@ -21,6 +21,6 @@ _Note: Importing graphical content may take a while and place moderate load on y
 
 **Import Screens**
 
-1. rake import:templates
+1. rake import:templates TEMPLATE_DIR=/path/to/v1/content/templates
 2. rake import:screens
-3. rake import:subscriptions TEMPLATE_DIR=/path/to/v1/content/templates
+3. rake import:subscriptions

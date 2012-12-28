@@ -14,16 +14,29 @@ In general, plugins will be distributed as Gems. The following procedure uses Co
 3. Restart the web server.
 4. If this fails, try running `bundle install` from Concerto's install directory, and restarting the webserver when complete.
 
-# Hooks needed for Plugins
+# Plugin Architecture
 
-Plugins will hook into the main application in a number of ways (this list is non-comprehensive):
+Concerto Plugins are mountable Rails Engines that have isolated namespaces. Plugins are managed by the ConcertoPlugin model in Concerto.
 
-* Configuration (that is, settings that can be managed through the dashboard)
+In order to communicate configuration details back to the main application, plugins customize a PluginInfo object with the following information.
+
+* Initialization tasks to be run at boot if the plugin is enabled
 * Routing (for controllers contained within the Engine)
-* UI Authorization
-* Menu Links
-* Views (For example, linking to hardware management from the screen configuration page)
-* Javascript/assets to be included in the frontend
-* Models (For example, querying 
+* View and Controller Hooks (For example, linking to hardware management from the screen configuration page)
+* Configuration Objects (that is, settings that can be managed through the dashboard)
 
-Comprehensive specs for integration points are forthcoming.
+In addition, plugins are able to access the classes of the main application to perform other important tasks:
+* Models (For example, querying Screen information)
+* Authentication (Using and adding to the main application's rules)
+* Use Concerto's layout template
+
+The following functionality has also been proposed, but is not implemented yet:
+* Javascript/assets to be included in the frontend
+* Menu Links
+
+The interface between Concerto and the plugins is kept as lean as possible to prevent potential interference between the two. For best results, Concerto Plugins should avoid doing any of the following:
+* Monkey Patching any Concerto Classes
+* Monkey Patching Rails
+* Interacting directly with the Rails object
+* Adding their own initializers outside of the PluginInfo class
+* Providing classes or modules outside of the plugin's root module

@@ -3,7 +3,7 @@ The existing and proposed projects below provide functionality that is not inclu
 ## Content-Type Plugins
 These plugins will allow a new type of content to be uploaded, processed, and displayed by Concerto. This sort of plugin will involve registration of the new Content type.
 
-There functionality is being developed and tested with the [c2-content-plugin](https://github.com/concerto/c2-content-plugin) demo.
+This functionality is being developed and tested with the [c2-content-plugin](https://github.com/concerto/c2-content-plugin) demo.
 
 ### Video Content
 Concerto will support video uploads via  plugin, because approximately everyone wants them but we don't want to require the additional overhead of the ffmpeg setup for everyone by default.  This is also serving as the proof-of-concept for *content type* plugins.

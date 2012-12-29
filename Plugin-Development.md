@@ -51,3 +51,43 @@ TODO
 ## Adding Configuration objects
 If your plugin has customizable parameters, Concerto can take care of storing and retrieving them for you.
 TODO
+
+## Adding Authorization
+Authentication comes built-in: the current accessor is stored in `current_user` and is accessible the same way it would be in the main application.
+
+The main application's authorization rules also come built-in. You can check, for example, whether the current user is allowed to edit a particular screen just like if you were in the main Concerto app.
+
+In addition, you will likely need to protect resources served up by your plugin. To add custom authorization rules, open a new file at `my_plugin/app/models/my_plugin.rb`. Use this file to extend Concerto's ability class into a new class for your own controller. For a very simple example:
+
+```ruby
+module ConcertoHardware
+  # The enigne's Ability class simply extends the existing Ability
+  # class for the application. We rely on the fact that it already
+  # includes CanCan::Ability.
+  class Ability < ::Ability
+    def initialize(accessor)
+      super # Get the main application's rules
+      # Note the inherited rules give Admins rights to manage everything
+
+      # For now lets make all Players readable
+      can :read, Player
+    end
+  end # class Ability
+end # module ConcertoHardware
+```
+
+You can look at Concerto's Ability.rb for more ideas on adding more complicated rules to target specific users and groups.
+
+The rules defined here will be available to your views, view hooks, and controllers (though not controller hooks). They are not available to the main application.
+
+To add authorization to a controller, add the `auth!` method into all of the actions after fetching the resources, just like you would do in a normal Concerto controller.
+
+To add authorization to a View, or a partial which will be included as a view hook, simply proceed as you normally would with CanCan. For example, in a view,
+
+```ruby
+    <% if can? :update, @post %>
+      (<%=link_to "edit", edit_post_path(@post) %>)
+    <% end %>
+```
+
+Refer to the [CanCan documentation on this topic](https://github.com/ryanb/cancan/wiki/Checking-Abilities) for more examples.

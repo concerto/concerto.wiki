@@ -1,0 +1,49 @@
+**Hooks** are a Concerto feature that allows plugins to integrate with the frontend user interface. The integration may be as simple as adding a link to the plugin from a relevant view in Concerto, or involve more complicated data display and interaction.
+
+There are two types of hooks: controller hooks and view hooks. Typically, these will be paired so that the controller hook will fetch any needed data, and the view hook can display that data. The code in the hooks always executes in the context of the main Concerto Application.
+
+There are not many hooks in Concerto yet, but we will be adding them in places where it seems like they will be needed for plugins.
+
+# Existing Hooks
+
+## Screens Controller
+
+* `:show` controller hook - takes place in the `screens#show` before rendering and auth. @screen is available.
+* `:screen_details` view hook - takes place in the `screen#show` view and inserts code into the left-hand sidebar.
+
+If you need a hook for a particular application, submit an Issue to this project.
+
+# Defining Hooks in Concerto
+
+## Defining controller hooks
+
+Controller hooks sometimes correspond to actions, but they don't have to. Names are arbitrary, and there can be more than one per action/method. Further, the same hook could be called in multiple actions (for example if they share a partial).
+
+At the top of the controller, inside the class declaration, where `before_filter` and the like would normally go, add the following two lines, where `:show` is the name of your new callback. If you have more than one callback in the controller, you can just put a comma-separated list after `define_callbacks`.
+
+```ruby
+  define_callbacks :show # controller callback for 'show' action
+  ConcertoPlugin.install_callbacks(self) # Get the callbacks from plugins
+```
+
+Next, trigger the callback in the action where you would like it. Typically, this will be after fetching instance variables, so that the plugin can read them. Make sure it is before rendering, though!
+
+```ruby
+    run_callbacks :show # Run plugin hooks
+```
+
+## Defining View Hooks
+
+These are even easier. In your view or partial, just add the following:
+
+```ruby
+    <%= ConcertoPlugin.render_view_hook self, :screen_details %>
+```
+
+Replace `:screen_details` with your new hook name. Hook names need to be unique within each controller (unless you want the same code to run in both places), but not globally.
+
+# Hooking in from a Plugin
+
+For details on the plugin side of things, see the [Plugin Development](Plugin Development) page.
+
+It is important to note again that the Plugin hooks execute in the context of the main application, so it will be necessary to explicitly specify the routing helper or namespace when referring to things provided by the plugin. See the above link for more details.

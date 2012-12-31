@@ -68,7 +68,7 @@ MyPlugin::Engine.routes.draw do
 end
 ```
 
-However, this does not automatically add your routes to Concerto - the plugin will need to be mounted by Concerto first. Importantly, plugins must never modify or require modification of Concerto. Instead, we'll request the route. Open `lib/my_plugin/engine.rb`, and add a line like the following inside the `plugin_info_class.new` block (which we created in the _Creating a Plugin_ tutorial above).
+However, this does not automatically add your routes to Concerto - the plugin will need to be mounted by Concerto first. Importantly, plugins must never modify or require modification of Concerto. Instead, we'll request the route through the plugin API. Open `lib/my_plugin/engine.rb`, and add a line like the following inside the `plugin_info_class.new` block (which we created in the _Creating a Plugin_ tutorial above).
 
 ```ruby
        add_route("myplugin", MyPlugin::Engine)
@@ -100,6 +100,21 @@ Plugins can provide assets as well, but we haven't tried using them yet!
 ## Adding Configuration objects
 If your plugin has customizable parameters, Concerto can take care of storing and retrieving them for you.
 TODO
+
+## Adding Initialization Code
+
+Rather than directly adding an initializer, Plugins should add their initialization code through the Concerto Plugin API. It will be run in the Concerto Plugins initializer as long as the plugin is enabled.
+
+Open `lib/my_plugin/engine.rb`, and add a section like the following inside the `plugin_info_class.new` block (which we created in the _Creating a Plugin_ tutorial above).
+
+```ruby
+        # Some code to run at app boot
+        init do
+          Rails.logger.info "MyPlugin: Initialization code is running"
+        end
+end
+
+You can put arbitrary code in the `init` block. There can only be one `init` block per engine. The code will be run in the root Context, meaning that any references to classes in your plugin will need to explicitly reference them through the `MyPlugin::` namespace.
 
 ## Adding Authorization
 Authentication comes built-in: the current accessor is stored in `current_user` and is accessible the same way it would be in the main application.

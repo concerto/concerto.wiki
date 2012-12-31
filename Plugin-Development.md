@@ -45,8 +45,57 @@ Before you go on, this is a good time for some housekeeping. As desired:
 * If you will be using version control, initialize your repository and make the initial commit
 
 ## Adding resources
-A general case for engines includes providing resources, which may have a database table, a corresponding model, a corresponding controller, and a set of views which need routing to.
-TODO
+A general case for engines includes providing resources, which may have a database table, a corresponding model, a corresponding controller, and a set of views which need routing to. This is just like generating a resource in a rails application.
+
+You will need to run the rails command to do this. If you are working with bundled rather than system-wide resources, do something like this to run rails and rake tasks. We'll just refer to running the `rails` command below, so substitute as needed.
+
+    export BUNDLE_GEMFILE=/path/to/concerto/Gemfile
+    bundle exec rails <argument>
+
+Now, to generate the resource.
+
+     rails generate scaffold Post name:string body:text
+
+This is a pretty familiar command. The resulting files are just like the output in a rails app, except that here everything is namespaced to the module for your engine (`MyPlugin` for example). Let's walk through each piece of the output and see what needs to be changed or modified. There are a couple of important subtleties!
+
+### Routes
+
+If you take a look at `config/routes.rb` in your engine, you'll notice that your route has been added to the engine.
+
+```ruby
+MyPlugin::Engine.routes.draw do
+  resources :posts
+end
+```
+
+However, this does not automatically add your routes to Concerto - the plugin will need to be mounted by Concerto first. Importantly, plugins must never modify or require modification of Concerto. Instead, we'll request the route. Open `lib/my_plugin/engine.rb`, and add a line like the following inside the `plugin_info_class.new` block (which we created in the _Creating a Plugin_ tutorial above).
+
+```ruby
+       add_route("myplugin", MyPlugin::Engine)
+```
+
+Now, when your plugin is enabled, your plugins routes will be mounted at `http://concerto_url/myplugin`. So posts will be available at `http://concerto_url/myplugin/posts`. You can use a standard `root :to => ` statement in your `routes.rb` file to place a view at `http://concerto_url/myplugin`.
+
+### Migration
+
+The table corresponding to your resource is created with the new migration file in `<timestamp>_create_my_plugin_posts.rb`. Note that your plugin's name has been included in the table name to avoid namespace conflicts with tables from Concerto or other plugins. Once your plugin is installed, and Concerto is restarted, this migration (and any others in db/migrate) will be automatically copied to the Concerto installation (with a new timestamp) and the migration will be run.
+
+### Models, Controllers, and Views
+
+Due to the isolated namespace, Models, Controllers, and Views work just like in any Rails app, very few special calls are needed. Note that everything is in the namespace MyPlugin, and hence lives in subdirectories called `my_plugin`. You can refer to Models from both the main app and your plugin.
+
+**Link helpers** are a little bit of a special case. If you need to link to a controller in the main application, you will need to use the `main_app` routing helper. Here are three examples of how to do this from views:
+
+
+```erb
+<%= link_to 'Concerto home page', main_app.root_url %>
+<%= link_to 'All Screens', main_app.screens_path %>
+<%= link_to @screen.name, [main_app, @screen] %>
+```
+
+### Assets
+
+Plugins can provide assets as well, but we haven't tried using them yet!
 
 ## Adding Configuration objects
 If your plugin has customizable parameters, Concerto can take care of storing and retrieving them for you.
@@ -84,7 +133,7 @@ To add authorization to a controller, add the `auth!` method into all of the act
 
 To add authorization to a View, or a partial which will be included as a view hook, simply proceed as you normally would with CanCan. For example, in a view,
 
-```ruby
+```erb
     <% if can? :update, @post %>
       (<%=link_to "edit", edit_post_path(@post) %>)
     <% end %>

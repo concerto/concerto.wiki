@@ -2,7 +2,7 @@ This page covers the creation of a Concerto Plugin from scratch. For an overview
 
 An invaluable resource for creating Rails engines is the [official Rails Guide on the topic](http://guides.rubyonrails.org/engines.html). You may also like to refer to the [ConcertoHardware repository](https://github.com/concerto/concerto-hardware), which we are attempting to maintain as an exemplar Concerto Plugin.
 
-## Creating a plugin
+## Creating a Plugin
 
 Let's create a plugin called MyPlugin. Start with the following command.
 
@@ -44,7 +44,7 @@ Before you go on, this is a good time for some housekeeping. As desired:
 * Update any license info. Rails drops in the MIT license by default, but Concerto tends to use the Apache License, Version 2.0.
 * If you will be using version control, initialize your repository and make the initial commit
 
-## Adding resources
+## Adding Resources
 A general case for engines includes providing resources, which may have a database table, a corresponding model, a corresponding controller, and a set of views which need routing to. This is just like generating a resource in a rails application.
 
 You will need to run the rails command to do this. If you are working with bundled rather than system-wide resources, do something like this to run rails and rake tasks. We'll just refer to running the `rails` command below, so substitute as needed.
@@ -86,7 +86,6 @@ Due to the isolated namespace, Models, Controllers, and Views work just like in 
 
 **Link helpers** are a little bit of a special case. If you need to link to a controller in the main application, you will need to use the `main_app` routing helper. Here are three examples of how to do this from views:
 
-
 ```erb
 <%= link_to 'Concerto home page', main_app.root_url %>
 <%= link_to 'All Screens', main_app.screens_path %>
@@ -97,7 +96,7 @@ Due to the isolated namespace, Models, Controllers, and Views work just like in 
 
 Plugins can provide assets as well, but we haven't tried using them yet!
 
-## Adding Configuration objects
+## Adding Configuration Objects
 If your plugin has customizable parameters, Concerto can take care of storing and retrieving them for you.
 TODO
 
@@ -114,7 +113,21 @@ Open `lib/my_plugin/engine.rb`, and add a section like the following inside the 
         end
 ```
 
-You can put arbitrary code in the `init` block. There can only be one `init` block per engine. The code will be run in the root Context, meaning that any references to classes in your plugin will need to explicitly reference them through the `MyPlugin::` namespace.
+You can put arbitrary code in the `init` block. There can only be one `init` block per engine. The code will be run in the root context, meaning that any references to classes in your plugin will need to explicitly reference them through the `MyPlugin::` namespace.
+
+## Adding Hooks
+
+Hooks allow your plugin to integrate with the main Concerto Interface. The hook architecture and the Concerto side of things is discussed on a [[separate page|Plugin Hooks]]. This section deals with how to attach to a Concerto hook from your plugin.
+
+There are two types of hooks, controller hooks and view hooks. A common case would be to fetch some data at the controller stage using a controller hook, and then to display it somewhere in the Concerto UI using a view hook.
+
+### Controller Hooks
+
+TODO
+
+### View Hooks
+
+TODO
 
 ## Adding Authorization
 Authentication comes built-in: the current accessor is stored in `current_user` and is accessible the same way it would be in the main application.

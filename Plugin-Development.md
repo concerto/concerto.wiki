@@ -112,7 +112,7 @@ Open `lib/my_plugin/engine.rb`, and add a section like the following inside the 
         init do
           Rails.logger.info "MyPlugin: Initialization code is running"
         end
-end
+```
 
 You can put arbitrary code in the `init` block. There can only be one `init` block per engine. The code will be run in the root Context, meaning that any references to classes in your plugin will need to explicitly reference them through the `MyPlugin::` namespace.
 

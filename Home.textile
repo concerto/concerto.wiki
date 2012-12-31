@@ -27,3 +27,4 @@ _Remember, nothing is set in stone at this point, so take what you read with a g
 * [[Authorization|Authorization]] and [[Auth Implementation]]
 * [[Configuration]]
 * [[Concerto Player Software]]
+* [[Concerto Plugins|Plugins]]

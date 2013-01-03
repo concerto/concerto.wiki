@@ -25,7 +25,7 @@ end
 Next, go into `lib/my_plugin/engine.rb`. It is usually desirable to add a short engine name, so insert the following after the `isolate_namespace` line:
 
 ```ruby
-    engine_name 'hardware'
+    engine_name 'my_plugin'
 ```
 In the same file, we need to provide a way for Concerto to read back plugin information. Within the Engine class, add the following code (just a stub for now):
 
@@ -123,13 +123,55 @@ There are two types of hooks, controller hooks and view hooks. A common case wou
 
 ### Controller Hooks
 
-TODO
+Controller hook code is specified as a block for a particular hook within a particular controller. To attach to a hook called `:show` defined in the ScreensController, simply add the following to the `plugin_info_class.new` block your `engine.rb`.
+
+```ruby
+        add_controller_hook "ScreensController", :show, :before do
+          @post = MyPlugin::Post.find_by_screen_id(@screen.id)
+        end
+```
+
+Note the the hook name is not always going to be the same as the action name; in fact there may be multiple hooks per action. Each plugin can add as many blocks as it likes to any hook.
+
+The code inside the hook is executed as a callback in the context of the specified controller. It has access to any instance variables defined so far, and any it creates or modifies will be available to the rest of the action and to the corresponding view. Explicitly scoping references to your constants to your plugin's module is recommended.
+
+If a code is added for a controller name or hook name that does not exist, the block will simply be ignored.
 
 ### View Hooks
 
-TODO
+View hooks specify code to be rendered into a view at a particular point. Like controller hooks,  you will need to specify a controller name and a hook name. The hook names are scoped to the controller, so the name may not match a particular view and in fact the hook may be displayed in more than one view.
+
+One way to specify your view hook code is as a **block** that returns a string.
+
+```ruby
+        add_view_hook "ScreensController", :screen_details do
+          "<p><b>Name via View Hook:</b> "+@screen.name+"</p>"
+        end
+```
+
+(`:screen_details` is the defined name of a hook in the show page for Screens in Concerto)
+
+Another way is to create a partial. The partial simply needs to exist somewhere in your plugin, for example at `my_plugin/app/views/my_plugin/screens/_screen_link.html.erb`.
+
+```ruby
+        add_view_hook "ScreensController", :screen_details, :partial => "my_plugin/screens/screen_link"
+```
+
+With both the block and partial methods, instance variables and helpers available to the view are available to the partial (and the partial can modify them, so be careful!). However, there is one important caveat: linking.
+
+
+**Linking from view hooks**
+
+As we said, the context is the Concerto view, not your plugin, so your plugin's normal routing helpers are not available. Simply writing `<% link_to 'Post', @post %>` _will not work_!  To link to something in your plugin, you need to use the routing helper that Rails creates for your plugin. The name of the routing helper is the `engine_name` we specified in `enbine.rb` earlier. Here are some examples for worry-free linking:
+
+```erb
+<%= link_to 'All Posts', my_plugin.posts_path %>
+<%= link_to @post.name, [my_plugin, @post] %>
+<%= form_for(my_plugin, @post) do |f| %>
+```
 
 ## Adding Authorization
+
 Authentication comes built-in: the current accessor is stored in `current_user` and is accessible the same way it would be in the main application.
 
 The main application's authorization rules also come built-in. You can check, for example, whether the current user is allowed to edit a particular screen just like if you were in the main Concerto app.
@@ -137,7 +179,7 @@ The main application's authorization rules also come built-in. You can check, fo
 In addition, you will likely need to protect resources served up by your plugin. To add custom authorization rules, open a new file at `my_plugin/app/models/my_plugin.rb`. Use this file to extend Concerto's ability class into a new class for your own controller. For a very simple example:
 
 ```ruby
-module ConcertoHardware
+module MyPlugin
   # The enigne's Ability class simply extends the existing Ability
   # class for the application. We rely on the fact that it already
   # includes CanCan::Ability.
@@ -146,11 +188,11 @@ module ConcertoHardware
       super # Get the main application's rules
       # Note the inherited rules give Admins rights to manage everything
 
-      # For now lets make all Players readable
-      can :read, Player
+      # For now lets make all Posts readable
+      can :read, Post
     end
   end # class Ability
-end # module ConcertoHardware
+end # module MyPlugin
 ```
 
 You can look at Concerto's Ability.rb for more ideas on adding more complicated rules to target specific users and groups.

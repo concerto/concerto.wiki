@@ -1,5 +1,29 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-01-02
+----------
+9:34 PM EST
+
+August - Helped package up the last alpha, working through issues with the debian packaging process that surround the upgrade process.  Versioning seems to be all sorted out and the install script keeps working.  Brian M will run some numbers on the uptake.
+
+Brian Z - Since finishing up subscriptions, he's been working on other projects.  Looking forward to getting started on dynamic content soon.
+
+Brian M
+
+Charlie - Not much to report.
+
+Kenley - Well, Concerto screens are being held up by financial stuff again.
+
+Mike D - Has made lots of progress getting the plugins infrastructure up and running w/ controller, view integration, and auth as well.  Check out this wiki page for the the full detail: https://github.com/concerto/concerto/wiki/Plugins.
+
+Zach - Had to reinstall, could not develop.  Will be able to develop again soon.
+
+Haris - Has nothing to report, his microphone is working.
+
+On the Content Type Permission front to we agree to let the feed owner pick a list of content types that they want.
+
+We discuss dynamic content extensively, we'll start off thinking about RSS, Twitter, CalDav, and YouTubes.
+
 2012-12-18
 ----------
 9:30 PM EST

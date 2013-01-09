@@ -1,5 +1,23 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-01-08
+----------
+9:40 PM EST
+
+August - Efforts in the past week have revolved around the Concerto deb package.  Still need to test updating.  August has also taken on the Content Type <-> Feed task.
+
+Brian - Dynamic Content is 95% done.
+
+Haris - Hasn't done anything, has been hammered at work yet again.
+
+Kenley - Tackling some random tickets, also working on the McNeil room stuff.  Kenley demo'd the Concerto Player in chrome, it looked neat.
+
+Mike - Working to get the hardware up and running with auth and some other details.
+
+Zach - As we speak he is whitelisting everything, later he can go back and do the stuff.
+
+After an extensive discussion of #279, we decide to serialize things on feed.
+
 2012-01-02
 ----------
 9:34 PM EST

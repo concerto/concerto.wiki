@@ -1,5 +1,23 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-01-15
+----------
+9:33 PM EST
+
+August - Worked on the Content Types <-> Feed mapping, it's done now.
+
+Brian - 
+
+Brian Z - Started work on the Dynamic Content UI, will be making some changes to the content / feed UI as needed.
+
+Haris - Working on the live preview for content.  Having some trouble with the emulated TV, will plug it into a div.
+
+Kenley - Still working on the Chromium application.  Added some offline detection support, will inform the user and refresh the page.  Has been ported the chromium application to run on the ipads as an HTML5 application.
+
+Mike - Nothing super interesting to report, trying to get moving on more hardware stuff.  After hardware is up and running will jump into screen auth.
+
+Zach - Working on Strong Params.
+
 2012-01-08
 ----------
 9:40 PM EST

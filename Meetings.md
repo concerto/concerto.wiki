@@ -6,7 +6,7 @@ Look for a hangout from [Brian Michalski](https://plus.google.com/11798888105652
 
 August - Worked on the Content Types <-> Feed mapping, it's done now.
 
-Brian - 
+Brian - Did a bit of Strong Auth work, also worked on the Content Type <-> Feed mapping.  Also tracked down #280.
 
 Brian Z - Started work on the Dynamic Content UI, will be making some changes to the content / feed UI as needed.
 

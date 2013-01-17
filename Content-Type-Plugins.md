@@ -16,6 +16,11 @@ By default, the bottom form partial (`_form_bottom.html.erb`) provide a simple s
 ### Complete Customization
 If you would not like to use the 3 form block approach that the default content types use, you're welcome to define your own full form creating a `_form_full.html.erb` partial.  If a content type has a full_form it will render this file instead of the 3 blocks.  Note, a full form is responsible for displaying error messages if the content cannot be saved.
 
+## Content Display Views
+In addition to the form used to upload the content, a content type plugin must also define partials to control how the content is displayed throughout the admin UI.  We use a series of render_<type> partials to do this, where types are the different places in the UI content is shown.  Currently the only types this author is aware of is `grid` (used for the grid-style content listing) and `default`, used everywhere else.
+
+As an example, for Graphic content we use [render_grid](https://github.com/concerto/concerto/blob/master/app/views/contents/graphic/_render_grid.html.erb) (_render_grid.html.erb) to generate an image tag that renders a small thumbnail of the content and the [default](https://github.com/concerto/concerto/blob/master/app/views/contents/graphic/_render_default.html.erb) (_render_default.html.erb) returns the full sized graphic.  These partials are called with a local `content` variable with the content to render.
+
 ## Model
 Each content type should define it's own model for the new content, inheriting from [Content](https://github.com/concerto/concerto/blob/master/app/models/content.rb) or [DynamicContent](https://github.com/concerto/concerto/blob/master/app/models/dynamic_content.rb) as appropriate.  To customize the behavior of this content you probably want to define several methods:
 

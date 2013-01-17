@@ -19,7 +19,10 @@ If you would not like to use the 3 form block approach that the default content 
 ## Content Display Views
 In addition to the form used to upload the content, a content type plugin must also define partials to control how the content is displayed throughout the admin UI.  We use a series of render_<type> partials to do this, where types are the different places in the UI content is shown.  Currently the only types this author is aware of is `grid` (used for the grid-style content listing) and `default`, used everywhere else.
 
-As an example, for Graphic content we use [render_grid](https://github.com/concerto/concerto/blob/master/app/views/contents/graphic/_render_grid.html.erb) (_render_grid.html.erb) to generate an image tag that renders a small thumbnail of the content and the [default](https://github.com/concerto/concerto/blob/master/app/views/contents/graphic/_render_default.html.erb) (_render_default.html.erb) returns the full sized graphic.  These partials are called with a local `content` variable with the content to render.
+These partials are called with a local `content` variable with the content to render.
+To render content that requires a file, we can call use a url returned from `display_content_path` to access the file returned from a model's `render` method as described below.
+
+As an example, for Graphic content we use [render_grid](https://github.com/concerto/concerto/blob/master/app/views/contents/graphic/_render_grid.html.erb) (_render_grid.html.erb) to generate an image tag that renders a small thumbnail of the content and the [default](https://github.com/concerto/concerto/blob/master/app/views/contents/graphic/_render_default.html.erb) (_render_default.html.erb) returns the full sized graphic.
 
 ## Model
 Each content type should define it's own model for the new content, inheriting from [Content](https://github.com/concerto/concerto/blob/master/app/models/content.rb) or [DynamicContent](https://github.com/concerto/concerto/blob/master/app/models/dynamic_content.rb) as appropriate.  To customize the behavior of this content you probably want to define several methods:

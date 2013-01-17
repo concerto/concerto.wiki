@@ -25,7 +25,10 @@ To render content that requires a file, we can call use a url returned from `dis
 As an example, for Graphic content we use [render_grid](https://github.com/concerto/concerto/blob/master/app/views/contents/graphic/_render_grid.html.erb) (_render_grid.html.erb) to generate an image tag that renders a small thumbnail of the content and the [default](https://github.com/concerto/concerto/blob/master/app/views/contents/graphic/_render_default.html.erb) (_render_default.html.erb) returns the full sized graphic.
 
 ## Model
-Each content type should define it's own model for the new content, inheriting from [Content](https://github.com/concerto/concerto/blob/master/app/models/content.rb) or [DynamicContent](https://github.com/concerto/concerto/blob/master/app/models/dynamic_content.rb) as appropriate.  To customize the behavior of this content you probably want to define several methods:
+Each content type should define it's own model for the new content, inheriting from [Content](https://github.com/concerto/concerto/blob/master/app/models/content.rb) or [DynamicContent](https://github.com/concerto/concerto/blob/master/app/models/dynamic_content.rb) as appropriate.  To customize the behavior of this content you probably want to define several methods / variables:
+
+### Display Name
+The name of this content type as it should be displayed must be defined in a `DISPLAY_NAME` variable, containing a string like "Video" or "Ticker Text".  This string is only used for display purposes throughout the admin ui.
 
 ### Set Kind
 Each content needs to be associated with a Kind in Concerto 2.  A Kind represents the type of block on a screen that the content should be rendered in.  Currently, Concerto 2 has `Ticker`, `Graphics`, and `Text` kinds which roughly map to ticker fields, large graphics areas, and sidebar text.  We recommend using an `after_initialize` hook to set the set the Kind of the content, this can be as simple as `self.kind = Kind.where(:name => 'Graphics').first` (from [Graphic.rb](https://github.com/concerto/concerto/blob/master/app/models/graphic.rb)).

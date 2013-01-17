@@ -15,3 +15,21 @@ By default, the bottom form partial (`_form_bottom.html.erb`) provide a simple s
 
 ### Complete Customization
 If you would not like to use the 3 form block approach that the default content types use, you're welcome to define your own full form creating a `_form_full.html.erb` partial.  If a content type has a full_form it will render this file instead of the 3 blocks.  Note, a full form is responsible for displaying error messages if the content cannot be saved.
+
+## Model
+Each content type should define it's own model for the new content, inheriting from [Content](https://github.com/concerto/concerto/blob/master/app/models/content.rb) or [DynamicContent](https://github.com/concerto/concerto/blob/master/app/models/dynamic_content.rb) as appropriate.  To customize the behavior of this content you probably want to define several methods:
+
+## Set Kind
+Each content needs to be associated with a Kind in Concerto 2.  A Kind represents the type of block on a screen that the content should be rendered in.  Currently, Concerto 2 has `Ticker`, `Graphics`, and `Text` kinds which roughly map to ticker fields, large graphics areas, and sidebar text.  We recommend using an `after_initialize` hook to set the set the Kind of the content, this can be as simple as `self.kind = Kind.where(:name => 'Graphics').first` (from [Graphic.rb](https://github.com/concerto/concerto/blob/master/app/models/graphic.rb)).
+
+## Render
+If the content can't be displayed as plain text or HTML, you'll need to implement a `render` method which should return the File is to be displayed.  We use this in the Graphic class to resize and return an image to users.  The render method will get called with all the params passed in the URL to display the content.  The controller displaying the result expects a File-like object that responds to `file_contents`, `file_name,` and `file_type`.
+
+### Pre Render
+The `pre_render` method is called on each piece of content before it's information is passed along to the frontend to be rendered in a screen.  The method is called with two parameters: the screen the content is going to be displayed on, and the field that content will be in.  You can use this information to perform any specific transforms necessary to render the content in a specific field.  This method doesn't need to return anything, but should cache that information until `render_details` is called.
+
+### Render Details
+When content information is returned to a screen, we call `render_details` with no arguments to figure out what should be passed along to the screen.  In the default case (including Ticker Text), we return a hash with the content's data field stored in the data attribute.  For Graphics, we use this method to build a URL to the image to be rendered, using the cached values from pre_render.
+
+## Form Attributes / Strong Parameters
+We use Strong Parameters in Concerto 2 to help secure forms and prevent data from getting changed that we would rather not have changed.  This also means that unless a field is whitelisted, forms won't be able to write to them.  We define a class method `self.form_attributes` which should return an array of attributes to be allowed in the content upload form for this content type.  If you are using the default fields from the middle form you probably want to make a call to `super()` to get those default fields from Content and concat your own onto the array.  The Graphic class has a good example, adding a field for the file upload.

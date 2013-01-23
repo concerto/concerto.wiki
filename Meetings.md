@@ -1,5 +1,25 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-01-22
+----------
+9:40 PM EST
+
+August - Asset precompilation issues:  In production mode rails does not use sprockets to precompile assets on the fly.  This requires the assets gems and an JS runtime.  We tried enabling a flag to fix this (run sprocket in prod just like development).  We can clean up the error message and/or compile the assets for folks in a separate gem.
+
+Brian M - 
+
+Brian Z - Working on a number of things.  Cooked up some CSS and other stuff for Haris working with the mini-screen.  Going to be redesigning the Add Content sidebar and integrating stacks into the content browser interface.
+
+Charlie - Nothing too exciting to report.
+
+Kenley - Expanded Chrome app to HTML5 Offline application.  Stores some configuration in local storage, "chain loads" the web browser into a running Concerto 1 or 2 instance called Concerto Prelude.  Will be deploying the McNeil Room screen tomorrow.
+
+Haris - Has been block on BrZ to hook you up.  He will help August with the gems.
+
+Mike - August has conveyed most of the important developments, see his section for details.  We're going to have to think about plugin assets a bit too, optimistically everything will be magical.
+
+Zach - Nothing exciting to report, just some cold weather.  Hopes to get back to doing more than nothing soon.
+
 2012-01-15
 ----------
 9:33 PM EST

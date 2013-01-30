@@ -1,5 +1,21 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2012-01-29
+----------
+9:40 PM EST
+
+August - Working to streamline and extend the installation process for Concerto, we can now install all the gems for concerto from the config.ru level (before the rails app).  Use the config/concerto.yaml to control this functionality.  The timing requirements of the installation process makes a rake-based installation process difficult, we'll ignore this for now.  Debian packaging updates coming soon.
+
+Brian - HTMLText done, adding simple RSS importer.
+
+BrZ - Going to make a series of commits today and tomorrow to add a stack to the browse interface.  Going to change the vertical tab system to horizontal tabs on places like content#new.  Need to think about the edit process for content, especially dynamic content.
+
+Mike D - Working on familiarizing myself to the frontend so he can add authentication.
+
+Zach - Upgraded the devise gem and spotted the jQuery rails mismatch.
+
+Kenley - Doing some intense discussing, also working on prelude.
+
 2012-01-22
 ----------
 9:40 PM EST

@@ -1,6 +1,24 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
-2012-01-29
+2013-02-12
+----------
+9:45 PM EST
+
+August - Playing around with the VMs, working on more sophisticated deployment tools than writing bash scripts.  Also looking at better ways to keep clients up to date.
+
+Brian M - 
+
+BrZ - Working on new styles for browse content.  Using a new tile concept, looking pretty well.  Ticker text looks OK, still tweaking things.  Making good progress on the add content layout migration as well.  Maybe we can finish this up next week.  Also working on the Turbolinks implementation.
+
+Charlie - Is available to help as needed, working on polishing up stuff at RPI with Kenley.
+
+Gabe - Says Hi, he goes to RPI.
+
+Haris - Hasn't done anything on screen preview as of late, he might try again tonight.
+
+Kenley - Working on USB to serial converters so we can turn on and off more screens remotely.
+
+2013-01-29
 ----------
 9:40 PM EST
 
@@ -16,7 +34,7 @@ Zach - Upgraded the devise gem and spotted the jQuery rails mismatch.
 
 Kenley - Doing some intense discussing, also working on prelude.
 
-2012-01-22
+2013-01-22
 ----------
 9:40 PM EST
 
@@ -36,7 +54,7 @@ Mike - August has conveyed most of the important developments, see his section f
 
 Zach - Nothing exciting to report, just some cold weather.  Hopes to get back to doing more than nothing soon.
 
-2012-01-15
+2013-01-15
 ----------
 9:33 PM EST
 
@@ -54,7 +72,7 @@ Mike - Nothing super interesting to report, trying to get moving on more hardwar
 
 Zach - Working on Strong Params.
 
-2012-01-08
+2013-01-08
 ----------
 9:40 PM EST
 
@@ -72,7 +90,7 @@ Zach - As we speak he is whitelisting everything, later he can go back and do th
 
 After an extensive discussion of #279, we decide to serialize things on feed.
 
-2012-01-02
+2013-01-02
 ----------
 9:34 PM EST
 

@@ -1,5 +1,21 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-02-19
+----------
+9:40 PM EST
+
+August - Has rolled in a Timepicker from a Gem, replacing the submodule.  That worked pretty seemlessly, for all the wrong reasons.  August brought along a 440K jQuery UI file which is making BrZ an unhappy camper.  For the next deploy we'll have a much cleaner process.
+
+Brian -
+
+BrZ - Has introduced Turbolinks across the app by binding to both document.onready and a turbolink page:init event.  Testing has showed this works well in Chrome, need to test in other browsers like IE.  Going to work together with Brian M to experiment with the tile stacks.  We need to do more work communicating V2's roadmap and status.  BrZ doesn't think it makes sense to use the whole jQuery UI so he'll replace the timepicker with something a bit smaller.
+
+Gabe - Got ImageMagick running, having troubles with RMagick compiling against it.  August provides some suggestions.
+
+Mike - From the world of Linux Mint, he's fallen off the plugin horse.  Screen authentication is rolling again, we should see commits on this front within the next 7-10 days.
+
+Zach - The only thing he did last week was fix something that was broken, he removed an outdated test.  Making progress on strong params across the remaining controllers.
+
 2013-02-12
 ----------
 9:45 PM EST

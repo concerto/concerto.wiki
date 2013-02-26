@@ -23,25 +23,35 @@ In general, Concerto 2 requires a webserver capable of serving Ruby on Rails app
 
 * Delayed Job is used to process certain long-running tasks asynchronously. It will be installed with all the othiteer Concerto gems and run in the background unless disables in the Dashboard.
 
-##Installing Concerto as a Debian Package:
-* Add Concerto repository using: curl get.concerto-signage.org/add_repo.sh | sh
-* Install Concerto via APT: sudo apt-get install concerto
-* Configure Concerto Vhost in /etc/apache2/sites-available/concerto as needed
-* Active Concerto VHost: sudo a2ensite concerto && sudo apache2ctl restart
-
-###What the Package Does
-In addition to the dependencies listed at https://github.com/concerto/concerto-debian/blob/master/README, the Concerto package drops the Concerto source code in /usr/share/concerto and then performs a few post-install tasks:
+##Concerto Debian Packages
+The full concerto package will closely replicate the setup of the server virtual image. It includes Imagemagick, Ruby 1.9, the MySQL client libraries, Apache2, and all the required libraries for Passenger (though Passenger itself will be installed outside of Debian (as the repository version is generally horribly outdated). The package drops the Concerto source code in /usr/share/concerto and then performs a few post-install tasks:
 * Installation of global gem dependencies listed below
 * Compilation of Passenger Apache extensions
 * bundle install in the vendor/bundle directory of Concerto
 * Creation of sqlite-based database.yml in the Concerto config directory
 
+###APT(Debian/Ubuntu) Lite Concerto Package:
+The more lightweight Concerto package will make relatively few assumptions about a system's setup. It requires ImageMagick, Ruby 1.9, the MySQL client libraries and the associated ruby bindings.
+
+###Installing Concerto as a Debian Package:
+* Add Concerto repository using: curl get.concerto-signage.org/add_repo.sh | sh
+* Install Concerto via APT: sudo apt-get install concerto-full (or concerto-lite)
+* Configure Concerto Vhost in /etc/apache2/sites-available/concerto as needed
+* Active Concerto VHost: sudo a2ensite concerto && sudo apache2ctl restart
+
+##Virtual Server Image (VirtualBox, VMWare, et. al.)
+The virtual server image contains a full-stack installation of the Concerto webserver with all components pre-configured.
+* Download http://dl.concerto-signage.org/concerto_server.ova
+* Load it into your VM tool of choice
+* Login using the credentials in the OVA file comments and follow the initial configuration scripts - which will set a proper root password and proper database credentials for Concerto (using randomized passwords).
+* Make any network-specific changes to /etc/apache2/sites-available/concerto and restart Apache if needed
+
 ##Installing Concerto from Source Using Install Script:
-Generic Linux/Mac: curl get.concerto-signage.org | ruby
+The install.rb script will install Concerto from source, optionally configure a MySQL database, show a sample Apache configuration, and run a bundle install (with the ```--path=vendor/bundle``` option to avoid interfering with system-wide gem installations).
 
-Generic Linux/Mac with MySQL: Download http://get.concerto-signage.org/install.rb and run it like this: "ruby install.rb -d mysql"
-
-Windows: Download http://get.concerto-signage.org/install.rb and run it
+* Generic Linux/Mac: ```curl https://get.concerto-signage.org | ruby```
+* Generic Linux/Mac with MySQL: Download https://get.concerto-signage.org/install.rb and run it like this: ```ruby install.rb -d mysql```
+* Windows: Download https://get.concerto-signage.org/install.rb and run it
 
 ##Manual Installation:
 NB: Upon startup, Concerto will create and configure a SQLite database. If you wish to alter this, edit config/database.yml appropriately. 
@@ -56,5 +66,3 @@ Prerequisites: As above, make sure you have Ruby, RubyGems, Bundler, ImageMagick
 4. Set up the appropriate webserver configuration (VHosts and such) or simply type bundle exec rails server on the command line to get a quick development environment running (on localhost port 3000).
 5. Go the the Concerto URL to setup the initial admin user.
 
-##Installation Notes:
-When running Concerto in production mode, be sure to compile your assets with: bundle exec rake assets:precompile or Sprockets will be used as a fallback, with performance consequences.

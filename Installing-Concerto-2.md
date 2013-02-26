@@ -24,14 +24,15 @@ In general, Concerto 2 requires a webserver capable of serving Ruby on Rails app
 * Delayed Job is used to process certain long-running tasks asynchronously. It will be installed with all the othiteer Concerto gems and run in the background unless disables in the Dashboard.
 
 ##Concerto Debian Packages
-The full concerto package will closely replicate the setup of the server virtual image. It includes Imagemagick, Ruby 1.9, the MySQL client libraries, Apache2, and all the required libraries for Passenger (though Passenger itself will be installed outside of Debian (as the repository version is generally horribly outdated). The package drops the Concerto source code in /usr/share/concerto and then performs a few post-install tasks:
+###APT(Debian/Ubuntu) Full Concerto Package:
+The full concerto package (concerto-full) will closely replicate the setup of the server virtual image. It includes Imagemagick, Ruby 1.9, the MySQL client libraries, Apache2, and all the required libraries for Passenger (though Passenger itself will be installed outside of Debian (as the repository version is generally horribly outdated). The package drops the Concerto source code in /usr/share/concerto and then performs a few post-install tasks:
 * Installation of global gem dependencies listed below
 * Compilation of Passenger Apache extensions
 * bundle install in the vendor/bundle directory of Concerto
 * Creation of sqlite-based database.yml in the Concerto config directory
 
 ###APT(Debian/Ubuntu) Lite Concerto Package:
-The more lightweight Concerto package will make relatively few assumptions about a system's setup. It requires ImageMagick, Ruby 1.9, the MySQL client libraries and the associated ruby bindings.
+The more lightweight Concerto package (concerto-lite) will make relatively few assumptions about a system's setup. It requires ImageMagick, Ruby 1.9, the MySQL client libraries and the associated ruby bindings.
 
 ###Installing Concerto as a Debian Package:
 * Add Concerto repository using: curl get.concerto-signage.org/add_repo.sh | sh

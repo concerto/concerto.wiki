@@ -1,5 +1,19 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-02-26
+----------
+9:40 PM EST
+
+August - Walked into a couple things this week.  Took a brief adventure into notifications.  More significantly, he cleaned up the membership & group models when updating.  A few more bugs left in the users / groups / memberships area.  Moved installation instructions over to the wiki, made a few changes based on Charlie's feedback.
+
+Brian M -
+
+BrZ - Worked on a number of tickets, adding stack graphing into browse for the parent relationships with dynamic content.  Revamped submissions#show, working on getting the filter mechanism in place for the UI in addition to view more.
+
+Mike - Priority is screen authentication, jumping onto user authentication first.  Minor things with devise setup as well.
+
+We signaled for Kenley to speak but he did not respond.
+
 2013-02-19
 ----------
 9:40 PM EST

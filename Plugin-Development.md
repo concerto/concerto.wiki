@@ -105,7 +105,11 @@ If your plugin has customizable parameters, Concerto can take care of storing an
                    :description => "Client polling interval in seconds")
 ```
 
-The configuration item is actually always stored as a string, but you may set `value_type` to make sure that the correct control is displayed in the dashboard. It can be `"string"`, `"integer"`, or `"boolean"`. Any configuration items that you create can be easily referenced from controller or view code. Here is an example from a view:
+The first argument is a unique identifier for the configuration item (scoped to your plugin, so don't worry about conflicting with other plugins). The second is the default value.
+
+The configuration item is actually always stored as a string, but you may set `value_type` to make sure that the correct control is displayed in the dashboard. It can be `"string"`, `"integer"`, or `"boolean"`. The description is also just for display in the dashboard.
+
+Any configuration items that you create can be easily referenced from controller or view code. Here is an example from a view:
 
 ```erb
     <%= ConcertoConfig[:poll_interval] %>

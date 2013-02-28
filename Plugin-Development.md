@@ -97,8 +97,21 @@ Due to the isolated namespace, Models, Controllers, and Views work just like in 
 Plugins can provide assets as well, but we haven't tried using them yet!
 
 ## Adding Configuration Objects
-If your plugin has customizable parameters, Concerto can take care of storing and retrieving them for you.
-TODO
+If your plugin has customizable parameters, Concerto can take care of storing and retrieving them for you. Your plugin must specify a default value, which administrators may then modify through the Concerto Dashboard. Each configuration object should be listed in the `plugin_info_class.new` that we added to your plugin's `engine.rb` in the steps above. The format for specifying a configuration object is as follows:
+
+```ruby
+        add_config("poll_interval", "60", 
+                   :value_type => "integer",
+                   :description => "Client polling interval in seconds")
+```
+
+The configuration item is actually always stored as a string, but you may set `value_type` to make sure that the correct control is displayed in the dashboard. It can be `"string"`, `"integer"`, or `"boolean"`. Any configuration items that you create can be easily referenced from controller or view code. Here is an example from a view:
+
+```erb
+    <%= ConcertoConfig[:poll_interval] %>
+```
+
+For boolean values, simply set the string to `"true"` or `"false"` depending on the desired value, and compare to the string `"true"` to test the value.
 
 ## Adding Initialization Code
 

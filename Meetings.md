@@ -1,5 +1,23 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-03-05
+----------
+9:38 PM EST
+
+August - August has closed more ticket this day than every before.  Refactored the graphics library, tested it live.  Also touched on groups and access control, kicked off the hash rocket (=>) discussion.  Also worked with Mike to sort out the content type ordering on content#new.  Currently we can't delete feeds (#319).
+
+Brian M - Spent today opening tickets for August.
+
+Brian Z - Played around with pagination, which has a few problems with clicking back.  Implemented a more robust pagination system which stores some information in the header.  Hoping to finish up #207 very soon.
+
+Charlie - Went through a setup of Concerto 2 with August on a VPS, trying to figure out how difficult it is to get up and running.  Did get it up and running following the manual route, need to test Debian package and such.  Also promoting Concerto in the wild to people.
+
+Gabe - Made some good progress on #316.
+
+Kenley - Is busy at the meeting, will be tackling integration tests.
+
+Zach - Started down the road of putting stronger parameters in place, adding things to models that might need it more.  Got distracted by Ruby 2, which works with Concerto 2.  Rails 4 does not, perhaps due to the scrubbing logger.
+
 2013-02-26
 ----------
 9:40 PM EST

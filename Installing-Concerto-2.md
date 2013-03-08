@@ -25,20 +25,20 @@ In general, Concerto 2 requires a webserver capable of serving Ruby on Rails app
 
 ##Concerto Debian Packages
 ###APT(Debian/Ubuntu) Full Concerto Package:
-The full concerto package (concerto-full) will closely replicate the setup of the server virtual image. It includes Imagemagick, Ruby 1.9, the MySQL client libraries, Apache2, and all the required libraries for Passenger (though Passenger itself will be installed outside of Debian (as the repository version is generally horribly outdated). The package drops the Concerto source code in /usr/share/concerto and then performs a few post-install tasks:
+The full concerto package (````concerto-full````) will closely replicate the setup of the server virtual image. It includes Imagemagick, Ruby 1.9, the MySQL client libraries, Apache2, and all the required libraries for Passenger (though Passenger itself will be installed outside of Debian (as the repository version is generally horribly outdated). The package drops the Concerto source code in /usr/share/concerto and then performs a few post-install tasks:
 * Installation of global gem dependencies listed below
 * Compilation of Passenger Apache extensions
 * bundle install in the vendor/bundle directory of Concerto
 * Creation of sqlite-based database.yml in the Concerto config directory
 
 ###APT(Debian/Ubuntu) Lite Concerto Package:
-The more lightweight Concerto package (concerto-lite) will make relatively few assumptions about a system's setup. It requires ImageMagick, Ruby 1.9, the MySQL client libraries and the associated ruby bindings.
+The more lightweight Concerto package (````concerto-lite````) will make relatively few assumptions about a system's setup. It requires ImageMagick, Ruby 1.9, the MySQL client libraries and the associated ruby bindings.
 
 ###Installing Concerto as a Debian Package:
-* Add Concerto repository using: curl get.concerto-signage.org/add_repo.sh | sh
-* Install Concerto via APT: sudo apt-get install concerto-full (or concerto-lite)
-* Configure Concerto Vhost in /etc/apache2/sites-available/concerto as needed
-* Active Concerto VHost: sudo a2ensite concerto && sudo apache2ctl restart
+* Add Concerto repository using: ````curl get.concerto-signage.org/add_repo.sh | sh````
+* Install Concerto via APT: ````sudo apt-get install concerto-full```` (or concerto-lite)
+* Configure Concerto Vhost in ````/etc/apache2/sites-available/concerto```` as needed
+* Active Concerto VHost: ````sudo a2ensite concerto && sudo apache2ctl restart````
 
 ##Virtual Server Image (VirtualBox, VMWare, et. al.)
 The virtual server image contains a full-stack installation of the Concerto webserver with all components pre-configured.
@@ -60,10 +60,10 @@ A sample MySQL database configuration file is provided in config/database.yml.my
 Upon its next startup, Concerto will populate whatever database you've specified.
 Prerequisites: As above, make sure you have Ruby, RubyGems, Bundler, ImageMagick, Apache (or compatible webserver), Passenger (or compatible Rack adapter)
 
-0. [On Debian and Compatible] sudo apt-get install apache2-mpm-worker ruby1.9.1-full zlib1g-dev build-essential imagemagick librmagick-ruby libmagickcore-dev libmagickwand-dev nodejs libruby1.9.1 libsqlite3-dev libmysqlclient-dev libmysqlclient18; sudo gem install bundler passenger; sudo /usr/local/bin/passenger-install-apache2-module;
-1. git clone https://github.com/concerto/concerto.git
-2. cd concerto
-3. bundle install or bundle install --path vendor/bundle if you don't wish to install all of the Gem dependencies of Concerto/Rails globally (there are just over 115 of them). If you wish to use the basic SQLite database instead of mysql, you can run bundle install --path vendor/bundle --without production to avoid the installation/compilation of the MySQL extensions.
+0. [On Debian and Compatible] ````sudo apt-get install apache2-mpm-worker ruby1.9.1-full zlib1g-dev build-essential imagemagick librmagick-ruby libmagickcore-dev libmagickwand-dev nodejs libruby1.9.1 libsqlite3-dev libmysqlclient-dev libmysqlclient18; sudo gem install bundler passenger; sudo /usr/local/bin/passenger-install-apache2-module;````
+1. ````git clone https://github.com/concerto/concerto.git````
+2. ````cd concerto````
+3. ````bundle install or bundle install --path vendor/bundle```` if you don't wish to install all of the Gem dependencies of Concerto/Rails globally (there are just over 115 of them). If you wish to use the basic SQLite database instead of mysql, you can run ````bundle install --path vendor/bundle --without production```` to avoid the installation/compilation of the MySQL extensions.
 4. Set up the appropriate webserver configuration (VHosts and such) or simply type bundle exec rails server on the command line to get a quick development environment running (on localhost port 3000).
 5. Go the the Concerto URL to setup the initial admin user.
 

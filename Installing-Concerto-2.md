@@ -60,7 +60,10 @@ A sample MySQL database configuration file is provided in config/database.yml.my
 Upon its next startup, Concerto will populate whatever database you've specified.
 Prerequisites: As above, make sure you have Ruby, RubyGems, Bundler, ImageMagick, Apache (or compatible webserver), Passenger (or compatible Rack adapter)
 
-0. [On Debian and Compatible] ````sudo apt-get install apache2-mpm-worker ruby1.9.1-full zlib1g-dev build-essential imagemagick librmagick-ruby libmagickcore-dev libmagickwand-dev nodejs libruby1.9.1 libsqlite3-dev libmysqlclient-dev libmysqlclient18; sudo gem install bundler passenger; sudo /usr/local/bin/passenger-install-apache2-module;````
+0. [On Debian and Compatible] ````sudo apt-get install ruby1.9.1-full zlib1g-dev build-essential imagemagick librmagick-ruby libmagickcore-dev libmagickwand-dev nodejs libruby1.9.1 libsqlite3-dev libmysqlclient-dev libmysqlclient18 git-core; sudo gem install bundler ````
+
+[For Apache & Passenger]: ````apache2-mpm-worker libcurl4-openssl-dev libssl-dev zlib1g-dev apache2-prefork-dev libapr1-dev libaprutil1-dev;sudo gem install passenger; sudo /usr/local/bin/passenger-install-apache2-module;````
+
 1. ````git clone https://github.com/concerto/concerto.git````
 2. ````cd concerto````
 3. ````bundle install or bundle install --path vendor/bundle```` if you don't wish to install all of the Gem dependencies of Concerto/Rails globally (there are just over 115 of them). If you wish to use the basic SQLite database instead of mysql, you can run ````bundle install --path vendor/bundle --without production```` to avoid the installation/compilation of the MySQL extensions.

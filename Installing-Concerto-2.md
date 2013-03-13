@@ -35,7 +35,6 @@ The full concerto package (````concerto-full````) will closely replicate the set
 The more lightweight Concerto package (````concerto-lite````) will make relatively few assumptions about a system's setup. It requires ImageMagick, Ruby 1.9, the MySQL client libraries and the associated ruby bindings.
 
 ###Installing Concerto as a Debian Package:
-NB: The same core dependencies are required before using the install script as for the other methods. (On apt-compatible systems these are ruby1.9.1-full zlib1g-dev build-essential imagemagick librmagick-ruby libmagickcore-dev libmagickwand-dev nodejs libruby1.9.1 libsqlite3-dev libmysqlclient-dev libmysqlclient18)
 * Add Concerto repository using: ````curl get.concerto-signage.org/add_repo.sh | sh````
 * Install Concerto via APT: ````sudo apt-get install concerto-full```` (or concerto-lite)
 * Configure Concerto Vhost in ````/etc/apache2/sites-available/concerto```` as needed
@@ -50,6 +49,8 @@ The virtual server image contains a full-stack installation of the Concerto webs
 
 ##Installing Concerto from Source Using Install Script:
 The install.rb script will install Concerto from source, optionally configure a MySQL database, show a sample Apache configuration, and run a bundle install (with the ```--path=vendor/bundle``` option to avoid interfering with system-wide gem installations).
+
+NB: The same core dependencies are required before using the install script as for the other methods. (On apt-compatible systems these are ruby1.9.1-full zlib1g-dev build-essential imagemagick librmagick-ruby libmagickcore-dev libmagickwand-dev nodejs libruby1.9.1 libsqlite3-dev libmysqlclient-dev libmysqlclient18)
 
 * Generic Linux/Mac: ```curl https://get.concerto-signage.org | ruby```
 * Generic Linux/Mac with MySQL: Download https://get.concerto-signage.org/install.rb and run it like this: ```ruby install.rb -d mysql```

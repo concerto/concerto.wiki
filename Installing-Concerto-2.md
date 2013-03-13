@@ -67,6 +67,6 @@ Prerequisites: As above, make sure you have Ruby, RubyGems, Bundler, ImageMagick
 1. ````git clone https://github.com/concerto/concerto.git````
 2. ````cd concerto````
 3. ````bundle install or bundle install --path vendor/bundle```` if you don't wish to install all of the Gem dependencies of Concerto/Rails globally (there are just over 115 of them). If you wish to use the basic SQLite database instead of mysql, you can run ````bundle install --path vendor/bundle --without production```` to avoid the installation/compilation of the MySQL extensions.
-4. Set up the appropriate webserver configuration (VHosts and such) or simply type bundle exec rails server on the command line to get a quick development environment running (on localhost port 3000).
+4. Set up the appropriate webserver configuration (VHosts such as the one [here](https://github.com/concerto/concerto-debian/blob/master/concerto_full/etc/apache2/sites-available/concerto)) or simply type bundle exec rails server on the command line to get a quick development environment running (on localhost port 3000).
 5. Go the the Concerto URL to setup the initial admin user.
 

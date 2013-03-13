@@ -1,5 +1,23 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-03-12
+----------
+9:38 PM EDT
+
+August - Integrated PublicActivity into Concerto, which gave us a basic newsfeed setup.  Also added some email notifications, which are not connected to PublicActivity.  Working to modularize this to handle multiple notification backends.  ALso tracking down the recursive initializers where delayed job would loop forever, this should improve database performance.  We're not using actual booleans for ConcertoConfig, and a few other small ones.  Will remain in troubleshooting mode working on improvements / bugfixes.
+
+Brian M _ Screens need to refresh templates.
+
+Brian Z - Was in the Bay Area getting an apartment, going to try and close some outstanding UI tickets.  Going to harass Haris to get the Live Preview code working which will involve the content#new and screen#show.  Might jump into Dynamic Content updates.
+
+Kenley - Working on image resizing tests.
+
+Mike - Working on user management, cleaning up some problems with devise.  After cleaning up users, might hop to screens and plugins.
+
+Zach - Just in the last hour or so he's been trying to add strong params to plugins.  ConcertoPlugins now have an interface so he will add parameters and be able to test them.  We're not testing against Ruby 2, which is passing.  Will continue to focus on strong parameters.
+
+Let's aim for the next release in 2-3 weeks, it will have lots of bugfixes.
+
 2013-03-05
 ----------
 9:38 PM EST

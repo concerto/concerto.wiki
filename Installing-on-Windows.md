@@ -12,6 +12,6 @@ Prerequisites: Ruby 2.0, Imagemagick 6+, mingw32 compiler (TDM will not work wit
 
 4. Install any database adapters such as the MySQL client libraries.
 
-5. Download Concerto. If you want the git repository, you'll need to have Git installed as well. Then navigate to the concerto directory and run bundle install (the bundle install --path=vendor/bundle will likely not work for native gem installation).
+5. Clone Concerto from Github (Rails Installer installed git). Then navigate to the concerto directory and run bundle install (the bundle install --path=vendor/bundle will likely not work for native gem installation).
 
 6. Find and install a webserver that supports Rack applications on Windows.

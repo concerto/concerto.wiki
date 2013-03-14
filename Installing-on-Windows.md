@@ -8,10 +8,12 @@ Prerequisites: Ruby 2.0, Imagemagick 6+, mingw32 compiler (TDM will not work wit
 
 2. Install Ruby 2.0 with the nice installer (making sure that the installer puts ruby in the PATH variable). Then uncompress the DevKit and very carefully follow these instructions: https://github.com/oneclick/rubyinstaller/wiki/Development-Kit
 
-3. Install an ImageMagick binary distribution from http://www.imagemagick.org/script/binary-releases.php#windows. You probably want the 16-bit DLL-based 32-bit installer. Probably. 
+3. Install an ImageMagick binary distribution from http://www.imagemagick.org/script/binary-releases.php#windows. You probably want the 16-bit DLL-based 32-bit installer. Be sure to install it to a path without spaces (eg. not in c:\Program Files).
 
-4. Install any database adapters such as the MySQL client libraries.
+4. Install the rmagick gem like this: gem install rmagick --platform=ruby -- --with-opt-lib=c:/ImageMagick/lib --with-opt-include=c:/ImageMagick/include 
 
-5. Download Concerto. If you want the git repository, you'll need to have Git installed as well. Then navigate to the concerto directory and run bundle install (the bundle install --path=vendor/bundle will likely not work for native gem installation).
+5. Install any database adapters such as the MySQL client libraries.
 
-6. Find and install a webserver that supports Rack applications on Windows.
+6. Download Concerto. If you want the git repository, you'll need to have Git installed as well. Then navigate to the concerto directory and run bundle install (the bundle install --path=vendor/bundle will likely not work for native gem installation).
+
+7. Find and install a webserver that supports Rack applications on Windows.

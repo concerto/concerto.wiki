@@ -4,7 +4,7 @@
 Concerto can be installed via several methods
 * Debian Package: By far the easiest method of installation on an APT-based Linux system. This will install the latest stable Concerto build and get things up and running quickly. But it does make a number of assumptions about your use of Apache, ruby, and rubygems - and choices made based on that may not be suitable for all users. See the details below.
 
-* Virtual Machine Image: A total turnkey Concerto server inside a VM image. Simply download the image from dl.concerto-signage.org/concerto_server.ova and run it in any compatible VM software (such as VirtualBox) and log in via ssh to go through a simple setup procedure. All packages, configurations, and dependencies are already set up.
+* Virtual Machine Image: A total turnkey Concerto server inside a VM image. Simply download the image from [dl.concerto-signage.org/concerto_server.ova](http://dl.concerto-signage.org/concerto_server.ova) and run it in any compatible VM software (such as VirtualBox) and log in via ssh to go through a simple setup procedure. All packages, configurations, and dependencies are already set up.
 
 * Installation Script: This script will only attempt to install and configure Concerto (and will bundle the gems inside of the Concerto directory - so as not to interfere with system-wide gems). It is more portable than the Debian package and will work on a wide variety of *nix systems without making very many assumptions about what may be running.
 
@@ -42,7 +42,7 @@ The more lightweight Concerto package (````concerto-lite````) will make relative
 
 ##Virtual Server Image (VirtualBox, VMWare, et. al.)
 The virtual server image contains a full-stack installation of the Concerto webserver with all components pre-configured.
-* Download http://dl.concerto-signage.org/concerto_server.ova
+* Download [http://dl.concerto-signage.org/concerto_server.ova](http://dl.concerto-signage.org/concerto_server.ova)
 * Load it into your VM tool of choice
 * Login using the credentials in the OVA file comments and follow the initial configuration scripts - which will set a proper root password and proper database credentials for Concerto (using randomized passwords).
 * Make any network-specific changes to /etc/apache2/sites-available/concerto and restart Apache if needed
@@ -53,8 +53,8 @@ The install.rb script will install Concerto from source, optionally configure a 
 NB: The same core dependencies are required before using the install script as for the other methods. (On apt-compatible systems these are ruby1.9.1-full zlib1g-dev build-essential imagemagick librmagick-ruby libmagickcore-dev libmagickwand-dev nodejs libruby1.9.1 libsqlite3-dev libmysqlclient-dev libmysqlclient18)
 
 * Generic Linux/Mac: ```curl https://get.concerto-signage.org | ruby```
-* Generic Linux/Mac with MySQL: Download https://get.concerto-signage.org/install.rb and run it like this: ```ruby install.rb -d mysql```
-* Windows: Download https://get.concerto-signage.org/install.rb and run it
+* Generic Linux/Mac with MySQL: Download [https://get.concerto-signage.org/install.rb](https://get.concerto-signage.org/install.rb) and run it like this: ```ruby install.rb -d mysql```
+* Windows: Download [https://get.concerto-signage.org/install.rb](https://get.concerto-signage.org/install.rb) and run it
 
 ##Manual Installation:
 NB: Upon startup, Concerto will create and configure a SQLite database. If you wish to alter this, edit config/database.yml appropriately. 

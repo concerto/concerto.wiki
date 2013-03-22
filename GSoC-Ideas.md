@@ -1,8 +1,11 @@
+# Background 
 **[Concerto](http://concerto-signage.org)** is an advertising and communications platform for sharing messages within communities.  As a digital signage platform, it allows people to create and promote events, news, and art on a variety of displays, including television screens of all shapes and sizes, screensavers, and web widgets.  Concerto differs from other digital signage platforms in its open and flexible moderation system that encourages many distinct groups of users and moderators to work together to create organic combinations of advertisements that others are likely to find interesting.
 
 Concerto started as a digital signage network at Rensselaer Polytechnic Institute (RPI), where thousands of students, staff, and faculty alike got involved with creating and publicizing graphical and text advertisements for concerts, workshops, lectures, and many other events happening on campus.  It has since grown into an open source project deployed and used all around the world at schools, corporations, and stores.
 
 As the Concerto Project grows and moves into its second major release, we seek to combine irresistible software design with a modular architecture for extending Concerto displays through powerful and creative plugins.  As a contributor to the project, you will have the chance to help us create the best open source advertising platform on the planet.
+
+# Ideas
 
 We're involved in 4 different codebases at the moment:
 
@@ -12,7 +15,7 @@ We're involved in 4 different codebases at the moment:
 * Concerto Player - A customized Linux distro that displays Concerto automatically.
 
 
-# Concerto 2
+## Concerto 2
 
 **Template Creation Wizard** 
 
@@ -32,7 +35,7 @@ _Difficulty_: Easy to Hard, depending on the use case.  _Language_: RoR. Concert
 _Difficulty_: Medium to Hard.  Concerto operates with different types of display hardware: flat panel television screens, monitors, and small form factor PCs.  For accessibility by people who own and operate these hardware displays, integration of core functions into the Concerto 2 Web Panel is key.  Concerto PCs run Concerto Player software, a lightweight, Linux-based operating system distribution that allows the devices to drive the display of the Concerto frontend interface.  Part of this work may include the incorporation of hardware controls and remote management functions directly into the Concerto 2 Panel to enable auto-on, system reboots, and diagnostic reporting from within the browser.
 
 
-# Google TV Player
+## Google TV Player
 
 **Native Content Rendering**
 
@@ -43,7 +46,7 @@ _Difficulty_: Medium.  _Language_: Java (Android SDK).  Instead of rendering all
 _Difficulty_: Medium.  _Language_: Java (Android SDK).  Unlike huge screens hanging on a wall, Android devices are largely interactive.  The Google TV app could become interactive to let you view more information about a piece of content, pause, advance, rewind content, etc.
 
 
-# Screensaver
+## Screensaver
 
 **Cross platform support**
 

@@ -1,5 +1,23 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-03-26
+----------
+9:40 PM EDT
+
+August - Released CharlieHorse after a few stumbles.  Attempts to auto build the VM did not work, but the build we've finally got out is good.  Ditto with the packages.  A bunch of little bugfixes all over Concerto.  Working on the plugins with Mike.
+
+Brian - Bunch of commits to finish up CharlieHorse release, shuffling to come up soon.
+
+Charlie - Installing beta, will let us know how it goes.
+
+Gabe - Brian will send a ticket or two his way.
+
+Haris - Has regained focus, working on a lot of UI issues.  Fixing up groups and then jumping on live preview.
+
+Mike - Making progress on the plugin front.  Maybe clean up the dashboard a bit.  Hopefully all you'll need to install the plugin is the gem name.
+
+Zach - Was busy with work, should be taking our parameters to the gym.
+
 2013-03-12
 ----------
 9:38 PM EDT

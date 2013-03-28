@@ -1,9 +1,9 @@
 # Background 
-**[Concerto](http://concerto-signage.org)** is an advertising and communications platform for sharing messages within communities.  As a digital signage platform, it allows people to create and promote events, news, and art on a variety of displays, including television screens of all shapes and sizes, screensavers, and web widgets.  Concerto differs from other digital signage platforms in its open and flexible moderation system that encourages many distinct groups of users and moderators to work together to create organic combinations of advertisements that others are likely to find interesting.
+**[Concerto](http://concerto-signage.org)** is an signage and communications platform for sharing messages within communities.  As a digital signage platform, it allows people to create and promote events, news, and art on a variety of displays, including television screens of all shapes and sizes, screensavers, and web widgets.  Concerto differs from other digital signage platforms in its open and flexible moderation system that encourages many distinct groups of users and moderators to work together to create organic combinations of advertisements that others are likely to find interesting.
 
 Concerto started as a digital signage network at Rensselaer Polytechnic Institute (RPI), where thousands of students, staff, and faculty alike got involved with creating and publicizing graphical and text advertisements for concerts, workshops, lectures, and many other events happening on campus.  It has since grown into an open source project deployed and used all around the world at schools, corporations, and stores.
 
-As the Concerto Project grows and moves into its second major release, we seek to combine irresistible software design with a modular architecture for extending Concerto displays through powerful and creative plugins.  As a contributor to the project, you will have the chance to help us create the best open source advertising platform on the planet.
+As the Concerto Project grows and moves into its second major release, we seek to combine irresistible software design with a modular architecture for extending Concerto displays through powerful and creative plugins.  As a contributor to the project, you will have the chance to help us create the best open source signage platform on the planet.
 
 # Ideas
 
@@ -23,7 +23,7 @@ _Difficulty_: Medium.  _Language_: RoR + JavaScript. Currently users have to cre
 
 **Easy Content Creator**
 
-_Difficulty_: Hard.  _Language_: Ruby on Rails + JavaScript.  With the first version of Concerto, users often used desktop software (Adobe Photoshop, Illustrator, and InDesign; Powerpoint) to create graphical flyers to upload to Concerto as advertisements.  They often asked for easier ways to create content for the platform.  What if we could build a content creator that would allow them to create advertisements without ever leaving the browser?  Perhaps we could develop a simple drag-and-drop interface that would support image uploads and save to common upload formats.  Users could even save their works of art as templates and reuse them later.  Think Powerpoint / Google Presentations with only 1 slide.
+_Difficulty_: Hard.  _Language_: RoR + JavaScript.  With the first version of Concerto, users often used desktop software (Adobe Photoshop, Illustrator, and InDesign; Powerpoint) to create graphical flyers to upload to Concerto as advertisements.  They often asked for easier ways to create content for the platform.  What if we could build a content creator that would allow them to create advertisements without ever leaving the browser?  Perhaps we could develop a simple drag-and-drop interface that would support image uploads and save to common upload formats.  Users could even save their works of art as templates and reuse them later.  Think Powerpoint / Google Presentations with only 1 slide.
 
 **Plugins!**
 
@@ -36,6 +36,10 @@ _Difficulty_: Medium to Hard.  Concerto operates with different types of display
 
 
 ## Google TV Player
+
+**V2 Compatability**
+
+_Difficulty_: Easy(?).  _Language_: Java (Android SDK).  The frontend for Concerto V2 isn't directly compatible with the interface for V1 clients.  A simple migration might be as easy as changing around some parameters (this is lame, don't think of doing this), but an ideal migration would add testing, rebuild the demo code, and make sure it's compatible with as many android screens as possible.
 
 **Native Content Rendering**
 

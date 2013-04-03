@@ -1,5 +1,23 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-04-02
+----------
+9:40 PM EDT
+
+August - Working with mike on the plugin install branch, close to being able to install with only name and URL. Ongoing efforts trying to get LiveCD working, and also attempting to combine efforts on the hardware client configuration server.
+
+Brian Z - Working on some tickets for UI, including validation and templates. After that, diving into the UI of the frontend. Brian is also keeping his eye on other areas that will need UI attention, such as the dashboard and newsfeed.
+
+Gabe - Made some progress on content counting, awaiting some new info from Brian M.
+
+Haris - Working on integrating the Groups show and edit pages into one view.
+
+Mike - Progress will be a little slow this week, but I'm working with August to get plugin installation wrapped up. After that, we've settled on a path forward for the Player-client <> Hardware Plugin interaction to minimize blocking. For now, users will enter the screen ID on the client. This will let us develop the workflow and UI, even while screen authentication is incomplete for now.
+
+Zack - Authentication and strong parameters are on the radar screen.
+
+Next meeting we should try to get organized around what our next milestone should be and clarify our path forward. Sidenote, the nightly sites may be lagging behind the tag somewhat.
+
 2013-03-26
 ----------
 9:40 PM EDT

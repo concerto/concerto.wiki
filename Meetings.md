@@ -14,7 +14,7 @@ Haris - Working on integrating the Groups show and edit pages into one view.
 
 Mike - Progress will be a little slow this week, but I'm working with August to get plugin installation wrapped up. After that, we've settled on a path forward for the Player-client <> Hardware Plugin interaction to minimize blocking. For now, users will enter the screen ID on the client. This will let us develop the workflow and UI, even while screen authentication is incomplete for now.
 
-Zack - Authentication and strong parameters are on the radar screen.
+Zach - Authentication and strong parameters are on the radar screen.
 
 Next meeting we should try to get organized around what our next milestone should be and clarify our path forward. Sidenote, the nightly sites may be lagging behind the tag somewhat.
 

@@ -1,5 +1,23 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-04-09
+----------
+9:38 PM EDT
+
+Brian M - Going to start working on a simple diagnostic script similar to install.rb in Concerto 1.
+
+Brian Z - Wishes he had some exciting updates, but does not.  Will be free to start working on Concerto 2 tomorrow, going to jump into form design and validation.
+
+Gabe - Working on the Github issues he's been assigned, doing some refactoring along the way.
+
+Haris - Is going to try working this week, the group stuff has 2 haris hours left.
+
+Marvin - Working on #365 working on the translations, in the thick of it.  Successfully learning rails.
+
+Mike - Working with August to fix plugin installation.  Also looking the dashboard stuff (better error handling and notification), might bump that up a bit on the priority list.  Screen authentication is also on the radar.
+
+Zach - Boring PHP is getting in the way of fun Ruby.  Will check in next week on strong params.
+
 2013-04-02
 ----------
 9:40 PM EDT

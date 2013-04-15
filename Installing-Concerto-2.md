@@ -4,7 +4,7 @@
 Concerto can be installed via several methods
 * Debian Package: By far the easiest method of installation on an APT-based Linux system. This will install the latest stable Concerto build and get things up and running quickly. But it does make a number of assumptions about your use of Apache, ruby, and rubygems - and choices made based on that may not be suitable for all users. See the details below.
 
-* Virtual Machine Image: A total turnkey Concerto server inside a VM image. Simply download the image from [dl.concerto-signage.org/concerto_server.ova](http://dl.concerto-signage.org/concerto_server.ova) and run it in any compatible VM software (such as VirtualBox) and log in via ssh to go through a simple setup procedure. All packages, configurations, and dependencies are already set up.
+* Virtual Machine Image: A total turnkey Concerto server inside a VM image. Simply download one of the images (VirtualBox, Xen, and Hyper-V images are available) and run it in any compatible VM software (such as VirtualBox) and log in via ssh to go through a simple setup procedure. All packages, configurations, and dependencies are already set up.
 
 * Installation Script: This script will only attempt to install and configure Concerto (and will bundle the gems inside of the Concerto directory - so as not to interfere with system-wide gems). It is more portable than the Debian package and will work on a wide variety of *nix systems without making very many assumptions about what may be running.
 
@@ -45,7 +45,9 @@ The virtual server image contains a full-stack installation of the Concerto webs
 
 VirtualBox Image: [http://dl.concerto-signage.org/concerto_server.ova](http://dl.concerto-signage.org/concerto_server.ova)
 
-Xen Image:[http://dl.concerto-signage.org/concerto_xen_img.zip](http://dl.concerto-signage.org/concerto_xen_img.zip)
+Xen Image: [http://dl.concerto-signage.org/concerto_xen_img.zip](http://dl.concerto-signage.org/concerto_xen_img.zip)
+
+Windows Hyper-V Image: [http://dl.concerto-signage.org/concerto_server_vhd.zip](http://dl.concerto-signage.org/concerto_server_vhd.zip)
 
 * Download the appropriate VM image
 * Load it into your VM tool of choice

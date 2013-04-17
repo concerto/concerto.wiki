@@ -29,6 +29,12 @@ en:
       concerto_plugin: 'Plugin'
 ```
 
+When reporting errors, we are using the downcased name like so:
+
+```
+<h4><b><%= pluralize(@concerto_plugin.errors.count, t(:error)) %> <%= t(:prohibited_save, :model => ConcertoPlugin.model_name.human.downcase) %></b></h4>
+```
+
 ##Locally Scoped Definitions
 The local-to-the-view/partial scoped definitions are referred to with the lazy lookup like this 'No Pending Content' example:
 

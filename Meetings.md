@@ -1,5 +1,26 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-04-16
+----------
+9:43 PM EDT
+
+August - Worked on Bandshell + Hardware integration.  Plugin install branch has finally been merged!  Hooray!  It loops into the Rack app loading process to run a bundle install.  Plugins are really happy, and we have strong validations in place to make sure the plugins are real.  Also integrated a bunch of Concerto Configurator work with Andrew.
+
+Brian - Fixing small issues, IE for frontend.
+
+Charlie - No particular updates, hardware is still looking good.
+
+Gabe - Worked on the ticket, will send a pull request, hooray!
+
+Haris - Had a git error today, should be committing the group stuff today.  Merging edit / show / new into something consistent.
+
+Marvin - Working on adding Vimeo to the remote video plugin, also working on #373.
+
+Mike - Working with August to getting plugins organized.  Pulling together a small API so bandshell can fetch information from the simple Concerto 2 hardware info.  Dashboard is on hold.
+
+Zach - Nothing to report.
+
+
 2013-04-09
 ----------
 9:38 PM EDT

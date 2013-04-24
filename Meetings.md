@@ -1,5 +1,23 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-04-23
+----------
+9:35 PM EDT
+
+Brian M - IE10 Frontend support continues.
+
+BrZ - Did some work with Haris on the unified validation / flash messages.  Cleaned up a bunch of other UI tickets as well.  Going to get working on the frontend next, exploring frontend indicators.
+
+Charlie - No substantial updates.
+
+Gabe - Now an expert on git, ready for more issue.
+
+Kenley - Will get Concerto 2 rolled out at RPI soon.
+
+Marvin - Done some work on RemoteVideo, also exploring Weather.
+
+Zach - Adding StrongParams in more places, going to commit it soon.
+
 2013-04-16
 ----------
 9:43 PM EDT

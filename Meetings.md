@@ -1,5 +1,13 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-04-30
+----------
+9:40 PM EDT
+
+BrZ - Did some work on minor UI defects. Also worked with August on getting an introduction to Bandshell and got his VM setup. Going to work on views for Bandshell to bring in concerto visuals.
+
+Haris - Worked on minor bugfixes and visual issues. Worked with August to get VMware Image setup for Bandshell Development. Going to work on stats / information page for Bandshell Player.
+
 2013-04-23
 ----------
 9:35 PM EDT

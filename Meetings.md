@@ -8,6 +8,8 @@ BrZ - Did some work on minor UI defects. Also worked with August on getting an i
 
 Haris - Worked on minor bugfixes and visual issues. Worked with August to get VMware Image setup for Bandshell Development. Going to work on stats / information page for Bandshell Player.
 
+Marvin - Worked on using YQL to obtain the WOEID for the weather plugin.  User can also specify unit of measurement.  Ready for it to be merged.
+
 2013-04-23
 ----------
 9:35 PM EDT

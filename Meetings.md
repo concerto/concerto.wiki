@@ -1,5 +1,23 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-05-07
+----------
+9:37 PM EDT
+
+August - Concerto player and bandshell are moving great.  Andrew's work has been merged, and the bottom line is that we have a working image which opens a web browser and goes to a URL you specify.  It's kinda barebones working, you can try it out on the dl.concerto-signage.org site.
+
+Brian M - Was taking notes.
+
+BrZ - Mostly be playing in the bandshell space, running the image in VirtualBox to make the UI look uniform and consistent with C2.  Ready for frontend tickets, feel free to route them his way.  Brian has a magic Volermort wand.
+
+Gabe - This weekend he met Charlie in person, moved some servers and stuff.
+
+Haris - Experimenting with stats.
+
+Mike - Screen authenticating will be coming in one large commit of death in a few weeks. Will be able to accomodate the full screen player and the bandshell player soon.
+
+Zach - Did some more strong parameters, may have introduced a first sign up bug.  Also investigating a Rails 4 branch of Concerto 2, which caused some problem for plugins.
+
 2013-04-30
 ----------
 9:40 PM EDT

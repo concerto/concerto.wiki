@@ -1,5 +1,19 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-05-14
+----------
+6:37 PM PDT
+
+BrZ - Finishing up Bandshell page styles; has the base for a compass extension or gem containing Concerto UI elements that could be used in the future for plugins or other work.
+
+Gabe - No updates, just meetings for the Web Tech Group at RPI; will free up after finals end on Thursday.
+
+Kenley - Mostly trying to gradumacate; will be free from after Commencement until his job starts in early August. 
+
+Marvin - Has been really busy with other work for the past few weeks; can work on a few small issues here and there if anybody has any suggestions.
+
+Zach - Doing some work on testing Concerto 2 with Rails 4; looking forward to taking on new bugs.
+
 2013-05-07
 ----------
 9:37 PM EDT

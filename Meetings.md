@@ -1,5 +1,25 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-05-21
+----------
+6:40 PM PDT
+
+August - Nothing terrible new on his end, no action since the last meeting.  Going to work on getting bandshell up and running on a computer.
+
+Brian M - Nothing to report.
+
+BrZ - We should have a planning meeting soon.
+
+Gabe - Just got back home, has lots of free time.
+
+Kenley - Concerto @ RPI is going well.  Dr. Sams mentioned it, concerto is cool.
+
+Marvin - Waiting for feedback from BrZ on a lot of issue.  Also looking into backups in Concerto 2, August will help out.
+
+Mike - Working on screen auth, maybe some dashboard updates in the future. There are no butterflies behind him.
+
+Zach - Also has no butterflies behind him.  Will dive into a few of Marvin's tickets.  Our parameters are now strong.  Rails 4 status: Almost compatible.
+
 2013-05-14
 ----------
 6:37 PM PDT

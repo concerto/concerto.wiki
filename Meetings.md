@@ -1,5 +1,48 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-05-28
+----------
+6:34 PM PDT
+
+August - Haven't had a lot going on this week, adding options for mail.  Mail can be configured for SMTP, default is still sendmail.  This is configured in the initializer to give up a bit more flexibility.
+
+Brian -
+
+BrZ - Closed a number of tickers in Marvin's wake, working on standardizing some CSS and icons.
+
+Charlie - Not too much to report, going to be following up with Gabe on the RPI deployment.  Investigating some Logic Supply HW.
+
+Gabe - Hi.  Working on the multiple feed subscription bug.  Has some comments for us to review.
+
+Kenley - Graduated, will have every waking moment to work on Concerto now.
+
+Marvin - Been busy, small things here and there.  A mountain of many small things as BrZ describes it.
+
+Mike - No commits on screen auth, making steady headway on the screen auth checks.
+
+Zach - Underestimated the number of steps required to upgrade to Rails 4 by over 9000.  Will be resolved soon.
+
+What sort of issues should we make sure we've resolved in this upcoming build?
+* #475
+* Windows support isn't going to happen in this release.
+* Installation is going to be more magical
+* Iframe plugin, Woeid, Vimeo, Ticker previews all LGTM, need to be cut again.
+* RSS DelayedJob needs improvement, perhaps reliability ++
+
+Future builds:
+* Screen auth.
+* Layout changes to some forms and things.
+* Add content cleanup.
+* Stats.
+* Dashboard vs Browse vs Admin naming
+* Clean up tests.
+* Lets try a release every 2 weeks.
+* Template import wizard.
+* Multi user auth stuff.
+
+
+Email summary to come from BAM.
+
 2013-05-21
 ----------
 6:40 PM PDT

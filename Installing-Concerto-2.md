@@ -45,9 +45,9 @@ The virtual server image contains a full-stack installation of the Concerto webs
 
 VirtualBox Image: [http://dl.concerto-signage.org/concerto_server.ova](http://dl.concerto-signage.org/concerto_server.ova)
 
-Xen Image: [http://dl.concerto-signage.org/concerto_xen_img.zip](http://dl.concerto-signage.org/concerto_xen_img.zip)
+Xen Image: [http://dl.concerto-signage.org/concerto_server.img.zip](http://dl.concerto-signage.org/concerto_server.img.zip)
 
-Windows Hyper-V Image: [http://dl.concerto-signage.org/concerto_server_vhd.zip](http://dl.concerto-signage.org/concerto_server_vhd.zip)
+Windows Hyper-V Image: [http://dl.concerto-signage.org/concerto_server.vhd.zip](http://dl.concerto-signage.org/concerto_server.vhd.zip)
 
 * Download the appropriate VM image
 * Load it into your VM tool of choice

@@ -11,10 +11,15 @@ The top form partial (`_form_top.html.erb`) is traditionally used to capture the
 The middle form partial (`_form_middle.html.erb`) captures the generic metadata that applies to most content in Concerto 2.  Fields like the content name, duration, start time, end time, and feeds are all captured here.  To build your own middle form, you may find it useful to pull in some of the the partials used to render the individual fields that have advanced markup or JavaScript.  The [form_elements](https://github.com/concerto/concerto/tree/master/app/views/contents/form_elements) directory contains partials to render the start and end date blocks, duration slider, and feed selector elements.
 
 ### Bottom
-By default, the bottom form partial (`_form_bottom.html.erb`) provide a simple submit button, nothing too fancy here.  If you create your own bottom, please be sure to add a submit button somewhere on the page for folks to upload their content.
+By default, the bottom form partial (`_form_bottom.html.erb`) provides a simple submit button, nothing too fancy here.  If you create your own bottom, please be sure to add a submit button somewhere on the page for folks to upload their content.
 
 ### Complete Customization
 If you would not like to use the 3 form block approach that the default content types use, you're welcome to define your own full form creating a `_form_full.html.erb` partial.  If a content type has a full_form it will render this file instead of the 3 blocks.  Note, a full form is responsible for displaying error messages if the content cannot be saved.
+
+### Tab Icon
+If you'd like to specify an icon for the tab then add a partial called `_tab_icon.html.erb`.  An example would be the simple-rss tab icon, which is simply `<i class="ficon-rss-sign"></i>`.  
+
+This icon is also used in the submission tiles under browse content, and has opacity applied to it.
 
 ## Content Display Views
 In addition to the form used to upload the content, a content type plugin must also define partials to control how the content is displayed throughout the admin UI.  We use a series of render_<type> partials to do this, where types are the different places in the UI content is shown.  Currently the only types this author is aware of is `grid`, used for the grid-style content listing, and `default`, used everywhere else.  If a type-specific render partial is missing, like render_grid, the system will fall back to a default rendering partial for that type.  In the grid instance, this partial renders a generic content icon.

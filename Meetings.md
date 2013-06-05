@@ -1,5 +1,21 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-06-04
+----------
+6:39 PM PDT
+
+Brian M - Working on caching and improving our release process.
+
+Gabe - Worked on some layouts for the groups page, playing around with drop down menu.
+
+Kenley - No updates.
+
+Marvin - Content type icons, trouble with the subdirectory stuff.  Also working on a Google Calendar plugin.
+
+Mike - Has been working on screen auth.  Currently not authenticating screens in any meaningful way but we have some authorization rules in place.
+
+Zach - Dabbling back into Rails 4.  Lots of the test errors may related to ConcertoConfig.  Also having an issue with the sass import code with the stylesheets.
+
 2013-05-28
 ----------
 6:34 PM PDT

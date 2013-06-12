@@ -1,5 +1,27 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-06-11
+----------
+6:36 PM PDT
+
+August - Spent most of his time tackling bugs, creating a few of his own along the way.  The great Gemfile refactoring has completed, plugins have been moved over to the proper plugin implementation.  Also making progress on FieldConfigs.
+
+Brian M - Speed improvements to submission tile rendering, also working on V1 screen support.
+
+BrZ - Closed a number of UI tickets, cleaning up the button classes.  Revisiting the navigation between Browse, Dashboard, and the navigation.  Playing in a new branch to change the front page a lot, will post in pull request.
+
+Charlie - Nothing new exciting to report.
+
+Gabe - Worked on the membership layout on the groups page, going to add some tooltips to explain the screen and feeds and stuff.  Also doing some new member cleanup as well.
+
+Kenley - Nothing much to report, Brian M will check out prelude.
+
+Marvin - Lots of progress on tickets and such, exploring a plugin generator.
+
+Mike - Poking around in the config dashboard / control panel and organizing it a bit.  Exploring some workflow improvements as well.
+
+Zach - Making progress on the Rails 4 work, refactoring the find_or_create_by stuff and other things too.
+
 2013-06-04
 ----------
 6:39 PM PDT

@@ -43,11 +43,7 @@ The more lightweight Concerto package (````concerto-lite````) will make relative
 ##Virtual Server Image (VirtualBox, VMWare, et. al.)
 The virtual server image contains a full-stack installation of the Concerto webserver with all components pre-configured.
 
-VirtualBox Image: [http://dl.concerto-signage.org/concerto_server.ova](http://dl.concerto-signage.org/concerto_server.ova)
-
-Xen Image: [http://dl.concerto-signage.org/concerto_server.img.zip](http://dl.concerto-signage.org/concerto_server.img.zip)
-
-Windows Hyper-V Image: [http://dl.concerto-signage.org/concerto_server.vhd.zip](http://dl.concerto-signage.org/concerto_server.vhd.zip)
+VirtualBox Image: [http://dl.concerto-signage.org/concerto_server-0.3.1_Build1.ova](http://dl.concerto-signage.org/concerto_server-0.3.1_Build1.ova)
 
 * Download the appropriate VM image
 * Load it into your VM tool of choice

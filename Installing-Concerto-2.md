@@ -45,6 +45,8 @@ The virtual server image contains a full-stack installation of the Concerto webs
 
 VirtualBox Image: [http://dl.concerto-signage.org/concerto_server-0.3.1_Build3.ova](http://dl.concerto-signage.org/concerto_server-0.3.1_Build3.ova)
 
+Xen (Raw) Image: [http://dl.concerto-signage.org/concerto_server-0.3.1_Build3.img.zip](http://dl.concerto-signage.org/concerto_server-0.3.1_Build3.img.zip)
+
 * Download the appropriate VM image
 * Load it into your VM tool of choice
 * Login using the credentials in the OVA file comments and follow the initial configuration scripts - which will set a proper root password and proper database credentials for Concerto (using randomized passwords).

@@ -1,5 +1,21 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-06-18
+----------
+6:46 PM PDT
+
+Brian M - Kept busy with the EchoInchworm release.
+
+BrZ - Closing some small style / ui tweaks.  Working on a single dashboard page which will have functionality for both admins and regular users, it should be kept as the homepage.  Re-did all the icons to use font stuff instead of sprites.  Also added Concertocons with some concerto-specific icons, http://icomoon.io/app is a cool tool to help with this.  Going to keep moving forward with the dashboard.
+
+Gabe - Worked on fixing up group show page.  Making progress on the permissions for adding a user.
+
+Kenley - Cached the version, worked on the user interaction wiki page as well.
+
+Mike - Making solid progress on the screen auth, code in place to verify authentication.  Lots of work coming soon to establish the auth.
+
+Zach - Worked with August on the Rails 4 progress.
+
 2013-06-11
 ----------
 6:36 PM PDT

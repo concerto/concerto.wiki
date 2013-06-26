@@ -1,5 +1,21 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-06-24
+----------
+9:41 PM EST
+
+BrZ - New Dashboard merged into master last week after the meeting, seems to have worked out well. Working on a concept for a revamped new content form with a live preview, hopefully to be checked in next week. Also closing some UI issues.
+
+Charlie - Investigating leetmotion incorporation for touchscreens on frontends, in touch with the developers.
+
+Gabe - Worked on streamlining adding permissions for new group members, and has a pull request pending. Looking for more work!
+
+Mike - Moving along on screen auth - a barebones but functional authorization system is in place in the screen-auth branch. A pull request submitted, but before merging he needs to work on getting tests passing, and addig a UI for setting up the keys through the Concerto Panel.
+
+Zach - Worked with Brian M on problems with cache reloading for ConcertoConfig, now using microseconds, otherwise pretty quiet.
+
+We discussed getting our next release - foxtrotflamingo - out on schedule this week, though pushing it off a week has been discussed. Mike and BrZ are willing to work on the release but we have to see if we can come up with a good documented process that we can perform while Brian M is out of touch.
+
 2013-06-18
 ----------
 6:46 PM PDT

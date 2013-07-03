@@ -1,5 +1,25 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-07-02
+----------
+August - Release of FoxtrotFlamingo happened, went off not too badly.  We're working on a release wiki to clean this up.  Popular problems include install script (might be maxing out github hits) and some RSS problems.  Bugwise not much to report, will focus on backup stuff and a few other assigned issues.
+
+Brian - Not much to report, going to dive into the frontend memory leaks.  We briefly discuss #533 as well.
+
+BrZ - Wrote a blogpost for the new release.  Have been working on global form styles for the admin panel which will position us for the content#new stuff (#564).  Cleaning up a handful of UI tweaks.  Will be looking into a modal component we can reuse, maybe from bootstrap.
+
+Gabe - Working on membership section of the group page, changes were finished.  Brian M will send a ticket his way.
+
+Haris - Has survived a hectic couple of months.  He has sorted out his eye problems and is ready to look at text again.  In the next 2 weeks he'll work on Preview.
+
+Kenley - Nothing to report.
+
+Mike - Just a couple of fixes on tests for screen auth branch.  Once a UI for adding auth is done we'll be all set.
+
+Zach - Tried to fix some of the CanCan stuff with Rails 4, not having much luck.  Right now we're blocked on CanCan, will look into it next week after moving.
+
+Marvin - No exciting updates, busy with other stuff.
+
 2013-06-24
 ----------
 9:41 PM EST

@@ -1,5 +1,23 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-07-09
+----------
+August - Playing with DelayedJob, Foreman, and Clockwork scripts to see what the workflow would look like, outputting upstart scripts and init scripts.  Upstart is junk, the init scripts are super system-specific.
+
+Brian M - Lots of controversial work on Procfiles.
+
+BrZ - Content new work, excluding live preview, should be ready for golf otter on Thursday.  Will be cleaning up form styles and making it much simpler.  Passing bootstrap stuff to Marvin, the bootstrap expert.
+
+Kenley - No updates yet.
+
+Charlie - Not a whole lot of updates to report.  Exploring the Leap Motion stuff.
+
+Gabe - Worked on RedCloth Textile handling.  Uploaded a gist, Brian M will take a look tonight.
+
+Mike - No particularly big updates, hoping to merge in screen auth very soon.
+
+Zach - No updates from Massachusetts.
+
 2013-07-02
 ----------
 August - Release of FoxtrotFlamingo happened, went off not too badly.  We're working on a release wiki to clean this up.  Popular problems include install script (might be maxing out github hits) and some RSS problems.  Bugwise not much to report, will focus on backup stuff and a few other assigned issues.

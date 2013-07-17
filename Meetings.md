@@ -1,5 +1,26 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-07-16
+----------
+Zach - Improved the groups membership list helper with leaders first.  Will hop over to permission tooltips next.
+
+Marvin - Updated the confirmable messages to be contextual, was going to integrate bootstrap confirmable stuff but might conflict with some mixins.
+
+Kenley - Nothing to report.
+
+Gabe - Finished up the Redcloth issue, worked on cleaning the edit and delete buttons up so they are in the right place.
+
+Charlie - Nothing to report.
+
+BrZ - Not many updates, Haris and he are working for the next release to include the content new stuff.  Hopefully we'll have that done EOW before Haris ventures to the Middle East.
+
+Brian M - Fixed memory leaks, more to come.
+
+August - Spent time tracking down a bunch of the issues we've been carrying over, hopefully will make it into the next release.
+
+Mike - Not too much to report, will keep making progess on the screen auth branch.
+ 
+
 2013-07-09
 ----------
 August - Playing with DelayedJob, Foreman, and Clockwork scripts to see what the workflow would look like, outputting upstart scripts and init scripts.  Upstart is junk, the init scripts are super system-specific.

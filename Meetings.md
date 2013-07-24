@@ -1,5 +1,16 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-07-23
+__________
+
+Brian M - Fixed concerto init script, going to figure out where the associated build is.
+
+Kenley - No exciting updates.
+
+Mike - Slow progress on screen auth.
+
+Zach - No progress since last Tuesday, will tackle Devise 3 tickets.
+
 2013-07-16
 ----------
 Zach - Improved the groups membership list helper with leaders first.  Will hop over to permission tooltips next.

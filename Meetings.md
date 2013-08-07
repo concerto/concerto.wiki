@@ -12,7 +12,7 @@ Gabe - Nothing specific for Concerto to report.  Working on a Google Maps API pl
 
 Kenley - No updates here.
 
-Marvin - Lots of work on template admin process.
+Marvin - Lots of work on template admin process.  Also discussed using Errbit instead of Airbrake, and utilizing capistrano for deploys, not allowing subscriptions for the Time field, logging with closure, and being able to have multiple fields assigned to the same position in templates.
 
 Mike - Will not be done with screen auth this week, but have a large and ugly merge soon.
 

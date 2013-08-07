@@ -1,8 +1,25 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-08-06
+----------
+August - Nothing particularly new to report, we resolved last week that we will do a release this week; Hotel Hummingbird.  Lots of work will commence on the init script and packaging.
+
+Brian - Put a lot of work into content#new, moving the feed selection into a dropdown.
+
+Brian M - Working on improving ConcertoConfig update speed and frontend bugs.
+
+Gabe - Nothing specific for Concerto to report.  Working on a Google Maps API plugin.
+
+Kenley - No updates here.
+
+Marvin - Lots of work on template admin process.
+
+Mike - Will not be done with screen auth this week, but have a large and ugly merge soon.
+
+Zach - Closed a lot of random updates in support of the Hotel Humminbird release, including devise work and user / group cleanup.
+
 2013-07-23
 __________
-
 Brian M - Fixed concerto init script, going to figure out where the associated build is.
 
 Kenley - No exciting updates.

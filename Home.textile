@@ -23,6 +23,7 @@ _Remember, nothing is set in stone at this point, so take what you read with a g
 
 * [[Database Schema|Database Schema]]
 * [[Concerto Frontend (screen JS, shuffle algorithms, display of content)|Concerto-Frontend]]
+* [[Screen Setup]] (including authentication instructions) *New!*
 * [[Rendering Content]]
 * [[Content Type Plugins]] *New!*
 * [[Authentication|Authentication]]

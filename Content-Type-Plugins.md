@@ -3,7 +3,7 @@ Content in Concerto 2 is designed around a plugin model where additional types o
 ## Official Concerto plugins
 For a plugin to be included as part of Concerto by default, it should meet some basic criteria:
 * Have a code review performed by a dev team member
-* Be licensed under a license compatible with Concerto's own (Apache v2) inside the repository
+* Be licensed under a license compatible with Concerto's own (Apache v2), with a license text inside the repository
 * Be inside the concerto Github organization with access granted to dev team members
 * Be accessible for at least a few key dev team members to upload to on Rubygems
 

@@ -1,5 +1,11 @@
-# Content Type Plugins
 Content in Concerto 2 is designed around a plugin model where additional types of content, supplementing the initial Graphics, Ticker Text, etc, can be added to the system via plugins. These plugins can define custom upload forms, views, and player display code to control the end-to-end flow working with a new type of content in Concerto 2.
+
+## Official Concerto plugins
+For a plugin to be included as part of Concerto by default, it should meet some basic criteria:
+* Have a code review performed by a dev team member
+* Be licensed under a license compatible with Concerto's own (Apache v2) inside the repository
+* Be inside the concerto Github organization with access granted to dev team members
+* Be accessible for at least a few key dev team members to upload to on Rubygems
 
 ## Upload Form
 The content upload form in Concerto 2 is controller with a series of partials, letting you override specific components of the form or the entire form if necessary.  The default form is broken down into three partials: [top](https://github.com/concerto/concerto/blob/master/app/views/contents/_form_top.html.erb), [middle](https://github.com/concerto/concerto/blob/master/app/views/contents/_form_middle.html.erb), and [bottom](https://github.com/concerto/concerto/blob/master/app/views/contents/_form_bottom.html.erb).  Each of these partials is passed the FormBuilder as `form`, allowing you to use `form.text_field :name` and alike.  You can mix and match what pieces you want to override in a plugin.  As an example, the Graphic content type only defines a custom [top](https://github.com/concerto/concerto/blob/master/app/views/contents/graphic/_form_top.html.erb) which adds a file upload field, the rest of the form uses the default middle and bottom sections.  You can also replace the entire form with your own custom form if this 3 blocks don't provide suitable flexibility for your plugin.

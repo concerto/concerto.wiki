@@ -1,5 +1,19 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-08-13
+----------
+August - Most of the late work have been related to the build.  We packaged 0.6 and released it and found 2 issues: the ConcertoConfig update page was broken and the Subscriptions defaults were broken too.  Working on hunting down any last bugs and improving the build process.
+
+Brian M  - Mirroring August's build & release work.
+
+Gabe - Working on content#index to build a simple content filtering engine.  Also working with Marvin on some plugin stuff.
+
+Marvin - Added FieldConfig UI, which has been hidden for now while we got out.  Also updating FontAwesome and a few other issues.  Would like some thoughts on multi [position <-> field].
+
+Mike - Finished a first pass screen auth, a few cleanup issues left.  Hopefully we can release screen auth with next week's release.
+
+Zach - A handful of various issues cleaning up some code: datetime selectors, devise, seeds, groups#edit workflow, etc.
+
 2013-08-06
 ----------
 August - Nothing particularly new to report, we resolved last week that we will do a release this week; Hotel Hummingbird.  Lots of work will commence on the init script and packaging.

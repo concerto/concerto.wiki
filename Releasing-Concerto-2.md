@@ -1,25 +1,41 @@
-0) Review all the pending issues.  Harass folks or punt them.
+# Meta Process
 
-1) Review any changes in the Concerto Plugins. For each one, bump the number in version.rb, tag it, gem build, gem push, and git push to release a new version.
+1. Update the core concerto release (see below).
 
-1a) Update Concerto to use the latest version of the plugin you just released (if a version is specified)
+2. Update the debian build and image (see below).
 
-2) Merge any plugin changes in with Concerto if necessary.  Right now, this isn't necessary so you're off the hook  (There were no frontend JS changes or changes to a plugin's frontend JS).
+3. Write a blogpost.
 
-3) Test things extensively in prod and dev env, especially the fresh setup with no DB.
+4. Write an email to the group.  Look at the previous emails for my clever use of Google Analytics in the HTML links.
 
-4) Bump the concerto version.rb, git tag, git push.
+5. Consider a G+ / FB / Twitter post
 
-5) Pull the concerto-debian repository onto a system capable of building it (lintian,reprepro,et al)
+6. Respond to the post-release emails when people get stuck.
 
-5a) Follow the instructions in the concerto-debian readme for building it (making sure you have the password to sign the keys)
+# Core Concerto Build
 
-5b) Test the images a lot.  Enlist others to do the same.
+1. Review all the pending issues.  Harass folks or punt them.
 
-6) Write a blogpost.
+2. Review any changes in the Concerto Plugins. For each one, bump the number in version.rb, tag it, gem build, gem push, and git push to release a new version.
 
-7) Write an email to the group.  Look at the previous emails for my clever use of Google Analytics in the HTML links.
+3. Update Concerto to use the latest version of the plugin you just released via `bundle update`.  `git commit` the changes and push to trigger a travis build.
 
-8) Consider a G+ / FB / Twitter post
+4. Merge any plugin changes in with Concerto if necessary. TODO(bamnet): Document this better.
 
-9) Respond to the post-release emails when people get stuck.
+5. Rebuild the frontend.  `cd public/frontend_js/ && ./compile.sh && ./compile.sh --debug`.  `git commit` the changes and push.
+
+5. Test things extensively, use `rake test`, make sure Travis is green, and test a local / fresh Concerto instance.
+
+6. Bump the concerto version.rb.  `git commit` the result with a message like 'Bumping to 0.x.x NameHere'.
+
+7. `git tag -a 0.x.x.namehere -m "Release 0.x.x.namehere"`
+
+8. `git push origin master && git push origin 0.x.x.namehere`
+
+# Debian Build
+
+1. Pull the concerto-debian repository onto a system capable of building it (lintian,reprepro,et al)
+
+2. Follow the instructions in the concerto-debian readme for building it (making sure you have the password to sign the keys)
+
+3. Test the images a lot.  Enlist others to do the same.

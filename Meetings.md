@@ -1,5 +1,19 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-08-20
+----------
+August - Working with Marvin on bugs revolving around emails and notifications.  Also a bit of strong parameters as well.  Working to coordinate some of the content#new discussions with content#new.  Field config also creates some interesting UI cases.
+
+Brian M - Cleaning up some bugs, prepping for deployment.
+
+Gabe - Worked on content#search, also working on his content plugin.
+
+Marvin - Finished up a first pass at the Capistrano script.  Working on a slide transition for the frontend, which flexes FieldConfig.  As a result, thinking about CSS for Templates / Content.
+
+Mike - Nothing new to report.  The state of screen auth should be suffecient for the next release.  Will return to bandshell, hardware and all things screen soon.
+
+Zach - Translation work, might go update the pirate language at some point.
+
 2013-08-13
 ----------
 August - Most of the late work have been related to the build.  We packaged 0.6 and released it and found 2 issues: the ConcertoConfig update page was broken and the Subscriptions defaults were broken too.  Working on hunting down any last bugs and improving the build process.

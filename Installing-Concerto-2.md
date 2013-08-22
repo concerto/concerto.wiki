@@ -39,7 +39,7 @@ The more lightweight Concerto package (````concerto-lite````) will make relative
 * Add Concerto repository using: ````curl get.concerto-signage.org/add_repo.sh | sh````
 * Install Concerto via APT: ````sudo apt-get install concerto-full```` (or concerto-lite)
 * Configure Concerto Vhost in ````/etc/apache2/sites-available/concerto```` as needed
-* Active Concerto VHost: ````sudo a2ensite concerto && sudo apache2ctl restart```` (making sure that any conflicting vhosts such at the default are disabled)
+* Active Concerto VHost: ````sudo a2ensite concerto && sudo apache2ctl restart```` (making sure that any conflicting vhosts such as the default are disabled: ````sudo a2dissite 000-default````)
 
 ##Virtual Server Image (VirtualBox, VMWare, et. al.)
 The virtual server image contains a full-stack installation of the Concerto webserver with all components pre-configured.

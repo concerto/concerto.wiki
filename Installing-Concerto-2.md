@@ -35,6 +35,7 @@ The full concerto package (````concerto-full````) will closely replicate the set
 The more lightweight Concerto package (````concerto-lite````) will make relatively few assumptions about a system's setup. It requires ImageMagick, Ruby 1.9, the MySQL client libraries and the associated ruby bindings.
 
 ###Installing Concerto as a Debian Package:
+* Install curl using: ````sudo apt-get install curl````
 * Add Concerto repository using: ````curl get.concerto-signage.org/add_repo.sh | sh````
 * Install Concerto via APT: ````sudo apt-get install concerto-full```` (or concerto-lite)
 * Configure Concerto Vhost in ````/etc/apache2/sites-available/concerto```` as needed

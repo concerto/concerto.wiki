@@ -1,5 +1,21 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-08-27
+----------
+August - Spent the past week or so dealing with a few Concerto tickets, tossing out the current backup functionality.  Most of his other work has been on concerto-debian, which has been moving forward very quickly.  May even have a build 3 release out soon.  Has been working with Mike to kickstart bandshell work.
+
+Brian M - Released 0.7.0.  Getting ramped up with bandshell.
+
+BrZ - No video today, he could be an imposter.  Upcoming work will be a bit on bandshell but will also focus on screen auth and content#new improvements that Mike and others have suggested.  Thinking about a graphical template editor as well.
+
+Gabe - Mostly worked on his Concerto Places plugin and some RPI stuff.
+
+Haris - Is back in the swing of things.  Thinking of removing the Haml / ERB from bandshell per ###.  Also trying to figure out how live preview will work for graphical content on IE.  BrZ suggests he revisit the graphic model to see if it needs a preview method, the transport method may be disconnected from the actual previewing.
+
+Marvin - Has been working with August on the concerto-debian install scripts, making lots of progress on this front.
+
+Zach - Made some small edits to error rescuing when we're offline and fixed feed notifications display (double redirects).  Will continue to work on the content#edit ticket.
+
 2013-08-20
 ----------
 August - Working with Marvin on bugs revolving around emails and notifications.  Also a bit of strong parameters as well.  Working to coordinate some of the content#new discussions with content#new.  Field config also creates some interesting UI cases.

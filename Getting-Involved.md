@@ -8,7 +8,8 @@ Sign up for the mailing list here: [[https://groups.google.com/group/concerto-de
    * If you are using a Mac, we recommend using MacPorts. You can find the info here: [[http://www.macports.org/install.php]] and run the command: sudo port install ImageMagick.
 3. Create a config/database.yml.  You can `cp config/database.yml.sample config/database.yml` to use the sample SQLite one.
 4. Run `rake db:setup`.
-5. Setup your webserver, or run `rails s` to launch the build in one.
+5. Run `foreman start` to start the background services.
+6. Setup your webserver, or run `rails s` to launch the built in one.
    * If you're on a Mac, we recommend using the Pow webserver. See the website here: [[http://pow.cx/]] or the short screencast here: [[http://get.pow.cx/media/screencast.mov]]
-6. Start developing!
-7. Write tests, make commits, submit pull requests.
+7. Start developing!
+8. Write tests, make commits, submit pull requests.

@@ -30,3 +30,5 @@ cap deploy
 If you want to get the current code in development (which may be unstable, but hey, it might have a bug fix that you need or new feature and you want a sneak peek), run `cap -S branch="master" deploy` instead of `cap deploy`.
 
 ##Custom Deployment
+###Short Version (Experienced Cap Users)
+If you are familiar with capistrano scripts, then just set your _user_, _deploy_to_ location, servers, and perhaps the _asset_env_ variables and you should be good to go.  Remember to run the `deploy:setup` first.

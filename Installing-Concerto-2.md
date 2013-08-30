@@ -10,6 +10,8 @@ Concerto can be installed via several methods
 
 * Manual Installation: Download the latest stable build of Concerto and build and install Concerto and its dependencies. No database configuration is necessary - as Concerto performs that upon startup.
 
+* [Capistrano](https://github.com/capistrano/capistrano): Use the included capistrano script to deploy to your server.  This is for experienced capistrano users.  See the directions [here](https://github.com/concerto/concerto/wiki/Capistrano-Deployment--**WIP**).
+
 ##Prerequisites
 In general, Concerto 2 requires a webserver capable of serving Ruby on Rails applications and a recent version of Ruby, ImageMagick, RubyGems, and the Bundler gem to get started. Its many other requirements are satisfied through installing the gems specified in the Gemfile via Bundler. Depending on your installation method, much of this may be done for you. Some requirements of note:
 
@@ -77,4 +79,3 @@ Prerequisites: As above, make sure you have Ruby, RubyGems, Bundler, ImageMagick
 3. ````bundle install or bundle install --path vendor/bundle```` if you don't wish to install all of the Gem dependencies of Concerto/Rails globally (there are just over 115 of them). 
 4. Set up the appropriate webserver configuration (VHosts such as the one [here](https://github.com/concerto/concerto-debian/blob/master/concerto_full/etc/apache2/sites-available/concerto)) (and restart for it to take effect) or simply type bundle exec rails server on the command line to get a quick development environment running (on localhost port 3000). Make sure that the permissions on the concerto directory allow the webserver user (generally www-data) access.
 5. Go the the Concerto URL to setup the initial admin user.
-

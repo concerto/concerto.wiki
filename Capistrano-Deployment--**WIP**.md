@@ -35,7 +35,7 @@ cap deploy
 ```
 The _git pull_ command is used to pull down any changes that may have occurred to the capistrano script since the last release.  Kind of ironic isn't it?  This is because we're deploying from our code base (which in this case happens to exist on our production server, which typically isn't the case).
 
-If you want to get the current code in development (which may be unstable, but hey, it might have a bug fix that you need or new feature and you want a sneak peek), run `cap -S branch="master" deploy` instead of `cap deploy`.
+If you want to deploy the latest code in development (which may be unstable, but hey, it might have a bug fix that you need or new feature and you want a sneak peek), run `cap -S branch="master" deploy` instead of `cap deploy`.
 
 There's a screencast of this [here](youtube.com/watch?v=uyPMv6SakP0), it's slightly out-dated compared to these instructions [name of the prepvm script and where to get it].
 

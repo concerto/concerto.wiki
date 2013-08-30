@@ -26,6 +26,7 @@ sudo ./prepvm_for_capistrano skip
 ```
 Follow the prompts.  When it is asking for a password, it's asking for the concerto user's password (this is because the capistrano script is running sudo).
 After this script completes, your system is ready for capistrano deploys (and in fact, has already performed one).  You won't need to run the prepvm_for_capistrano script again.
+
 So let's say that two weeks go by and another version of Concerto is available.  To update your VM simply log in as the concerto user, and run:
 ```
 cd projects/concerto

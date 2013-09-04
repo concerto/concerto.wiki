@@ -1,5 +1,23 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-09-03
+----------
+BrZ - Going to commit some stuff over the next day or two, in between a bit of travel presently.  Hope to close out some issues on some of the bandshell and concerto front.  Was thinking about a shared-screen bug finding party tomorrow.
+
+August - Going to be working on some documentation while he's offline.  Doing a bunch of release planning and working with Mike on Bandshell and Player.  Hoping to wrap up one or two tickets this week and build 0.7.x at the end of the week.  Going OOO on Saturday.
+
+Brian - Was taking notes.
+
+Gabe - Working on some of the plugin stuff for maps, will save a question for the end.
+
+Gerald - Checked out the meeting.
+
+Kenley - People are waiting for Concerto 2, perhaps it will arrive on Columbus day.
+
+Marvin - Is doing pretty good, did some great work on #41.  Looking into PDF conversion, need to figure out what works to convert the underlying files to images.
+
+Zach - Made some progress on content#edit, will be pushing soon.
+
 2013-08-27
 ----------
 August - Spent the past week or so dealing with a few Concerto tickets, tossing out the current backup functionality.  Most of his other work has been on concerto-debian, which has been moving forward very quickly.  May even have a build 3 release out soon.  Has been working with Mike to kickstart bandshell work.

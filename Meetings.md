@@ -1,5 +1,19 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-09-10
+----------
+Brian M - 
+
+BrZ - Back in town, made a couple changes to the new screen form to give screens a pretty screen.  Closing up content new ticket, pending the preview.  Would like to sort out FieldConfig UI for 0.8.x, also will freshen up screen show.
+
+Gabe - Nothing much, making progress on his Google Places plugin to add places one by one to your map.
+
+Kenley - Has nothing to say.
+
+Zach - Cleanup on the ConcertoConfig and corresponding view.  Also worked on Rails 4 branch a bunch.
+
+Mike - Worked on Bandshell to Concerto API, hoping for a commit here in a meaningful way.
+
 2013-09-03
 ----------
 BrZ - Going to commit some stuff over the next day or two, in between a bit of travel presently.  Hope to close out some issues on some of the bandshell and concerto front.  Was thinking about a shared-screen bug finding party tomorrow.

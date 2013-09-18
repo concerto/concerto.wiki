@@ -1,5 +1,21 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-09-17
+----------
+August - Nothing terribly new from his side, has a draft of some documentation from his sailing adventures.  Merged the big file conversion ticket and the parallel migrations.  Will be jumping over to the Concerto public site.
+
+Brian M  - Finished up subscriptions ajaxification.
+
+Gabe - Busy with classes, questions about screens @ RPI.
+
+Kenley - Is having a great day.
+
+Marvin - Worked a little bit on the graphics preview per @brzaik's request, multipage content next.
+
+Mike - Continuing along the screen and hardware auth stuff.
+
+Zach - Resurrected testing on 1.8.7 by fixing our Gemfile, also making steady progress on the Rails 4 branch.
+
 2013-09-10
 ----------
 Brian M - 

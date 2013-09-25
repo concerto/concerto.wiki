@@ -1,5 +1,18 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-09-24
+----------
+August - Not too much happening in the realm of Concerto, merging tickets and pull requests.  Making some progress on Vellum, our help page system.  The wiki for Vellum has an early version of the help page content.  Our rails-4 app for concerto-signage.org app is also in the works.
+
+Brian Z - Has 4 issues he'll be trying to squeeze into the 0.8.x release on Thursday.
+
+Gabe - Working on some feed moderator improvements.
+
+Zach - Did a little merging into the Rails 4 branch.  Refactored the version check library so it's a bit DRYer, wrote a cool helper which has 3-4 levels of blocks to help with #701.
+
+Mike - Nothing to report, picking up screen auth and magic this week.  Will definitely target the 0.9.x release.
+
+
 2013-09-17
 ----------
 August - Nothing terribly new from his side, has a draft of some documentation from his sailing adventures.  Merged the big file conversion ticket and the parallel migrations.  Will be jumping over to the Concerto public site.

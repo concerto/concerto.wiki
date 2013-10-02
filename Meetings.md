@@ -1,5 +1,21 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-10-01
+----------
+August - August has confirmed the not-checkboxes are not working.  Cut the 0.8 release last evening, the package has been pushed and uploaded.  Otherwise busy triaging tickets and helping get the release out the door.  Filing tickets to help us get out to the finish line.  Moderation and group#show, user#show are next on the plate.
+
+Brian - Cleaned up a bun
+
+BrZ - Took care of his 4 issues for the 0.8.x release with some help from August and BrZ.  Major changes to screens and content#new.  Coming up next he'll be working with August on group#show and moderation.  Also working on the new signage site.
+
+Gabe - Started working on the RSS preview, busy with exams and stuff.
+
+Kenley - Will be working on some enterprisey sso features.
+
+Mike - The good news is that some functionality with screen auth APIs is working.  The bad news is that he found a pretty trivial attack on it.  Off to a branch.
+
+Zach - Continuing to dig in with the Rails 4, cleaning up the tests.
+
 2013-09-24
 ----------
 August - Not too much happening in the realm of Concerto, merging tickets and pull requests.  Making some progress on Vellum, our help page system.  The wiki for Vellum has an early version of the help page content.  Our rails-4 app for concerto-signage.org app is also in the works.

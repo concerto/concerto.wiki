@@ -1,4 +1,4 @@
-"Authentication" is an important topic in Concerto 2 Development. This in-progress document is an attempt to figure out how to approach it.
+_Authentication_ refers to how we identify the client that is connecting to Concerto. This document contains a basic overview of how the software will determine who the connecting user is, and how it will know that they are who they say they are.
 
 h1. Overview
 
@@ -9,11 +9,13 @@ Many aspects of Concerto require authentication. In Concerto 2, authentication w
 
 The authenticated entity will be known as an "accessor", and the associated record (User, Screen, etc.) will be available to the application for presentation of user data and so that [[authorization]] checks may be performed.
 
-Concerto uses "Devise":https://github.com/plataformatec/devise to authenticate Users. We are currently investigating whether this technology will meet our other authentication needs.
+Concerto uses "Devise":https://github.com/plataformatec/devise to authenticate accessors. To manage authorization rules, it uses "CanCan":https://github.com/ryanb/cancan.
+
+Note that by itself, Concerto faces the security vulnerabilities associated with transmitting passwords and cookies in the clear over a network. On a local intranet this may not be a problem, but for a publicly accessible deployment, it is strongly recommended that your webserver be configure so that Concerto is only accessible through HTTPS. This will make the system much more secure.
 
 h1. User Authentication
 
-User Authentication will be straightforward from a protocol perspective and secured by session cookies. 
+To Authenticate Users utilizes Devise's password based authentication by default, with user identity being stored in the session after login. Other Authentication methods supported by Devise will be pretty straightforward to swap in, though we don't have documentation on how to do this yet.
 
 h2. Requirements
 
@@ -24,29 +26,17 @@ h2. Requirements
 #* Passwords entered into the site but verified elsewhere (such as an LDAP backend)
 #* Third-party authentication/single sign-on (CAS, OpenID, etc.)
 
-h2. Implementation (DRAFT)
-
-One architecture that may support the easy modification of authentication methods would be to store authentication credentials in a separate table from the rest of user data, with a 1:1 correspondence between Users and Credentials when local passwords are used."Devise":https://github.com/plataformatec/devise
-
 h1. Screen Authentication
 
-Concerto will support two primary types of screens:
+Concerto supports three levels of screen authentication.
 
-# _Provisional screens_ consisting of a web browser open on a generic computer, and
-# Screens that are running the full [[Concerto Player software]].
-
-Different implementation options for Screen authentication provide various several levels of security:
-
-# A simple identifier (as in Concerto 1), based on a system attribute such as MAC address. This would provide no meaningful security for the content, and while security implications are minimal, could disrupt monitoring. This solution may be reserved for provisional screens.
-# HTTP Basic, where the password is not derived from an observable system attribute, but still transmitted in plain text
-# HTTP Basic with signed requests, relying on both the client and server to have a secret string.
-# End-to-end encryption, not available for Provisional screens, would allow confidence in the identity of both the client and server, and potentially harden the system against eavesdropping and man-in-the-middle attacks.
-
-Until the Concerto Player software for Concerto 2 begins to congeal, it may be best to screen authentication at level 1 or 2.
-
-_This section very much in progress --mike_
+# *No authentication* - any one could access the screen through a browser. For this to work, the Screen must be marked as public, and the global "Public Concerto" configuration (from the Permissions tab of Concerto Settings page) must be checked. _Ideally, we would like to move away from this going forward_.
+# *Authorized Screens* - These screens are configured with a secret token that allows them to "log in" to the server to access data securely. These 
+# *Legacy Screens* - This option is available only for screens imported from a Concerto v1 install. Screens are identified by including a MAC address or other identifier in the frontend URL.
 
 h1. API Authentication
+
+_Concerto does not have an API yet! But when we do, this is what we're thinking:_
 
 In general, credentials should be provided with each request, rather than relying on the client to store cookies for session-based authentication.
 

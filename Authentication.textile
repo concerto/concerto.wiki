@@ -34,6 +34,46 @@ Concerto supports three levels of screen authentication.
 # *Authorized Screens* - These screens are configured with a secret token that allows them to "log in" to the server to access data securely. These 
 # *Legacy Screens* - This option is available only for screens imported from a Concerto v1 install. Screens are identified by including a MAC address or other identifier in the frontend URL.
 
+h2. Authorized Screens
+
+The workflow for authorizing a screen is very straightforward.
+
+# When a new screen is setup, it is started with a full-screen browser pointed at `http://concerto.example.com/frontend`. This page will display a 6-character authentication code, for example "abc123".
+# To register the screen, the administrator logs in to the Concerto panel from their own PC, laptop, or mobile device. They click "Create Screen" from the screens page, or edit an existing screen. After filling out other relevent details, they choose the "Authenticated Screen" security option, and type the code from the screen ("abc123").
+# The screen recognizes that it has been remotely authorized, and loads up the full frontend: template, content
+
+Behind the scenes, this process allowed the server to issue a secret token to the screen. That token is stored in a cookie that never expires, meaning that unless cookies are deleted on that PC, it will remember its identity even after being restarted.
+
+For screens that have different authentication needs, there is also a special Screen API for authorization. This is how Bandshell Clients (the full concerto computer image) will connect. In lieu of a really detailed explanation, the following series of requests used to authorize a screen should explain the process. No cookies are used.
+
+```bash
+$ curl http://localhost:3000/frontend.json -w "\n"
+{"screen_temp_token":"6cc161"}
+
+$ curl http://localhost:3000/frontend.json?screen_temp_token=6cc161 -w "\n"
+{"screen_temp_token":"6cc161"}
+
+$ # Notice that the token has not been authenticated yet.
+$ # The screen will poll until it is.
+
+$ curl http://localhost:3000/frontend.json?screen_temp_token=6cc161 -w "\n"
+{"screen_temp_token":"6cc161"}
+
+$ # Now, the administrator enters the token into their browser.
+$ # On the next poll, the screen sees the permanent token:
+
+$ curl http://localhost:3000/frontend.json?screen_temp_token=6cc161 -w "\n"
+{"screen_auth_token":"c11de0b4dca565b2f77dec46e2f3bc1e"}
+
+$ # Now HTTP Basic auth comes in to play, and the screen can use it to
+$ # get information about itself before moving on to the frontend.
+$ curl -u screen:c11de0b4dca565b2f77dec46e2f3bc1e http://localhost:3000/frontend.json -w "\n"
+{"screen_id":1,"screen_url":"http://localhost:3000/screens/1","frontend_url":"http://localhost:3000/frontend/1"}
+
+$ # The same authorization parameters will work on other screen API pages,
+$ # such as the concerto-hardware views.
+```
+
 h1. API Authentication
 
 _Concerto does not have an API yet! But when we do, this is what we're thinking:_

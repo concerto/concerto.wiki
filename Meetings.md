@@ -1,5 +1,19 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-10-08
+----------
+August - Just returned from a week away, nothing particular to report.  Did a bunch of work on Concerto documentation.
+
+Brian - 
+
+Gabe - Just sent a pull request to the simple rss repo to add the preview functionality.
+
+Kenley - No updates.
+
+Mike - Finally, we have some commits in on screen authentication.  This uses the sequence described in the wiki, where a third party piece of software can connect and get screen's authenticated.  Next steps to implement the bandshell half of this.  Also looking into security stuff for sessions.
+
+Zach - Is in Barnes & Noble.  Did a little work on content#edit, also picked up the rubyzip stuff for template packages.
+
 2013-10-01
 ----------
 August - August has confirmed the not-checkboxes are not working.  Cut the 0.8 release last evening, the package has been pushed and uploaded.  Otherwise busy triaging tickets and helping get the release out the door.  Filing tickets to help us get out to the finish line.  Moderation and group#show, user#show are next on the plate.

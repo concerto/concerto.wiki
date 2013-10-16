@@ -1,5 +1,15 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-10-15
+----------
+August - Progress on documentation (Velum App).
+
+Kenley - Busy at work
+
+Mike - Playing around with Concerto player
+
+Zach - Played around in IE8/11.  Commented out debugging code to support IE8.
+
 2013-10-08
 ----------
 August - Just returned from a week away, nothing particular to report.  Did a bunch of work on Concerto documentation.

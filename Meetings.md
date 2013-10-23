@@ -1,5 +1,21 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-10-22
+----------
+August - Nothing new to report in the Concerto proper realm.  Sat down with Mike to do some planning on the Player and making some plans with Bandshell.  Hoping to have a reasonable player and hardware integration for when we release V2.
+
+Brian M - ALmost done with an IE-friendly player and the frontend preview work.
+
+Brian Z - Planning to close 4 tickets by Thurs evening: User show & Group show UI tweaks and design changes are coming up.  Share any thoughts on groups#show by tomorrow (Wed 10/23).
+
+Gabe - Made the small tweak to the simple rss feed, also sent in a pull request to clean up some feed moderation.  Making good progress on the RPI screens.
+
+Kenley - No updates this week.
+
+Zach - Upgrading rails and some gems this week.
+
+We'll try to get 0.9.x out this week again.
+
 2013-10-15
 ----------
 August - Progress on documentation (Velum App).

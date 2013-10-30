@@ -1,5 +1,19 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-10-29
+----------
+August - Released 0.8.1 over the weekend, a maintenance release with a few bugfixes to stabilize the 0.8.x series.  VMs are going out now.  0.9.x is still on the table, will be where anything big and new must happen.
+
+Brian M - Cleaned up some Google Groups and Airbrake issues.  Found many users are not upgrading, need to write blog posts and group emails.
+
+Brian Z - Did the Group#show work, working on User#show now.  Hopefully checking that new UI in over the next day or two.  Moderation flow is next on the todo list for the 0.9.x release.
+
+Kenley - No updates here.
+
+Mike - Very much enjoys the visualizations of BrZs audio.  Adding workaround for http basic username:password deprecation.
+
+Zach - Doesn't think he has any updates from this week, will be busy this weekend.  May try to squeeze in some time, when he gets new internet,
+
 2013-10-22
 ----------
 August - Nothing new to report in the Concerto proper realm.  Sat down with Mike to do some planning on the Player and making some plans with Bandshell.  Hoping to have a reasonable player and hardware integration for when we release V2.

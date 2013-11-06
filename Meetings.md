@@ -1,5 +1,19 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-11-05
+----------
+August - Not too much new on the Concerto front, writing the documentation how Concerto should work and finding discrepancies and filing bugs.  Also working with Mike D on some auth stuff for Bandshell.
+
+BrZ - Closing tickets here and there, concerto-signage is his immediate priority when he gets time.  0.9.x has a lot of UI-related issues, BrZ will need some help since there are too many tickets for him to handle.  Maybe we can loop in Haris, Brian, and Zach who's eager for some JS issues.
+
+Gabe - Spent some time working on his plugin, getting lots of screens back online.
+
+Kenley - No updates, will be working on some unit tests to cover some bugs.
+
+Zach - Likes functional tests.  Not too much, busy moving.  Will get back to rubyzip and content#edit after he figures out what to do with his cardboard boxes.
+
+Brian M - Triaging errors and group emails.  No code this week :-(
+
 2013-10-29
 ----------
 August - Released 0.8.1 over the weekend, a maintenance release with a few bugfixes to stabilize the 0.8.x series.  VMs are going out now.  0.9.x is still on the table, will be where anything big and new must happen.

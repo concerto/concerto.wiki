@@ -44,7 +44,7 @@ The more lightweight Concerto package (````concerto-lite````) will make relative
 * Active Concerto VHost: ````sudo a2ensite concerto && sudo apache2ctl restart```` (making sure that any conflicting vhosts such as the default are disabled: ````sudo a2dissite 000-default````)
 
 ##Virtual Server Image (VirtualBox, VMWare, et. al.)
-The virtual server image contains a full-stack installation of the Concerto webserver with all components pre-configured.
+The virtual server image contains a full-stack installation of the Concerto webserver with all components pre-configured. The default username is concerto and the password is truc9awr. Users are prompted to change this at first logon.
 
 VirtualBox Image: [http://dl.concerto-signage.org/concerto_server.ova](http://dl.concerto-signage.org/concerto_server.ova)
 

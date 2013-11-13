@@ -15,7 +15,6 @@ h2. Concerto 2 Development Resources
 * [[Roadmap|Roadmap]]
 * [[Requirements (v2.0)]]
 * [[Panel UI Development Guidelines]]
-* [[Development Gotchas]]
 
 h2. Concerto 2 Detailed Design Resources
 

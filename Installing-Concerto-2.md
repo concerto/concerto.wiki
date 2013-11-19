@@ -62,7 +62,6 @@ NB: The same core dependencies are required before using the install script as f
 
 * Generic Linux/Mac: ```curl https://get.concerto-signage.org | ruby```
 * Generic Linux/Mac with MySQL: Download [https://get.concerto-signage.org/install.rb](https://get.concerto-signage.org/install.rb) and run it like this: ```ruby install.rb -d mysql```
-* Windows: Download [https://get.concerto-signage.org/install.rb](https://get.concerto-signage.org/install.rb) and run it
 
 ##Manual Installation:
 NB: Upon startup, Concerto will create and configure a SQLite database. If you wish to alter this, edit config/database.yml appropriately. 

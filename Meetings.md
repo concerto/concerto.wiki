@@ -1,5 +1,21 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-11-19
+----------
+August - Past week or so, done a little bit of work on the documentation.  Been running the mailing list filing bugs and working on the FieldConfig setup with hashes.  Going to sit down with BrZ to start thinking about an in-application help system, would like to start incorporating Vellum into Concerto during 0.9.x.
+
+Brian - 
+
+Gabe - Didn't have a chance to do much, taking a look at some of the group membership permission checks.
+
+Kenley - No updates to report.
+
+Zach - On the subject of things that aren't working but should be soon, he's been working on template importing to get the packages imported and working correctly.  Should have this done when BrZ is done.
+
+Mike - Need to do some additional work on bandshell to increase the robustness and error reporting.  Pushing forward with the Concerto hardware plugin integration.
+
+Haris - Has appeared again.
+
 2013-11-05
 ----------
 August - Not too much new on the Concerto front, writing the documentation how Concerto should work and finding discrepancies and filing bugs.  Also working with Mike D on some auth stuff for Bandshell.

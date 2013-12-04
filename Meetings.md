@@ -1,5 +1,19 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2013-12-03
+---------
+August - Lots of development work to report.  Playing with a feature to choose the database automatically, the Gemfile will detect between mysql and postgres automatically.  Need to be cautious with Gemfile.lock.  Longer term, will work with Mike to build a Rack / Metal tool to prompt people for DB on first use.  Also cleaned up controllers to use respond_to which will make API construction a bit easier.  Also release 0.8.2, 0.8.3 is coming along soon after a few more changes.  Plugin process is less janky now.  Will be working on Vellum integration to design how help is integrated into Concerto.
+
+BrZ - Close a bunch of UI tickets over the past few days.  Working through 0.8.3 tickets and will be opening a pull request for a moderation cleanup branch by the end of this week targeting the 0.9 release.
+
+Kenley - No updates.
+
+Zach - Just created a new branch with some preliminary code for the template importer.  Finally has some progress to show.
+
+Brian M - 
+
+Mike - Working a bit on bandshell, and how it will communicate with concerto hardware.  Testing the API for transferring info like simple things like screen on / off times.  Hardware auth is starting to work very well.
+
 2013-11-19
 ----------
 August - Past week or so, done a little bit of work on the documentation.  Been running the mailing list filing bugs and working on the FieldConfig setup with hashes.  Going to sit down with BrZ to start thinking about an in-application help system, would like to start incorporating Vellum into Concerto during 0.9.x.

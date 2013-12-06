@@ -6,7 +6,7 @@ Fields can be configured on a per-screen basis under `manage subscriptions`.  Th
 
 **shuffler** specifies the shuffle algorithm to use for the fields content.  The default shuffle is a weighted shuffle, if no value is specified.  If a value is specified that does not correspond to an existing shuffle class, then it will fall back to the base shuffle.  Possible values are:
 * BaseShuffle - a non-weighted, non-shuffled ordering of content.  Content will be sequentially displayed in the order in which it was added within each subscribed feed.
-*WeightedShuffle (default) - content will be weighted (as specified in the subscriptions) and randomly shuffled. 
+* WeightedShuffle (default) - content will be weighted (as specified in the subscriptions) and randomly shuffled. 
 
 **transition** specifies the transition effect for the content. Possible values are:  
 * slide 

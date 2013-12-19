@@ -152,7 +152,7 @@ Note the the hook name is not always going to be the same as the action name; in
 
 The code inside the hook is executed as a callback in the context of the specified controller. It has access to any instance variables defined so far, and any it creates or modifies will be available to the rest of the action and to the corresponding view. Explicitly scoping references to your constants to your plugin's module is recommended.
 
-If a code is added for a controller name or hook name that does not exist, the block will simply be ignored.
+If code is added for a controller name or hook name that does not exist, the block will simply be ignored.
 
 ### View Hooks
 
@@ -184,7 +184,7 @@ With both the block and partial methods (but not static text), instance variable
 
 **Linking from view hooks**
 
-As we said, the context is the Concerto view, not your plugin, so your plugin's normal routing helpers are not available. Simply writing `<% link_to 'Post', @post %>` _will not work_!  To link to something in your plugin, you need to use the routing helper that Rails creates for your plugin. The name of the routing helper is the `engine_name` we specified in `enbine.rb` earlier. Here are some examples for worry-free linking:
+As we said, the context is the Concerto view, not your plugin, so your plugin's normal routing helpers are not available. Simply writing `<% link_to 'Post', @post %>` _will not work_!  To link to something in your plugin, you need to use the routing helper that Rails creates for your plugin. The name of the routing helper is the `engine_name` we specified in `engine.rb` earlier. Here are some examples for worry-free linking:
 
 ```erb
 <%= link_to 'All Posts', my_plugin.posts_path %>

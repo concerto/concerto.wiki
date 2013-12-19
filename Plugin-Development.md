@@ -174,8 +174,13 @@ Another way is to create a partial. The partial simply needs to exist somewhere 
         add_view_hook "ScreensController", :screen_details, :partial => "my_plugin/screens/screen_link"
 ```
 
-With both the block and partial methods, instance variables and helpers available to the view are available to the partial (and the partial can modify them, so be careful!). However, there is one important caveat: linking.
+Finally, if the string is known in advance (that is, no variables or interpolation are needed), you can insert static text directly:
 
+```ruby
+        add_view_hook "ScreensController", :screen_details, :text => "<p><b>All systems:</b> go</p>"
+```
+
+With both the block and partial methods (but not static text), instance variables and helpers available to the view are available to the partial (and the partial can modify them, so be careful!). However, there is one important caveat: linking.
 
 **Linking from view hooks**
 

@@ -96,6 +96,33 @@ Due to the isolated namespace, Models, Controllers, and Views work just like in 
 
 Plugins can provide assets as well, but we haven't tried using them yet!
 
+### i18n
+
+Although you do not need to specify the i18n gem in your plugin's Gemfile, you do need to specify the isolated namespace when referencing your plugin's models.  The example below is from the concerto-hardware plugin.
+
+```
+<%= link_to t(:edit_model, :model => ConcertoHardware::Player.model_name.human), edit_player_path(@player), :class => "btn" %>
+```
+
+You localization file should be placed under config/locales.  When specifying activerecord translations, you need to specify the isolated namespace as well.  Here is an example from the concerto-hardware plugin's config/locales/en.yml file.
+
+```
+en:
+  activerecord:
+    models:
+      concerto_hardware/player: 'Player'
+    attributes:
+      concerto_hardware/player:
+        activated: 'Active'
+        ip_address: 'IP Address'
+        wkday_on_time: 'Weekday turn On time'
+        wkday_off_time: 'Weekday turn Off time'
+        wknd_disable: 'Disable on weekends'
+        wknd_on_time: 'Weekend turn On time'
+        wknd_off_time: 'Weekend turn Off time'
+
+```
+
 ## Adding Configuration Objects
 If your plugin has customizable parameters, Concerto can take care of storing and retrieving them for you. Your plugin must specify a default value, which administrators may then modify through the Concerto Dashboard. Each configuration object should be listed in the `plugin_info_class.new` that we added to your plugin's `engine.rb` in the steps above. The format for specifying a configuration object is as follows:
 

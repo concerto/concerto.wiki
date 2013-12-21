@@ -54,3 +54,4 @@ Fields can be configured on a per-screen basis under `manage subscriptions`.  Th
  * (Text & Number): 3 or over, use text, otherwise use number. (e.g., "M"  produces "1", "MM" produces "01", "MMM" produces "Jan", and "MMMM" produces  "January".)
  * Any characters in the pattern that are not in the ranges of ['a'..'z'] and ['A'..'Z'] will be treated as quoted text. For instance, characters like ':', '.', ' ', '#' and '@' will appear in the resulting time text even they are not embraced within single quotes.
 
+** url_parms ** specifies any additional url parameters.  Currently this only applies to the concerto-remote-video content.  Do not include the leading parameter indicator of ? or & for the first parameter.  An example that indicates video should be sent at small/240p quality would be a value of `vq=small`.

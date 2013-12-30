@@ -78,3 +78,7 @@ Prerequisites: As above, make sure you have Ruby, RubyGems, Bundler, ImageMagick
 3. ````bundle install or bundle install --path vendor/bundle```` if you don't wish to install all of the Gem dependencies of Concerto/Rails globally (there are just over 115 of them). 
 4. Set up the appropriate webserver configuration (VHosts such as the one [here](https://github.com/concerto/concerto-debian/blob/master/concerto_full/etc/apache2/sites-available/concerto)) (and restart for it to take effect) or simply type bundle exec rails server on the command line to get a quick development environment running (on localhost port 3000). Make sure that the permissions on the concerto directory allow the webserver user (generally www-data) access.
 5. Go the the Concerto URL to setup the initial admin user.
+
+## Post Installation Tasks
+
+1. Start (or restart) Concerto background services.   Check for a ruby process owned by your web server user running clockwork

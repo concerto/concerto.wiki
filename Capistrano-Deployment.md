@@ -41,4 +41,4 @@ There's a screencast of this [here](youtube.com/watch?v=uyPMv6SakP0), it's sligh
 
 ##Custom Deployment
 ###Short Version (Experienced Cap Users)
-If you are familiar with capistrano scripts, then just set your _user_, _deploy_to_ location, servers, and perhaps the _asset_env_ variables and you should be good to go.  Remember to run the `deploy:setup` first.
+If you are familiar with capistrano scripts, then just set your `user`, `deploy_to` location, servers, and perhaps the `asset_env` variables and you should be good to go.  Remember to run the `deploy:setup` first.

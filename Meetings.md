@@ -1,5 +1,21 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2014-01-07
+---------
+#Welcome to 2014!
+
+August - Big work with release land.  After 0.8.4 we had 49 commits so we cut a new 0.8.5 release.  There's a new VM for it as well, which hasn't been the case for some of the previous versions.  MySQL password changes when the user first log in instead of leaving it as the default.  Lots of new stuff was included in 0.8.5, managing the 0.9.x which will be ready soon.
+
+Brian - 
+
+Gabe - Small bugfixes, started in on the Emergency RSS plugin.
+
+Kenley - No updates.
+
+Marvin - August summed up most of his work.  Also added CSS to Template design.  Votes for adding additional templates.
+
+Zach - It's been a few weeks.  Has done a number of other things with template#import and a few small bugfixes.  Pulled in the Dutch translation as well.  Maintaining a Rails 4 branch as well.  Will scrub translations to find missing keys.
+
 2013-12-03
 ---------
 August - Lots of development work to report.  Playing with a feature to choose the database automatically, the Gemfile will detect between mysql and postgres automatically.  Need to be cautious with Gemfile.lock.  Longer term, will work with Mike to build a Rack / Metal tool to prompt people for DB on first use.  Also cleaned up controllers to use respond_to which will make API construction a bit easier.  Also release 0.8.2, 0.8.3 is coming along soon after a few more changes.  Plugin process is less janky now.  Will be working on Vellum integration to design how help is integrated into Concerto.

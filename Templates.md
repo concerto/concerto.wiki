@@ -1,3 +1,31 @@
+# Templates
+Templates are a way of skinning your screens.  Templates are packaged into zip files and must include a background image and an XML descriptor file.  Templates may also include a css stylesheet.  The names of the files within the package are not important-- it's the file extension that is used to identify which file is which.
+
+# CSS 
+## Selectors for the Screen
+The outermost container for a screen is `div.screen`.  It includes, another `div.screen` which is styled with `width:100%, height:100%; position: relative;`.
+
+Next is the `div.template` which is also styled at 100% by 100% and includes the background image of the template.  The template div contains a `div.position` for each position defined in the template.  These are styled with absolute positioning and any overflow is hidden.
+
+Within each position div is the `div.field` for the field that the position contains.  These are styled at 100% by 100%.  The content of the fields vary over time as the content is displayed or refreshed.
+
+Each content item is contained within a div with a class name of the type (or kind) of content being rendered: `ticker`, `htmltext`, `clienttime`, `graphic`.  The style defined for each field in the template descriptor is applied to these divs.
+
+##  Fonts
+You may include fonts (such as google fonts) in your css file using the import rule, like so.  You should not specify the protocol in the url.  These import statements should occur before any styling directive.
+
+```
+@import url(//fonts.googleapis.com/css?family=Exo+2);
+
+.ticker {
+  text-align: center;
+  width: 100%;
+  color:#FFF; 
+  font-family: 'Exo 2', sans-serif;
+ }
+```
+
+# Template Descriptor File XML
 Here's a descriptor file for sample template.
 
 ```

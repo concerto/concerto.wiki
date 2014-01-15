@@ -1,4 +1,4 @@
-# Templates
+
 Templates are a way of skinning your screens.  Templates are packaged into zip files and must include a background image and an XML descriptor file.  Templates may also include a css stylesheet.  The names of the files within the package are not important-- it's the file extension that is used to identify which file is which.
 
 # CSS 

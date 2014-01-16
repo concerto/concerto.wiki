@@ -1,5 +1,19 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2014-01-15
+----------
+Marvin - Multiple kinds per field is waiting for Brian M's feedback.  Has also been thinking about different Emergency situations: https://github.com/concerto/concerto-emergency/issues/2.
+
+August - In and out on random bugs, looking at the content duration.  Rebuilding the VM as well, using the Passenger package instead of the build process.  He then suddenly disconnected.
+
+Charlie - Nothing exciting to report, fixing RPI stuff.
+
+Gabe - Did some more work on the Emergency Broadcast plugin.
+
+Kenley - Worked on some sprucing up the moderation emails.  May need to handle SMTP auth in the future.
+
+Zach - Not this week, was kinda busy this weekend.  Hoping to get to i18n missing and unused via a cool plugin he found.
+
 2014-01-07
 ---------
 #Welcome to 2014!

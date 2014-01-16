@@ -13,7 +13,7 @@ Fields can be configured on a per-screen basis under `manage subscriptions`.  Th
 * replace
 * fade (default)
 
-**format** specifies the date and time format for the Time field.  The default is the localized medium date and short time.  The format specifier characters can be found [here](http://docs.closure-library.googlecode.com/git/closure_goog_i18n_datetimeformat.js.source.html#line32)
+**time_format** specifies the date and time format for the Time field.  The default is the localized medium date and short time.  The format specifier characters can be found [here](http://docs.closure-library.googlecode.com/git/closure_goog_i18n_datetimeformat.js.source.html#line32)
 
 ```
  Symbol   Meaning                 Presentation        Example

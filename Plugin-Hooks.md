@@ -11,6 +11,11 @@ There are not many hooks in Concerto yet, but we will be adding them in places w
 * `:show` controller hook - takes place in the `screens#show` before rendering and auth. @screen is available.
 * `:screen_details` view hook - takes place in the `screen#show` view and inserts code into the left-hand sidebar.
 
+## Templates Controller
+
+* `:show` controller hook - takes place in the `templates#show` before rendering and auth. @template is available.
+* `:template_details` view hook - takes place in the `template#show` view and inserts code into the bottom area under the author details.
+
 If you need a hook for a particular application, submit an Issue to this project.
 
 # Defining Hooks in Concerto

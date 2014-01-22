@@ -21,6 +21,10 @@ There are not many hooks in Concerto yet, but we will be adding them in places w
 
 * `:effective_template` hook - takes place in the effective_template method and is used when a plugin has a need to influence which template should be the effective template for a screen.  The callback should set the @template variable, if it is not already set.  The screen instance is available as `self`.  The effective_template defaults to the screen's assigned template, if it is not set by a plugin.  Plugins should register `:before` and those that have a higher priority for determining the template should register the callback with the `:prepend` option. Plugins with ultimate authority over the template (such as an EMS plugin) should register `:after`.
 
+## Template Model
+* `:is_deletable` for influencing whether or not your plugin has a dependency that should prevent the deletion of a template.  If the @deletable value is true, your `:after` callback should set it false, if needed.
+* `:screen_dependencies` for your plugin to indicate which screens this template is using so those screens can be reported as blocking the delete.  Add your screen model instances to @dependencies in your `:after` callback.  The screens are listed in the disabled delete button's tip.
+
 If you need a hook for a particular application, submit an Issue to this project.
 
 # Defining Hooks in Concerto

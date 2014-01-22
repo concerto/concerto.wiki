@@ -10,11 +10,16 @@ There are not many hooks in Concerto yet, but we will be adding them in places w
 
 * `:show` controller hook - takes place in the `screens#show` before rendering and auth. @screen is available.
 * `:screen_details` view hook - takes place in the `screen#show` view and inserts code into the left-hand sidebar.
+* `:destroy` controller hook - takes place in the `screen#destroy` method after auth, and is useful for deleteing related records from your plugin.
 
 ## Templates Controller
 
 * `:show` controller hook - takes place in the `templates#show` before rendering and auth. @template is available.
 * `:template_details` view hook - takes place in the `template#show` view and inserts code into the bottom area under the author details.
+
+## Screen Model
+
+* `:effective_template` hook - takes place in the effective_template method and is used when a plugin has a need to influence which template should be the effective template for a screen.  The callback should set the @template variable, if it is not already set.  The screen instance is available as `self`.  The effective_template defaults to the screen's assigned template, if it is not set by a plugin.  Plugins should register `:before` and those that have a higher priority for determining the template should register the callback with the `:prepend` option. Plugins with ultimate authority over the template (such as an EMS plugin) should register `:after`.
 
 If you need a hook for a particular application, submit an Issue to this project.
 

@@ -1,5 +1,21 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2014-01-22
+----------
+August - Tackling a few minor bugs here and there, preparing for a 0.8.6 release with some miner stuff.
+
+Marvin - Lots of progress with Concerto Template Scheduling.  Also fixed some Frontend timezone mismatch problems, but having trouble with Ruby 1.8.7.  Two new Gems are used for the Template Scheduling gem.  Has high expectations for multiple field request.  A discussion about the time zone a screen is in, will start on content scheduling soon.
+
+BrZ - May or may not be driving on the peninsula going back home.  Has a few UI tickets to weigh in on over the next few days.  Focusing on the public site and roll out, has a few design ideas in place.  Will hopefully launch with a refreshed site.
+
+Gabe - Skip.
+
+Kenley - Skip.
+
+Mike - Is here.  Nothing real exciting to report.  Continuing to look at plugin unification, some work to generalize the hooks.
+
+Zach - Worked with his local branch on some i18n, keeping busy with lots of i18n issues.  A tool Zach uses reports that we have less than 200 missing strings, but Zach thinks this number is high.
+
 2014-01-15
 ----------
 Marvin - Multiple kinds per field is waiting for Brian M's feedback.  Has also been thinking about different Emergency situations: https://github.com/concerto/concerto-emergency/issues/2.

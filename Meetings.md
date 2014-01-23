@@ -8,7 +8,7 @@ Marvin - Lots of progress with Concerto Template Scheduling.  Also fixed some Fr
 
 BrZ - May or may not be driving on the peninsula going back home.  Has a few UI tickets to weigh in on over the next few days.  Focusing on the public site and roll out, has a few design ideas in place.  Will hopefully launch with a refreshed site.
 
-Gabe - Skip.
+Gabe - Awesome.  Working on the Emergency plugin, getting some help from Marvin how to get it done the best way.
 
 Kenley - Skip.
 

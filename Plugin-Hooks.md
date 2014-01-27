@@ -25,6 +25,9 @@ There are not many hooks in Concerto yet, but we will be adding them in places w
 * `:is_deletable` for influencing whether or not your plugin has a dependency that should prevent the deletion of a template.  If the @deletable value is true, your `:after` callback should set it false, if needed.
 * `:screen_dependencies` for your plugin to indicate which screens this template is using so those screens can be reported as blocking the delete.  Add your screen model instances to @dependencies in your `:after` callback.  The screens are listed in the disabled delete button's tip.
 
+## Frontend::ContentsController
+* `:index` for influencing the content that will be displayed on the frontend screens.  In the `:after` callback, the @content variable is available and can be reset to the contents you want rendered.  The `auth!` call is made after your callback returns.
+
 If you need a hook for a particular application, submit an Issue to this project.
 
 # Defining Hooks in Concerto

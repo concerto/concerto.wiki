@@ -259,3 +259,59 @@ To add authorization to a View, or a partial which will be included as a view ho
 ```
 
 Refer to the [CanCan documentation on this topic](https://github.com/ryanb/cancan/wiki/Checking-Abilities) for more examples.
+
+## Adding Public Activity Tracking
+
+In your controller, call the process_notification method, specifying the key as (shown below).
+
+```
+    # POST /schedules
+    # POST /schedules.json
+    def create
+      @schedule = Schedule.new(schedule_params)
+      auth! :action => :update, :object => @schedule.screen
+      respond_to do |format|
+        if @schedule.save
+          process_notification(@schedule, 
+            {:screen_id => @schedule.screen_id, 
+              :screen_name => @schedule.screen.name,
+              :template_id => @schedule.template.id, 
+              :template_name => @schedule.template.name }, 
+            :key => 'concerto_template_scheduling.schedule.create', 
+            :owner => current_user, 
+            :action => 'create')
+
+          format.html { redirect_to @schedule, notice: 'Schedule was successfully created.' }
+          format.json { render json: @schedule, status: :created, location: @schedule }
+        else
+          format.html { render action: "new" }
+          format.json { render json: @schedule.errors, status: :unprocessable_entity }
+        end
+      end
+    end
+```
+
+If you don't specify the key name, it will append the table name to the plugin name, making the naming of the view paths cumbersome.  Create the views in your plugin under app/views/public_activity/pluginname/tablename as _action.html.erb.  A sample create action view is shown below.
+
+```
+<% public_owner = User.find(activity.owner) %>
+<%= link_to public_owner.name, public_owner %> <%=t('.scheduled_template')%>  
+<% if ::Template.exists?(activity.parameters[:template_id]) %>
+  <%= link_to activity.parameters[:template_name], main_app.template_path(activity.parameters[:template_id]) %> 
+<% else %>
+  <%= activity.parameters[:template_name] %> 
+<% end %>
+<% if activity.trackable && defined?(template_scheduling) %>
+  <%= t('concerto_template_scheduling.starting') %> 
+  <%= link_to l(activity.trackable.start_time.to_date, :format => :short), template_scheduling.schedule_path(activity.trackable) %>
+<% end %>
+  <%= t('concerto_template_scheduling.for') %> 
+<% if Screen.exists?(activity.parameters[:screen_id]) %>
+  <%= link_to activity.parameters[:screen_name], main_app.screen_path(activity.parameters[:screen_id]) %> 
+<% else %>
+  <%= activity.parameters[:screen_name] %> 
+<% end %>
+
+```
+
+Notice the check for `defined?(template_scheduling)` to determine whether or not the plugin is enabled.  This prevents problems arising from referring to the plugin's routes (such as `template_scheduling.schedule_path(activity.trackable)`) when the plugin is not loaded.

@@ -262,6 +262,12 @@ Refer to the [CanCan documentation on this topic](https://github.com/ryanb/canca
 
 ## Adding Public Activity Tracking
 
+In your model, include the PublicActivity::Common class.
+
+```
+    include PublicActivity::Common if defined? PublicActivity::Common
+```
+
 In your controller, call the process_notification method, specifying the key as (shown below).
 
 ```
@@ -291,7 +297,7 @@ In your controller, call the process_notification method, specifying the key as 
     end
 ```
 
-If you don't specify the key name, it will append the table name to the plugin name, making the naming of the view paths cumbersome.  Create the views in your plugin under app/views/public_activity/pluginname/tablename as _action.html.erb.  A sample create action view is shown below.
+If you don't specify the key, it will append the table name to the plugin name, making the naming of the view paths cumbersome.  Create the views in your plugin under app/views/public_activity/pluginname/tablename as _action.html.erb.  A sample create action view is shown below.
 
 ```
 <% public_owner = User.find(activity.owner) %>

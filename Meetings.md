@@ -1,5 +1,19 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2014-01-29
+----------
+August - Release 0.8.6 after the last meeting, primarily as a maintenance release.  Dabbled with some of the smaller tickets that have come in, working on driving brzaik@ to make progress on the concerto-signage site.
+
+Brian M - 
+
+Gabe - Continued working on Emergency Management, added interface to let users pick the desired emergency template and feed.
+
+Kenley - No updates.
+
+Mike - Nothing real big.  Pushed a minor commit to bandshell which will finally close the loop on token generation + screen creation.
+
+Zach - Over the weekend, maybe, did some work on the Travis builds to use other databases.  Now instead of 4 SQLite we have 3 MySQL and 3 SQLite builds.  Dropped support for 2.0, kept support for 1.8.7, 1.9.3, and 2.1.  Thinking about some magical way to build postgres every 5-10 builds, but hasn't completed this.  Will circle back to i18n after he is concerned with his concern.
+
 2014-01-22
 ----------
 August - Tackling a few minor bugs here and there, preparing for a 0.8.6 release with some miner stuff.

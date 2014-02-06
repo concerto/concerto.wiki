@@ -58,7 +58,7 @@ Xen (Raw) Image: [http://dl.concerto-signage.org/concerto_server.img.zip](http:/
 ##Installing Concerto from Source Using Install Script:
 The install.rb script will install Concerto from source, optionally configure a MySQL database, show a sample Apache configuration, and run a bundle install (with the ```--path=vendor/bundle``` option to avoid interfering with system-wide gem installations).
 
-NB: The same core dependencies are required before using the install script as for the other methods. (On apt-compatible systems these are ruby1.9.1-full zlib1g-dev build-essential imagemagick librmagick-ruby libmagickcore-dev libmagickwand-dev nodejs libruby1.9.1 libsqlite3-dev libmysqlclient-dev libmysqlclient18)
+NB: The same core dependencies are required before using the install script as for the other methods. (On apt-compatible systems these are ruby1.9.1-full zlib1g-dev build-essential imagemagick librmagick-ruby libmagickcore-dev libmagickwand-dev nodejs libruby1.9.1 libsqlite3-dev libmysqlclient-dev libmysqlclient18 libxslt-dev)
 
 * Generic Linux/Mac: ```curl https://get.concerto-signage.org | ruby```
 * Generic Linux/Mac with MySQL: Download [https://get.concerto-signage.org/install.rb](https://get.concerto-signage.org/install.rb) and run it like this: ```ruby install.rb -d mysql```
@@ -69,7 +69,7 @@ A sample MySQL database configuration file is provided in config/database.yml.my
 Upon its next startup, Concerto will populate whatever database you've specified.
 Prerequisites: As above, make sure you have Ruby, RubyGems, Bundler, ImageMagick, Apache (or compatible webserver), Passenger (or compatible Rack adapter)
 
-1. [On Debian and Compatible] sudo apt-get install ruby1.9.1-full zlib1g-dev build-essential imagemagick librmagick-ruby libmagickcore-dev libmagickwand-dev nodejs libruby1.9.1 libsqlite3-dev libmysqlclient-dev libmysqlclient18 git-core; sudo gem install bundler 
+1. [On Debian and Compatible] sudo apt-get install ruby1.9.1-full zlib1g-dev build-essential imagemagick librmagick-ruby libmagickcore-dev libmagickwand-dev nodejs libruby1.9.1 libsqlite3-dev libmysqlclient-dev libmysqlclient18 git-core libxslt-dev; sudo gem install bundler 
 
 2. [For Apache & Passenger]: sudo apt-get install apache2-mpm-worker libcurl4-openssl-dev libssl-dev zlib1g-dev apache2-prefork-dev libapr1-dev libaprutil1-dev;sudo gem install passenger; sudo /usr/local/bin/passenger-install-apache2-module;
 

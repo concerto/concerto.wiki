@@ -1,5 +1,21 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2014-02-18
+----------
+August - Lots of work on file conversion after realizing it wasn't working anywhere in our images.  Docsplit and libreoffice were failing, and August has updated them accordingly.  Also playing with HTTP Video access.
+
+Gabe - Continued to work on the emergency plugin.  Ran into some issues with the template swapping, which Brian needs to fix.
+
+Kenley - Becoming an expert in iCal feeds and figuring out how to extract the most important stuff.
+
+Marvin - Working with August on the document conversion preview stuff.
+
+Mike - Looking at some Gem stuff and review the error handling and responses in our controllers.  We should be responding to the same types and enforcing security and errors uniformly, etc.
+
+Zach - Hasn't made much progress over the past N months on i18n because the goal doesn't have very well defined parts.  Hasn't accomplished much of anything in the past week, but hoping to tighten up the i18n string usage.
+
+BrZ - In the Concerto territory, generating the final list of things to do for the CS site and the rollout of the V2.  The site visual refresh may be too ambitious for the initial release, but we do want to make it easy to swap these things out.
+
 2014-01-29
 ----------
 August - Release 0.8.6 after the last meeting, primarily as a maintenance release.  Dabbled with some of the smaller tickets that have come in, working on driving brzaik@ to make progress on the concerto-signage site.

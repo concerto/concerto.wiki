@@ -1,5 +1,21 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2014-02-25
+----------
+August - Release 0.8.7, ran into some trouble with the Postgres database installation stuff.  Will be following up with a new build to fix that.  0.9.0 is next on our todo list.  Taking over the concerto-remote-video http video streaming efforts in his branch, where it will hopefully be ready for 0.9.0.
+
+Brian - Fixed some dynamic content moderation stuff, adding support for content to render in different fields.
+
+Gabe - The emergency plugin is now in a working state.  Working to expand it to any content which can be added to emergency feeds.
+
+Kenley - Refactoring his calendar parsing code so it is less of a mess.
+
+Mike - Nothing really new to report, looking into some Gemfile things.
+
+Zach - Hey Brian!  Updated some gems on concerto-signage.org to bring it up to date with security and such.  Split out some of the internationalization and localization tasks into more granular issues so they are more manageable.
+
+Marvin - Working on content scheduling, will be similar to template scheduling.  Is wondering if Mike has any thoughts about plugin testing.
+
 2014-02-18
 ----------
 August - Lots of work on file conversion after realizing it wasn't working anywhere in our images.  Docsplit and libreoffice were failing, and August has updated them accordingly.  Also playing with HTTP Video access.

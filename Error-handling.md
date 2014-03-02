@@ -42,3 +42,10 @@ Application errors come in two general flavors: errors booting the app, and exce
 In general, these should return the 500 error page with the `HTTP 500/Internal Server Error` status.
 
 **How we respond** - In development mode, this errors will appear with a full stack trace. In production, they get intercepted. By default, they're routed to the PublicExceptions rack app which in turn looks for 500.html.
+
+## Problem areas:
+* We want to get back to rendering the 404s and 500s in app, with full templates, if possible
+* Blank 406s seem bad
+* Figure out how to respond for non-html formats
+* Path of several redirects when going to /feeds (that is, clicking "browse in the menu") in a non-public Concerto instance
+* Consider different behavior for 403s.

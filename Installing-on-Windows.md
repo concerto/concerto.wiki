@@ -1,6 +1,8 @@
 # Installing on Windows
 
-Installing Concerto 2 on Windows is not recommended. Aside from being a mediocre OS from which to host web applications, the compiler and ruby/rails toolchains that Concerto uses are not readily at hand and will need to be installed and configured. If, however, you are determined to proceed, here is what we know so far.
+*Instructions on this page are outdated.  Concerto 2 is not supported on Windows.*
+
+**Installing Concerto 2 on Windows is not recommended or supported.** Aside from being a mediocre OS from which to host web applications, the compiler and Ruby/Rails toolchains that Concerto uses are not readily at hand and will need to be installed and configured. If, however, you are determined to proceed, here is what we know so far.
 
 Prerequisites: Ruby 2.0, Imagemagick 6+, mingw32 compiler (TDM will not work with the json gem)
 

@@ -1,5 +1,19 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2014-04-08
+----------
+August - Cleaned up the submission#show and content#shows a bit, restored the restart webserver button.  Going to be opening feature to bring a version of install/diagnostics.php to V2.   Has released 0.9.0, but we haven't announced it shortly.  Will probably have a 0.9.1. release.
+
+Brian - Updating the OpenSSL library on all the boxen, worked with Kenley to submit FireTV app.
+
+Haris - Been looking at #908.  A discussion ensues.
+
+Kenley - Ported Concerto TV to the Fire TV.  Also created a screen control application for devices with USB ports to use with a USB-to-Serial adapter for controlling a screen.
+
+Mike D - Has nothing to report at the moment.
+
+Zach - Got a new computer, setup his development environment.  Will restart development after completing some job hunting code.
+
 2014-02-25
 ----------
 August - Release 0.8.7, ran into some trouble with the Postgres database installation stuff.  Will be following up with a new build to fix that.  0.9.0 is next on our todo list.  Taking over the concerto-remote-video http video streaming efforts in his branch, where it will hopefully be ready for 0.9.0.

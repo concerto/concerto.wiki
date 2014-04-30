@@ -1,5 +1,20 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2014-04-29
+----------
+Haris - concerto-signage.org is pretty much code complete, waiting on BrZ for his magic.  Assuming BrZ gets his stuff done we should be good to launch in mid-may.
+
+Gabe - CAS authentication is coming along nicely, can auth against cas and working to hide all the registration forms.
+
+Kenley - No updates at the moment.  Confirms that the FireTV app works.
+
+Mike - Umm, trying to get back on track with hardware a little bit.  Updating the bandshell and hardware issue trackers, working on a rough implementation of power control via DPMS.  Haris might work with Gabe to test those on RPI screens (or Haris' personal collection).  Mike suggests that we start documenting what DPMS will not cover for us.
+
+Zach - Umm exciting, don't know that they are terribly exciting.  Fixed a bug with registration so it properly respects the user creation ability.  Will be bringing Concerto along to a hacker group in DC, will hopefully have some progress to show off then.
+
+Brian - Spoke about his updates.
+
+
 2014-04-08
 ----------
 August - Cleaned up the submission#show and content#shows a bit, restored the restart webserver button.  Going to be opening feature to bring a version of install/diagnostics.php to V2.   Has released 0.9.0, but we haven't announced it shortly.  Will probably have a 0.9.1. release.

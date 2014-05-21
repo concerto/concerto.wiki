@@ -1,5 +1,25 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2014-05-20
+----------
+Brian Z - Did some work on concerto-signage.org over the weekend.  Got a plan together, going to meet up with Haris and August on a daily basis to plow through the last few things.  The front page will be an extended about page, might leverage a scrolling page to highlight the different things Concerto is.  Menu will include options to deploy it, try it out, get help, and search!  Tentatively hopes to have this ready by the end of next week.
+
+Dan - Fixed a couple bugs about the screen getting smaller.  August is sending Dan a lot of frontend stuff.  Also improved the workflow for editing content when you're on an edit submission page.  Dan read BrZ's innio logo blog.
+
+Gabe - Tried out the import scripts, ran into some problems with feeds.  Keeping busy.
+
+Haris - Did a couple of things, made a commit message that was upsetting.  Fixed a lot of bugs so we could have a 1.9.1 release.
+
+Kenley - Has been slacking on Concerto lately, but has the next week off to work on things.
+
+Mike - Things will be busy for him until the middle of June, but he's playing around with a Raspberry Pi.
+
+Zach - Will be in Greenbelt and Arlington, not in Tahoe with Mike.  He has been looking to #924.  Brian asks Zach to look into the French Transducton.
+
+August - Has made some strides on the 1.9.1 release, a few persistent bugs to sort out.  Has been managing the final release.
+
+Brian - Looking into the memory leaks for the Frontend.  Suggests that 2 weeks is a good time for a final release.
+
 2014-04-29
 ----------
 Haris - concerto-signage.org is pretty much code complete, waiting on BrZ for his magic.  Assuming BrZ gets his stuff done we should be good to launch in mid-may.

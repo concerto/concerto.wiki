@@ -1,5 +1,25 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2014-06-03
+----------
+August - Triaging lots of issues and working through pull requests.  The last big blocker is internationalization.  A fellow from Switzerland has been providing lots of interesting code / issues to work through.  Working with BrZ on the Concerto Signange site to support the 2.0 release.
+
+BrZ - Design for the front page approximately all in order, working through the subpages now.  Hoping to get ready for a release next week.
+
+Dan - Unmutes his microphone.  In the past two weeks he's worked on restyling some buttons to reduce the glossiness, improved the favicon, and helped out with the internationalization effort with August.  Has been working on V1 around campus.
+
+Gabe - Worked on search filter locations where we have a large list of users that you need to select from.  Also worked on the interface to unblock previously denied members.
+
+Haris - Was sick last week, will resume efforts on the concerto signage website this week.
+
+Kenley - Worked on indicator of page loading.  Will look into some Google Analytic features as well.
+
+Brian - Talks about the frontend leaking memory. 
+
+
+
+
+
 2014-05-20
 ----------
 Brian Z - Did some work on concerto-signage.org over the weekend.  Got a plan together, going to meet up with Haris and August on a daily basis to plow through the last few things.  The front page will be an extended about page, might leverage a scrolling page to highlight the different things Concerto is.  Menu will include options to deploy it, try it out, get help, and search!  Tentatively hopes to have this ready by the end of next week.

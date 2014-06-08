@@ -8,7 +8,7 @@ h1. Users
 
 h1. Content
 * Logged in users can create content
-* 
+
 h1. Screens
 * Logged in users can create screens
 

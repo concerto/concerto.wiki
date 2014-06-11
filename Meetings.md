@@ -1,5 +1,17 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2014-06-10
+----------
+August - Is walking in circles to pick up more of the air conditioning.  We could cut a 2.0 release at any day now, encourages folks to go through the plugin and look for any low-level issues.  Docsplit doesn't like the dual IM/GM setup so we've forked our own version.  Merges should stay pretty small since it's ~4 lines.
+
+Brian Z - Is celebrating his birthday, wireframe / mockup in progress: http://invis.io/4MX0Q3U2.  Working on building out a bunch of the pages, freshing up the concerto bot, concerto gem plugins icon, search, etc.
+
+Mike - Cranking along slowly on some updates to Bandshell, will probably be done post-2.0 release.  Hopefully will have DPMS screen control and a few other updates for the player.
+
+Zach - Over the last two weeks or so he has done some cleanup with translations so they pass variables instead of concatenating stuff.  Added support for plurals, cleaning up date-time formatting as well.
+
+Brian M - Stuff.
+
 2014-06-03
 ----------
 August - Triaging lots of issues and working through pull requests.  The last big blocker is internationalization.  A fellow from Switzerland has been providing lots of interesting code / issues to work through.  Working with BrZ on the Concerto Signange site to support the 2.0 release.

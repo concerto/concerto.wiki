@@ -23,7 +23,7 @@ In general, Concerto 2 requires a webserver capable of serving Ruby on Rails app
 
 * ImageMagick is used for image processing and such and is a prerequisite for the RMagick gem that Concerto uses.
 
-* Delayed Job is used to process certain long-running tasks asynchronously. It will be installed with all the othiteer Concerto gems and run in the background unless disables in the Dashboard.
+* Delayed Job is used to process certain long-running tasks asynchronously. It will be installed with all the other Concerto gems and run in the background unless disabled in the Dashboard.
 
 ##Concerto Debian Packages
 ###APT(Debian/Ubuntu) Full Concerto Package:

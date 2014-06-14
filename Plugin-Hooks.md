@@ -18,9 +18,9 @@ There are not many hooks in Concerto yet, but we will be adding them in places w
 * `:sidebar` view hook - takes place in the `templates#show` view and inserts code into the right-hand sidebar.
 * `:template_details` view hook - takes place in the `template#show` view and inserts code into the bottom area under the author details.
 
-## Screen Model
+## Subscription Model
 
-* `:effective_template` hook - takes place in the effective_template method and is used when a plugin has a need to influence which template should be the effective template for a screen.  The callback should set the @template variable, if it is not already set.  The screen instance is available as `self`.  The effective_template defaults to the screen's assigned template, if it is not set by a plugin.  Plugins should register `:before` and those that have a higher priority for determining the template should register the callback with the `:prepend` option. Plugins with ultimate authority over the template (such as an EMS plugin) should register `:after`.
+* `:filter_contents` hook - takes place in the contents method and is used when a plugin has a need to influence the contents that are returned for a subscription (perhaps to alter what type of contents are returned to the frontend for a specific subscription).
 
 ## Template Model
 * `:is_deletable` for influencing whether or not your plugin has a dependency that should prevent the deletion of a template.  If the @deletable value is true, your `:after` callback should set it false, if needed.

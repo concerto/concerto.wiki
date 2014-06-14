@@ -9,12 +9,13 @@ There are not many hooks in Concerto yet, but we will be adding them in places w
 ## Screens Controller
 
 * `:show` controller hook - takes place in the `screens#show` before rendering and auth. @screen is available.
-* `:screen_details` view hook - takes place in the `screen#show` view and inserts code into the left-hand sidebar.
+* `:screen_details` view hook - takes place in the `screen#show` view and inserts code into the right-hand sidebar.
 * `:destroy` controller hook - takes place in the `screen#destroy` method after auth, and is useful for deleteing related records from your plugin.
 
 ## Templates Controller
 
 * `:show` controller hook - takes place in the `templates#show` before rendering and auth. @template is available.
+* `:sidebar` view hook - takes place in the `templates#show` view and inserts code into the right-hand sidebar.
 * `:template_details` view hook - takes place in the `template#show` view and inserts code into the bottom area under the author details.
 
 ## Screen Model

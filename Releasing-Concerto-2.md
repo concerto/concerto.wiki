@@ -22,7 +22,7 @@
 
 4. Merge any plugin changes in with Concerto if necessary. TODO(bamnet): Document this better.
 
-5. Rebuild the frontend.  `cd public/frontend_js/ && ./compile.sh && ./compile.sh --debug`.  `git commit` the changes and push.
+5. Rebuild the frontend.  `bundle exec rake frontendjs:compile && bundle exec rake frontendjs:compile[1]`.  `git commit` the changes and push.
 
 5. Test things extensively, use `rake test`, make sure Travis is green, and test a local / fresh Concerto instance.
 

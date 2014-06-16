@@ -4,6 +4,8 @@ A template can be used by one or more screens.
 
 Fields can be configured on a per-screen basis under `manage subscriptions`.  This page is an attempt to document all of the configurations possible for the system defined fields.
 
+**marquee** specifies whether a scrolling marquee should be used for content in a Ticker field.  When this is used, the BaseSuffle shuffler should be used.  (If you want RSS content included in the scrolling marquee, you can use the concerto_manykinds plugin and add the Text kind to the Ticker field in the template you are using.)
+
 **shuffler** specifies the shuffle algorithm to use for the fields content.  The default shuffle is a weighted shuffle, if no value is specified.  If a value is specified that does not correspond to an existing shuffle class, then it will fall back to the base shuffle.  Possible values are:
 * BaseShuffle - a non-weighted, non-shuffled ordering of content.  Content will be sequentially displayed in the order in which it was added within each subscribed feed.
 * WeightedShuffle (default) - content will be weighted (as specified in the subscriptions) and randomly shuffled. 

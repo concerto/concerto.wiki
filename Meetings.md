@@ -1,5 +1,21 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2014-06-17
+----------
+We begin with a discussion of #995.
+
+Zach - Did some work on internationalizing dates and fixing pluralization.  Woohoo!
+
+Mike - Nothing to report.
+
+Kenley - Looking into Social Media integration.
+
+Haris - Working with Mr. Zikes integrating the Github API into the new concerto-signage app.  Next up, adding a fake like screen.  Should be on track for an end of june release date.
+
+Brian - Fixed the empty page bug, let him know if you see any blank pages ever again.
+
+August - Managing a lot of tickets a pull requests, cleaning up a bunch of little bugs.
+
 2014-06-10
 ----------
 August - Is walking in circles to pick up more of the air conditioning.  We could cut a 2.0 release at any day now, encourages folks to go through the plugin and look for any low-level issues.  Docsplit doesn't like the dual IM/GM setup so we've forked our own version.  Merges should stay pretty small since it's ~4 lines.

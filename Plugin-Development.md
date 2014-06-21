@@ -350,3 +350,18 @@ end
 ```
 
 Of course a concern is capable of doing much more (you can find more at [rubyonrails.org](http://api.rubyonrails.org/classes/ActiveSupport/Concern.html)), but make sure that you do not overwrite existing behaviour, otherwise you might break other plugins
+
+## Add cron jobs
+
+If you need your plugin to perform some recurring tasks, you can add your own cron jobs to concerto.
+
+Each job must be listed in the plugin_info_class.new that we added to your plugin's engine.rb in the steps above. The format for specifying a configuration object is as follows:
+
+```
+perform_job_every 1.day, "Hello", :at => "00:00" do
+    puts "Hello new day"
+end
+```
+
+The first argument is recurring period of the task, the second argument is the name of your task. The third argument is optional, and allows you to define certain options when the task should be run. You can find all available options at [clockwork](https://github.com/tomykaira/clockwork#event-parameters)
+Finally you can provide a block that is executed every time at your configured time 

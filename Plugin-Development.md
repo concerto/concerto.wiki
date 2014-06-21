@@ -321,3 +321,32 @@ If you don't specify the key, it will append the table name to the plugin name, 
 ```
 
 Notice the check for `defined?(template_scheduling)` to determine whether or not the plugin is enabled.  This prevents problems arising from referring to the plugin's routes (such as `template_scheduling.schedule_path(activity.trackable)`) when the plugin is not loaded.
+
+## Extending Models
+
+If you need to extend existing concerto models, e.g. to add a ```has_many``` relation for a new model of your plugin, you can do it using ```ActiveSupport::Concern``` and ```extend_model```
+
+Each concern extension must be listed in the plugin_info_class.new that we added to your plugin's engine.rb in the steps above. The format for specifying a configuration object is as follows:
+
+```
+extend_model(Screen, ConcertoCustomPlugin::Concerns::AddCustomizationToScreen)
+``
+`
+The first argument is the model you want to extend. The second argument is the concern that defines the extended behaviour. 
+
+Here is an example of a simple concern that adds a has_many relation to the screen.
+
+```
+module ConcertoCustomPlugin
+  module Concerns
+    module AddCustomizationToScreen
+      extend ActiveSupport::Concern
+      included do
+        has_many :things, :class_name => 'ConcertoCustomPlugin::Thing', :dependent => :destroy
+      end
+    end
+  end
+end
+```
+
+Of course a concern is capable of doing much more (you can find more at [rubyonrails.org](http://api.rubyonrails.org/classes/ActiveSupport/Concern.html)), but make sure that you do not overwrite existing behaviour, otherwise you might break other plugins

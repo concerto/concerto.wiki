@@ -330,8 +330,8 @@ Each concern extension must be listed in the plugin_info_class.new that we added
 
 ```
 extend_model(Screen, ConcertoCustomPlugin::Concerns::AddCustomizationToScreen)
-``
-`
+```
+
 The first argument is the model you want to extend. The second argument is the concern that defines the extended behaviour. 
 
 Here is an example of a simple concern that adds a has_many relation to the screen.

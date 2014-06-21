@@ -363,5 +363,5 @@ perform_job_every 1.day, "Hello", :at => "00:00" do
 end
 ```
 
-The first argument is recurring period of the task, the second argument is the name of your task. The third argument is optional, and allows you to define certain options when the task should be run. You can find all available options at [clockwork](https://github.com/tomykaira/clockwork#event-parameters)
+The first argument is recurring period of the task, the second argument is the name of your task. The third argument is optional, and allows you to define certain options when the task should be run. You can find all available options at [clockwork](https://github.com/tomykaira/clockwork#event-parameters).
 Finally you can provide a block that is executed every time at your configured time 

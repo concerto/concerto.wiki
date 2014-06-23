@@ -6,6 +6,13 @@ There are not many hooks in Concerto yet, but we will be adding them in places w
 
 # Existing Hooks
 
+## Contents Controller
+
+* `:content_form` view hook - takes place in the `form` partial to allow plugins to add fields to the form.
+* `:content_details` view hook - takes place in the `contents#show` view and provides plugins the opportunity to add details to the side of the content.
+* `:tile_labels` view hook - takes place in the `content_tile` partial to allow plugins to add to the icons displayed on the content tiles.
+* `:update_params` controller hook - takes place in the `content_update_params` method to allow plugins to modify the strong parameters to include any additional fields they are using. @content_sym (the symbol of the content being updated, and @attributes (the permitted attributes) are available.
+
 ## Screens Controller
 
 * `:show` controller hook - takes place in the `screens#show` before rendering and auth. @screen is available.

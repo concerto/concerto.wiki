@@ -1,6 +1,10 @@
-# Concerto screen owners and users have requested social media integrations with Facebook and Twitter.
+## Concerto screen owners and users have requested social media integrations with Facebook and Twitter.
 
-**Why?** Adding social media integrations will sell more screens, increase the pool of available content, and reduce the friction associated with content creation on Concerto, especially to departments who want to leverage social media more (Alumni House, Student/First-Year Experience, Rensselaer Union, Residence Life, Hospitality Services are potential use cases).  User-generated content from social media can be approved on a per-feed basis by the group administering that feed (**Example:** First-Year Experience will have different approval criteria and authority than RPI TV, a student-run recognized media organization).  Groups can whitelist social media accounts that should be automatically approved on a per-feed basis (Automatically allow posts from official accounts).
+**Why?** Adding social media integrations will sell more screens, increase the pool of available content, and reduce the friction associated with content creation on Concerto, especially to departments who want to leverage social media more (Alumni House, Student/First-Year Experience, Rensselaer Union, Residence Life, Hospitality Services are potential use cases).
+
+User-generated content from social media can be approved on a per-feed basis by the group administering that feed (**Example:** First-Year Experience will have different approval criteria and authority than RPI TV, a student-run recognized media organization).
+
+Groups can whitelist social media accounts that should be automatically approved on a per-feed basis (Automatically allow posts from official accounts).
 
 ## Possible Integrations
 

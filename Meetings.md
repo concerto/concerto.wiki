@@ -1,5 +1,23 @@
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2014-06-24
+----------
+After some hangout twilight zone stuff we finally got together and began.
+
+Marvin brought up some of the outstanding PR's and a couple tickets.  He's going to work on a branch to make the submission view have properties on the side so we can see what it looks like and merge if everyone is agreeable.  He was also wondering if the message block PR was way off base or just waiting for review.
+
+August mentioned that the LDAP and CAS branches need reviewed to see if they can converge rather than diverge.   He also mentioned that many people had been asking about the LDAP feature.  August is going to check with Brian Z and see where he is with the website.  Concerto, once the time display issue is fixed [the only blocker] will be ready to go.  He's going to work on a build as soon as Brian M decides whether to fix the time display [and keep the marquee] or revert the scrolling marquee [which broke the time display].  We're hoping the scrolling marquee makes the release.
+
+Gabe mentioned that the concerto emergency plugin was not going to be in the core [Marvin asked about it], but was going to be used at RPI and he was going to run some tests on it.
+
+Kyle entertained Mike.
+
+Mike discussed the engine PR and is going to try a test [different sources, same plugin] and see if it breaks and merge if it passes.  He also mentioned that there is a security token issue with screen authentication that is a high priority, but not a blocker.  He's working on it.
+
+Zach is getting ready for an overseas trip but is going to look into the Hebrew translations yaml file problem while enroute on the train.
+
+Kenley was wondering if Marvin would support the RPI stuff if the East Coast becomes overrun with zombies.  He was also just starting to go over some concerto related stuff as Marvin dropped off the call.  He may come back and enter some specifics if he reads this.
+
 2014-06-17
 ----------
 We begin with a discussion of #995.

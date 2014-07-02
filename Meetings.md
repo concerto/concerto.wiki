@@ -9,48 +9,47 @@ Meeting - July 1, 2014
 Start: 9:55 pm EDT
 Attendence: August, Gabe/Kyle, Kenley, Mike, Dan
 
-	Kyle: Servers at RPI didn't like the electrical outages
+Kyle: Servers at RPI didn't like the electrical outages
 
-	August: Nothing in particular, began modularizing Concerto 2 (separate instances)
+August: Nothing in particular, began modularizing Concerto 2 (separate instances)
 
-	Mike: No API, which was intentional, right now. RESTful API will be developed post-2.0, which is now. Do we want REST interface, something more automated? What are the use cases?
+Mike: No API, which was intentional, right now. RESTful API will be developed post-2.0, which is now. Do we want REST interface, something more automated? What are the use cases?
 
-	August: Two sorts of API function: integration and administration.
+August: Two sorts of API function: integration and administration.
 
-	Kenley: Wants read API for feeds
+Kenley: Wants read API for feeds
 
-	Gabe: Worked on quick issues: message shown and email validation. Also migrated content scheduling to main organization.
+Gabe: Worked on quick issues: message shown and email validation. Also migrated content scheduling to main organization.
 
-	August: Need to talk to Brian M. about final integration with that.
+August: Need to talk to Brian M. about final integration with that.
 
-	Kenley: Really busy at Amazon. Planning on working on API work, feels its a good use case. Wants Union homepage sourcecode. Don't like making an ass of Kevin O'Connor.
+Kenley: Really busy at Amazon. Planning on working on API work, feels its a good use case. Wants Union homepage sourcecode. Don't like making an ass of Kevin O'Connor.
 
-	Mike: Closed out a couple issues this week; main focus is going to be on hardware and cleanup. Mostly corner cases with deployment.
+Mike: Closed out a couple issues this week; main focus is going to be on hardware and cleanup. Mostly corner cases with deployment.
 
-	Dan: fixed capitalization from Marvin's tickets.
+Dan: fixed capitalization from Marvin's tickets.
 
-	August: Travis needs a nap. Most pressing thing for post-2.0 releases is authentication. Gabe has CAS branch, Marvin has LDAP. Wants OmniAuth to work with Concerto.
+August: Travis needs a nap. Most pressing thing for post-2.0 releases is authentication. Gabe has CAS branch, Marvin has LDAP. Wants OmniAuth to work with Concerto.
 
-	Mike: Need to answer auth questions before incorporating methods.
+Mike: Need to answer auth questions before incorporating methods.
 
-	August: Wants it to be modular. Google, LDAP, CAS, etc., etc., etc.
+August: Wants it to be modular. Google, LDAP, CAS, etc., etc., etc.
 
-	Mike: How do you direct the user as they go through the workflow?
+Mike: How do you direct the user as they go through the workflow?
 
-	August: LDAP seems to be one-time, import-type thing, which may or may not be ideal.
+August: LDAP seems to be one-time, import-type thing, which may or may not be ideal.
 
-	Mike: Suppose it could be made modular, but do we need to be including plugins for different types all the time?
+Mike: Suppose it could be made modular, but do we need to be including plugins for different types all the time?
 
-	August: Might become like notifications: we'll be using OmniAuth, but if you want your method to work with us, you might need to supply views.
+August: Might become like notifications: we'll be using OmniAuth, but if you want your method to work with us, you might need to supply views.
 
-	Mike: Can we support basic methods without having users code?
+Mike: Can we support basic methods without having users code?
 
-	August: Concerto has initial support, if you want something else, give us stuff. Gabe and Marvin both have implementations that work, so it should be a refactoring, rather than a whole new thing.
+August: Concerto has initial support, if you want something else, give us stuff. Gabe and Marvin both have implementations that work, so it should be a refactoring, rather than a whole new thing.
 
-	New VM should be going out shortly.
+New VM should be going out shortly.
 
-	Kenley: Writing proposal for content API. Appreciate if people take a look.
-
+Kenley: Writing proposal for content API. Appreciate if people take a look.
 
 2014-06-24
 ----------

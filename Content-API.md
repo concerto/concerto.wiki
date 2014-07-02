@@ -1,0 +1,75 @@
+# Summary
+
+The Concerto Content API for Concerto 2.x provides a framework for facilitating programatic read-only access to the following public Concerto entities:
+
+* Feeds
+* Submissions
+* Content
+* Media
+
+From the 7/1 Concerto developers Google+ Hangout, two implementations have been discussed:
+
+* Extend preexisting controllers to vend JSON feeds for the above entities.
+* Provide a separate route/API implementation using a new controller implementation to vend JSON feeds for the above entities.
+
+The first approach reduces code duplication since most of the business logic surrounding these entities lives in the controllers at the expense of not providing a cohesive, versioned, and consistent API which is typically best practice.
+
+The second approach provides a cohesive, versioned, and consistent API for developers to build applications utilizing Concerto content at the expense of duplicating business logic found in the controller code.
+
+# Use Cases
+
+* Websites that wish to display content from a Concerto installation.  The [Rensselaer Union](http://union.rpi.edu) homepage is the most obvious example at the RPI deployment.
+* Concerto and 2nd-party applications (applications made by Rensselaer community members) for mobile devices and set top boxes that allow users to explore, browse, and discover Concerto content.  Examples include iRPI, RPI Mobile, (speculative) Concerto for Android/iOS apps for viewing content, Concerto TV (APK for Google TV, Fire TV, and other Android STBs).
+* Facebook application (speculative) - allows RPI students to discover and share Concerto content on Facebook.
+
+# API Endpoints
+
+## Extend Existing Controllers
+
+### List feeds
+
+http://nightly.concerto-signage.org/feeds.json
+
+### Show content/submissions for a specified feed
+
+**Note** This API should expose the relationship between feed and content as a key-value pair (where content_id is the key and the value is a hash containing a submission_id key/value pair)
+
+http://nightly.concerto-signage.org/feeds/1.json
+
+http://nightly.concerto-signage.org/feeds/1.json?state=expired
+
+*Note difference from human-centric URL:* http://nightly.concerto-signage.org/feeds/1/submissions?state=expired
+
+### Show submission status for a specified submission (feed/content pair)
+
+http://nightly.concerto-signage.org/feeds/1/submissions/12.json
+
+### Show media for a piece of content
+
+http://nightly.concerto-signage.org/content/7064.json
+
+*Note difference from human-centric URL:* http://nightly.concerto-signage.org/feeds/1/submissions/1203
+
+## Build Dedicated Controller
+
+**Advantages:** Optional versioning, logical separation, ability to host on a separate subdomain (cookieless, cached, optimized), etc.  Keep database-intensive queries to the API layer
+
+### List feeds
+
+http://nightly.concerto-signage.org/api/v2/feeds/1.json
+
+### Show content/submissions for a specified feed
+
+**Note:** This API should expose the relationship between feed and content as a key-value pair (where content_id is the key and the value is a hash containing a submission_id key/value pair)
+
+http://nightly.concerto-signage.org/api/v2/feeds/1.json
+
+http://nightly.concerto-signage.org/api/v2/feeds/1.json?state=expired
+
+### Show submission status for a specified feed/content pair
+
+http://nightly.concerto-signage.org/api/v2/submissions/12.json
+
+### Show media for a piece of content
+
+http://nightly.concerto-signage.org/api/v2/content/7064.json

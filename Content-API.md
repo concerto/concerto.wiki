@@ -16,6 +16,8 @@ The first approach reduces code duplication since most of the business logic sur
 
 The second approach provides a cohesive, versioned, and consistent API for developers to build applications utilizing Concerto content at the expense of duplicating business logic found in the controller code.
 
+The Concerto v1 API documentation is available here for reference: http://www.concerto-signage.org/help_pages/28
+
 # Use Cases
 
 * Websites that wish to display content from a Concerto installation.  The [Rensselaer Union](http://union.rpi.edu) homepage is the most obvious example at the RPI deployment.

@@ -26,7 +26,7 @@ Gabe: Worked on quick issues: message shown and email validation. Also migrated 
 
 August: Need to talk to Brian M. about final integration with that.
 
-Kenley: Really busy at Amazon. Planning on working on API work, feels its a good use case. Wants Union homepage sourcecode. Don't like making an ass of Kevin O'Connor.
+Kenley: Really busy at work. Planning on working on API work, feels its a good use case. Wants Union homepage source code to refactor Concerto API usage.
 
 Mike: Closed out a couple issues this week; main focus is going to be on hardware and cleanup. Mostly corner cases with deployment.
 

@@ -6,8 +6,11 @@ Look for a hangout from [Brian Michalski](https://plus.google.com/11798888105652
 _Dan Bruce took minutes. Please excuse the differences._
 
 Meeting - July 1, 2014
+
 Start: 9:55 pm EDT
+
 Attendence: August, Gabe/Kyle, Kenley, Mike, Dan
+
 
 Kyle: Servers at RPI didn't like the electrical outages
 

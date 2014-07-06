@@ -32,6 +32,36 @@ The Concerto v1 API documentation is available here for reference: http://www.co
 
 http://nightly.concerto-signage.org/feeds.json
 
+
+    [
+        {
+            content_types: [
+                "Ticker",
+                "Graphic",
+                "SimpleRss",
+                "RemoteVideo",
+                "Weather",
+                "Iframe",
+                "Calendar"
+            ],
+            submissions: {
+                active: 8,
+                denied: 64,
+                expired: 24,
+                future: 12
+            },
+            description: "Rensselaer Union Clubhouse Pub",
+            group_id: 1,
+            id: 8,
+            submittable: true,
+            viewable: true,
+            name: "Pub",
+            parent_id: null,
+            created_at: "2014-02-07T09:40:17-05:00",
+            updated_at: "2014-02-07T09:40:17-05:00"
+        }
+    ]
+
 ### Show content/submissions for a specified feed
 
 **Note** This API should expose the relationship between feed and content as a key-value pair (where content_id is the key and the value is a hash containing a submission_id key/value pair)

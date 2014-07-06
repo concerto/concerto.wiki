@@ -28,10 +28,21 @@ The Concerto v1 API documentation is available here for reference: http://www.co
 
 ## Extend Existing Controllers
 
-### List feeds
+### Feeds
 
-http://nightly.concerto-signage.org/feeds.json
+#### List feeds
 
+    GET http://nightly.concerto-signage.org/feeds.json
+
+##### Request
+
+###### GET Parameters
+
+| Field           | Value              |
+| --------------- |:------------------:|
+| filter          | **Possible values:** *submittable*, *viewable*, *public* (submittable and viewable), *restricted* (not submittable and not viewable) |
+
+##### Response
 
     [
         {

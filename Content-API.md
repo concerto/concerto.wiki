@@ -59,6 +59,25 @@ http://nightly.concerto-signage.org/feeds.json
             parent_id: null,
             created_at: "2014-02-07T09:40:17-05:00",
             updated_at: "2014-02-07T09:40:17-05:00"
+        },
+        {
+            content_types: [
+                "Ticker",
+                "SocialPost"
+            ],
+            submissions: {
+                active: 8,
+                expired: 24,
+            },
+            description: "#RPI2018 Infinity Social Media Posts",
+            group_id: 2,
+            id: 3,
+            submittable: false,
+            viewable: true,
+            name: "#RPI2018",
+            parent_id: null,
+            created_at: "2014-02-07T09:40:17-05:00",
+            updated_at: "2014-02-07T09:40:17-05:00"
         }
     ]
 

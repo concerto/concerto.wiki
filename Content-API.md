@@ -38,9 +38,9 @@ The Concerto v1 API documentation is available here for reference: http://www.co
 
 ###### GET Parameters
 
-| Field           | Value              |
+| Field           | Possible Values    |
 | --------------- |:------------------:|
-| filter          | **Possible values:** *submittable*, *viewable*, *public* (submittable and viewable), *restricted* (not submittable and not viewable) |
+| filter          | *submittable*, *viewable*, **public** (submittable and viewable), *restricted* (not submittable and not viewable) |
 
 ##### Response
 
@@ -92,15 +92,89 @@ The Concerto v1 API documentation is available here for reference: http://www.co
         }
     ]
 
-### Show content/submissions for a specified feed
+### Show content/submissions for a feed
 
-**Note** This API should expose the relationship between feed and content as a key-value pair (where content_id is the key and the value is a hash containing a submission_id key/value pair)
+    GET http://nightly.concerto-signage.org/feeds/1.json
+    GET http://nightly.concerto-signage.org/feeds/1.json?state=expired
 
-http://nightly.concerto-signage.org/feeds/1.json
+*Differs from human-friendly URL:* http://nightly.concerto-signage.org/feeds/1/submissions?state=expired
 
-http://nightly.concerto-signage.org/feeds/1.json?state=expired
+##### Request
 
-*Note difference from human-centric URL:* http://nightly.concerto-signage.org/feeds/1/submissions?state=expired
+###### GET Parameters
+
+| Field           | Possible Values    |
+| --------------- |:------------------:|
+| state           | **active**, *denied*, *expired*, *future* |
+
+##### Response
+
+    {
+        content_types: [
+            "Ticker",
+            "Graphic",
+            "SimpleRss",
+            "RemoteVideo",
+            "Weather",
+            "Iframe",
+            "Calendar"
+        ],
+        submissions: [
+            {
+                children_count: 0,
+                created_at: "2012-09-01T19:34:39-04:00",
+                data: "This is another ticker test. The Web Technologies Group is awesome.",
+                duration: 8,
+                end_time: "2012-09-08T18:59:00-04:00",
+                id: 12,
+                kind: "Ticker",
+                name: "WTG Test",
+                parent_id: null,
+                start_time: "2012-09-01T19:00:00-04:00",
+                updated_at: "2012-09-01T19:34:39-04:00",
+                user_id: 1,
+                submission_id: 45,
+                moderator_id: 2,
+                approved: true,
+                duration: 5,
+                moderation_reason: "LGTM."
+            },
+            {
+                media: {
+                    location: "http://nightly.concerto-signage.org/content/7064/display",
+                    content_type: "image/jpeg",
+                    file_name: "spectrum_of_the_sky_hdtv_1080p-HD.jpg",
+                    file_size: 10000,
+                },
+                children_count: 0,
+                created_at: "2013-05-21T23:16:47-04:00",
+                data: null,
+                duration: 8,
+                end_time: "2013-05-29T19:59:00-04:00",
+                id: 7072,
+                kind: "Graphic",
+                name: "Spectrum of the Sky",
+                parent_id: null,
+                start_time: "2013-05-21T20:00:00-04:00",
+                updated_at: "2013-05-21T23:16:47-04:00",
+                user_id: 1,
+                submission_id: 46,
+                moderator_id: 2,
+                approved: true,
+                duration: 5,
+                moderation_reason: "I CAN HAZ COLOURS!"
+            }
+        ],
+        description: "Rensselaer Union Clubhouse Pub",
+        group_id: 1,
+        id: 8,
+        submittable: true,
+        viewable: true,
+        name: "Pub",
+        parent_id: null,
+        created_at: "2014-02-07T09:40:17-05:00",
+        updated_at: "2014-02-07T09:40:17-05:00"
+    }
 
 ### Show submission status for a specified submission (feed/content pair)
 

@@ -178,11 +178,51 @@ The Concerto v1 API documentation is available here for reference: http://www.co
 
 ### Show submission status for a specified submission (feed/content pair)
 
-http://nightly.concerto-signage.org/feeds/1/submissions/12.json
+    GET http://nightly.concerto-signage.org/feeds/1/submissions/12.json
+
+##### Request
+
+###### GET Parameters
+
+| Field           | Possible Values    |
+| --------------- |:------------------:|
+|  |  |
+
+##### Response
+
+    {
+        media: {
+            location: "http://nightly.concerto-signage.org/content/7064/display",
+            content_type: "image/jpeg",
+            file_name: "spectrum_of_the_sky_hdtv_1080p-HD.jpg",
+            file_size: 10000,
+        },
+        children_count: 0,
+        created_at: "2013-05-21T23:16:47-04:00",
+        data: null,
+        duration: 8,
+        end_time: "2013-05-29T19:59:00-04:00",
+        id: 7072,
+        kind: "Graphic",
+        name: "Spectrum of the Sky",
+        parent_id: null,
+        start_time: "2013-05-21T20:00:00-04:00",
+        updated_at: "2013-05-21T23:16:47-04:00",
+        user_id: 1,
+        user: {
+            first_name: "Brian",
+            last_name: "Zaik"
+        },
+        submission_id: 46,
+        moderator_id: 2,
+        approved: true,
+        duration: 5,
+        moderation_reason: "I CAN HAZ COLOURS!"
+    }
 
 ### Show media for a piece of content
 
-http://nightly.concerto-signage.org/content/7064.json
+    GET http://nightly.concerto-signage.org/content/7064.json
 
 *Note difference from human-centric URL:* http://nightly.concerto-signage.org/feeds/1/submissions/1203
 

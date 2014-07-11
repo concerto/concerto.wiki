@@ -46,9 +46,7 @@ The more lightweight Concerto package (````concerto-lite````) will make relative
 ##Virtual Server Image (VirtualBox, VMWare, et. al.)
 The virtual server image contains a full-stack installation of the Concerto webserver with all components pre-configured. The default username is concerto and the password is truc9awr. Users are prompted to change this at first logon.
 
-VirtualBox Image: [http://dl.concerto-signage.org/concerto_server-0.9.0_Build2.ova](http://dl.concerto-signage.org/concerto_server-0.9.0_Build2.ova)
-
-Xen (Raw) Image: [http://dl.concerto-signage.org/concerto_server-0.9.0_Build2.img.zip](http://dl.concerto-signage.org/concerto_server-0.9.0_Build2.img.zip)
+VirtualBox Image: [http://dl.concerto-signage.org/concerto_server-2.0.0_Build1.ova](http://dl.concerto-signage.org/concerto_server-2.0.0_Build1.ova)
 
 * Download the appropriate VM image
 * Load it into your VM tool of choice

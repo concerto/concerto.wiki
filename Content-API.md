@@ -96,6 +96,7 @@ The Concerto v1 API documentation is available here for reference: http://www.co
 
     GET http://nightly.concerto-signage.org/feeds/1.json
     GET http://nightly.concerto-signage.org/feeds/1.json?state=expired
+    GET http://nightly.concerto-signage.org/feeds/1.json?state=active&content_type=Graphic
 
 *Differs from human-friendly URL:* http://nightly.concerto-signage.org/feeds/1/submissions?state=expired
 
@@ -106,6 +107,7 @@ The Concerto v1 API documentation is available here for reference: http://www.co
 | Field           | Possible Values    |
 | --------------- |:------------------:|
 | state           | **active**, *denied*, *expired*, *future* |
+| content_type    | *Comma-separated list of content types to show* |
 
 ##### Response
 
@@ -225,27 +227,3 @@ The Concerto v1 API documentation is available here for reference: http://www.co
     GET http://nightly.concerto-signage.org/content/7064.json
 
 *Note difference from human-centric URL:* http://nightly.concerto-signage.org/feeds/1/submissions/1203
-
-## Build Dedicated Controller
-
-**Advantages:** Optional versioning, logical separation, ability to host on a separate subdomain (cookieless, cached, optimized), etc.  Keep database-intensive queries to the API layer
-
-### List feeds
-
-http://nightly.concerto-signage.org/api/v2/feeds/1.json
-
-### Show content/submissions for a specified feed
-
-**Note:** This API should expose the relationship between feed and content as a key-value pair (where content_id is the key and the value is a hash containing a submission_id key/value pair)
-
-http://nightly.concerto-signage.org/api/v2/feeds/1.json
-
-http://nightly.concerto-signage.org/api/v2/feeds/1.json?state=expired
-
-### Show submission status for a specified feed/content pair
-
-http://nightly.concerto-signage.org/api/v2/submissions/12.json
-
-### Show media for a piece of content
-
-http://nightly.concerto-signage.org/api/v2/content/7064.json

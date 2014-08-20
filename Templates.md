@@ -1,4 +1,3 @@
-
 Templates are a way of skinning your screens.  Templates are packaged into zip files and must include a background image and an XML descriptor file.  Templates may also include a css stylesheet.  The names of the files within the package are not important-- it's the file extension that is used to identify which file is which.
 
 # CSS 
@@ -71,9 +70,9 @@ If `true` hides the template from appearing in lists.  Boolean.  Defaults to fal
 ### field
 Information about a field in the template.  Multiple fields can exists, but they are not contained within a `<fields>` node.
 #### name
-Name of the field.  The canned field names are Graphics, Ticker, Text and Time.  By using these names, templates can easily be swapped on any given screen.  [[[ PENDING: You may use your own names to create additional fields (for example, if you wanted two independent Graphics areas in your template).]]] Text.
+Name of the field.  The canned field names are Graphics, Ticker, Text and Time.  By using these names, templates can easily be swapped on any given screen.  Text.
 #### type
-Type or kind of content to display for this field.  Possible values at this time are Graphics, Ticker, Text, and Dynamic.  [[[ PENDING: If you are adding a new field and you want it to include both Graphics and RSS or Weather, then you would specify `Graphics, Text` for the type.]]] Text.
+Type or kind of content to display for this field.  Possible values at this time are Graphics, Ticker, Text, and Dynamic.  Text.
 #### style
 Style to be applied to the field's content when rendered within the template.  All `!important` specifiers are stripped out. Text (CSS).
 #### left, top, width, height

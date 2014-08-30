@@ -1,0 +1,17 @@
+This page contains topics to be discussed at the next Concerto Google+ Hangout.
+
+## Open Pull Requests
+_Someday, kench@ will write a tool to generate the following section._
+
+|Repository|Request ID|Description|Requester|Days Open|
+|---|---|---|---|---|
+|[concerto](https://github.com/concerto/concerto)|1107|[expose main frontend css path](https://github.com/concerto/concerto/pull/1107)|[simplysoft](https://github.com/simplysoft)|5|
+|[concerto-hardware](https://github.com/concerto/concerto-hardware)|23|[Introduce Tasks for Players](https://github.com/concerto/concerto-hardware/pull/23)|[simplysoft](https://github.com/simplysoft)|5|
+
+## Meeting Topics
+
+### 9/2/2014
+* _Frontend JS Rewrite_ - kench@ is waiting for the new Frontend JS code to be checked in.  What's the status?
+* _Concerto for Chromecast_ - Concerto for Chromecast requires all device-side assets to be served from one central URL.  What's our plan for hosting this?  [kench@](https://github.com/kench) feels that the hosting approach we use for https://dl.concerto-signage.org (bamnet@ VPS generating GCS links, SPOF, no edge delivery) isn't appropriate here.  He strongly believes in using a CDN to serve these static assets for the best performance and reliability for users.
+* _Charter for concerto-hardware_ - What is the charter of the concerto-hardware plugin?  We have a request for generic tasks for players.  Does it belong in concerto-hardware?  Is it out of scope?  What is our roadmap for deeper player hardware control?
+* _Charter for Concerto documentation_ - What are our goals for the in-app Concerto help pages?  How do we prevent scope creep when it comes to providing user documentation?  Can we supplement this with instructional videos and deployment guides?

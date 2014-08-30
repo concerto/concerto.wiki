@@ -1,3 +1,5 @@
+**Do you have topics to discuss at the next meeting?  Leave them [here.](https://github.com/concerto/concerto/wiki/Meeting-Topics)**
+
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
 2014-07-01

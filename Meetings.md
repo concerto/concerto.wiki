@@ -2,6 +2,27 @@
 
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2014-09-02
+----------
+
+Haris - Hard at work on the Concerto-Signage.org website.  The frontpage is fully working, need to work on the styling for the help center and announcement pages.  BrZ could reduce the work timeline from 2 weeks down to 1, but he is le dead.
+
+Kenley - No updates, but lots for the special updates at the end of the meeting.
+
+Mike - Nothing particularly new to report.  Keeping an ear out for bandshell rollout, hoping to help August + Gabe with any issues they have.
+
+Zach - Did some more work on the Rails4 branch, merged master to keep it up to date again.  Zach has fixed some of the ActiveRecord association loading errors, working through a few more.  Rails polymorphism may be causing some problems.
+
+Brian - Nothing particularly new to report.  Investigating any problems with the frontend, nothing substantial found.
+
+Discussion Topics:
+
+* Frontend JS Rewrite - bamnet@ was too ambitious to do the whole thing in Dart.  Going to start with a faster Polymer JS implementaton, hopefully a Ticker element will land soon.  A Polymer implementation can slowly be swapped out with Dart element by element.
+* Concerto for Chromecast - No one objects to using a CDN to serve this.
+* concerto-hardware should be focused on just what you need to manage and update a screen, not a general purpose tool.  Mike will respond shortly to pull requests.
+* Documentation was tabled until augustf@ is in attendance.
+* Test suite - We should have one, perhaps in conjunction with updated JS.  kench@'s suggestions are worth exploring since bamne@ has limited tooling experience here.
+
 2014-07-01
 ----------
 

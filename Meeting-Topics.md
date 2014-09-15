@@ -10,6 +10,10 @@ _Someday, kench@ will write a tool to generate the following section._
 
 ## Meeting Topics
 
+### 9/16/2014
+
+* _ADT-1_ - kench@ received a surprise package with an [ADT-1](http://developer.android.com/preview/tv/adt-1/index.html) from Google.  A weekend porting adventure led to a non-functional Concerto TV application (black screen).  He doesn't have bandwidth to fix this.  In addition, it would be nice to have a fully functional Concerto TV application that permits users to browse content.  This could be an RCOS project with significant impact.  If Android TV becomes a _de facto_ standard for "smart televisions", we've lowered the barrier to entry significantly.  **Open Questions:** Who wants to pick up Concerto for Android TV?  Who should kench@ ship the ADT-1 to?
+
 ### 9/2/2014
 * _Frontend JS Rewrite_ - kench@ is waiting for the new Frontend JS code to be checked in.  What's the status?
 * _Concerto for Chromecast_ - Concerto for Chromecast requires all device-side assets to be served from one central URL.  What's our plan for hosting this?  [kench@](https://github.com/kench) feels that the hosting approach we use for https://dl.concerto-signage.org (bamnet@ VPS generating GCS links, SPOF, no edge delivery) isn't appropriate here.  He strongly believes in using a CDN to serve these static assets for the best performance and reliability for users.

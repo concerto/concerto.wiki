@@ -5,14 +5,17 @@ _Someday, kench@ will write a tool to generate the following section._
 
 |Repository|Request ID|Description|Requester|Days Open|
 |---|---|---|---|---|
-|[concerto](https://github.com/concerto/concerto)|1107|[expose main frontend css path](https://github.com/concerto/concerto/pull/1107)|[simplysoft](https://github.com/simplysoft)|5|
-|[concerto-hardware](https://github.com/concerto/concerto-hardware)|23|[Introduce Tasks for Players](https://github.com/concerto/concerto-hardware/pull/23)|[simplysoft](https://github.com/simplysoft)|5|
+|[concerto](https://github.com/concerto/concerto)|1107|[expose main frontend css path](https://github.com/concerto/concerto/pull/1107)|[simplysoft](https://github.com/simplysoft)|22|
+
 
 ## Meeting Topics
 
 ### 9/16/2014
 
 * _ADT-1_ - kench@ received a surprise package with an [ADT-1](http://developer.android.com/preview/tv/adt-1/index.html) from Google.  A weekend porting adventure led to a non-functional Concerto TV application (black screen).  He doesn't have bandwidth to fix this.  In addition, it would be nice to have a fully functional Concerto TV application that permits users to browse content.  This could be an RCOS project with significant impact.  If Android TV becomes a _de facto_ standard for "smart televisions", we've lowered the barrier to entry significantly.  **Open Questions:** Who wants to pick up Concerto for Android TV?  Who should kench@ ship the ADT-1 to?
+* _Pull Request 1107_ - has been open for 22 days.  This needs to be picked up.  **Open Questions:** Who will review this?  How does it look?
+* _Frontend 2.0_ - bamnet@ has provided a [preview](https://bamnet.github.io/concerto-frontend/#baseURL=http://websrv5.brispace.net:20080&screenId=2) of the [FE2.0 codebase](https://github.com/bamnet/concerto-frontend).  Do send feedback.
+* _Rails 4 Migration_ - Our [Rails 4 branch](https://github.com/concerto/concerto/issues/1116) has 17 tracked test failures.  **Open Questions:** What's our strategy for tacking this?  Do we need to split out test cases to developers to fix?  Who wants to fix it?
 
 ### 9/2/2014
 * _Frontend JS Rewrite_ - kench@ is waiting for the new Frontend JS code to be checked in.  What's the status?

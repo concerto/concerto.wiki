@@ -2,6 +2,25 @@
 
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2014-09-16
+----------
+
+Haris - Totally has only 1 update.  Made progress on the website, needs some time with @brzaik to improve the responsiveness.  Then we have to go back and pull in all the old pages, etc.
+
+Kenley - Got an ADT-1 last week, confirmed that the Concerto app is broken when it loads.  Looks similiar to a known issue that we've seen before on certain Kindle Fire devices.
+
+Mike - Rolled out some Concerto bandshell updates a few weeks ago, working on the hardware and bandshell wiki so, in the near future, we have a standard vanilla player image which can handle the vast majority of deployment cases.  The tricky part here is how to track differences between the vanilla image we distribute and what admin's deploy (e.g. passwords).  You should check out the wiki's.
+
+Zach - As of the last half hour, he has been working on Unit Tests for the rails-4 branch.  We discuss some of the rails-4 testing issues here, including the content subclass / superclass default scope thing.
+
+Brian - Making a bunch of progress on the new frontend, joining the rails-4 fight, and a few backend tweaks to improve the frontend.
+
+We review the agenda items:
+* Haris will fix the Concerto Android App.
+* Pull request will be delayed pending new frontend.
+* Frontend 2.0 is making progress, need to be on the lookout for memory usage.
+* Rails 4 is making progress as well thanks to Zach and August.
+
 2014-09-02
 ----------
 

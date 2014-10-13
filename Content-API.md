@@ -1,5 +1,7 @@
 # Summary
 
+**Note: The Content API has not yet been implemented yet.**
+
 The Concerto Content API for Concerto 2.x provides a framework for facilitating programatic read-only access to the following public Concerto entities:
 
 * Feeds

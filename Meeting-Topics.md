@@ -5,7 +5,7 @@ _Someday, kench@ will write a tool to generate the following section._
 
 |Repository|Request ID|Description|Requester|Days Open|
 |---|---|---|---|---|
-|[concerto](https://github.com/concerto/concerto)|1107|[expose main frontend css path](https://github.com/concerto/concerto/pull/1107)|[simplysoft](https://github.com/simplysoft)|22|
+
 
 
 ## Meeting Topics

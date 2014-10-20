@@ -10,6 +10,10 @@ _Someday, kench@ will write a tool to generate the following section._
 
 ## Meeting Topics
 
+### 10/21/2014
+
+* _Release Sign Off Test Plan_ - How can we reduce the number of bugs shipped in a release by testing candidates before slapping on a tag and releasing it?  We've seen some [embarassing](https://github.com/concerto/concerto/issues/1134) bugs that have been shipped out in a release and **having a documented (AKA, it's in this wiki) test plan** that we follow **before cutting a release** would help reduce the number of issues that have come up.
+
 ### 9/16/2014
 
 * _ADT-1_ - kench@ received a surprise package with an [ADT-1](http://developer.android.com/preview/tv/adt-1/index.html) from Google.  A weekend porting adventure led to a non-functional Concerto TV application (black screen).  He doesn't have bandwidth to fix this.  In addition, it would be nice to have a fully functional Concerto TV application that permits users to browse content.  This could be an RCOS project with significant impact.  If Android TV becomes a _de facto_ standard for "smart televisions", we've lowered the barrier to entry significantly.  **Open Questions:** Who wants to pick up Concerto for Android TV?  Who should kench@ ship the ADT-1 to?

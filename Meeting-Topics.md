@@ -13,6 +13,7 @@ _Someday, kench@ will write a tool to generate the following section._
 ### 10/21/2014
 
 * _Release Sign Off Test Plan_ - How can we reduce the number of bugs shipped in a release by testing candidates before slapping on a tag and releasing it?  We've seen some [embarassing](https://github.com/concerto/concerto/issues/1134) bugs that have been shipped out in a release and **having a documented (AKA, it's in this wiki) test plan** that we follow **before cutting a release** would help reduce the number of issues that have come up.
+* _ADT-1 Redux_ - Ken got another ADT-1 in the mail today.  What shall we do?
 
 ### 9/16/2014
 

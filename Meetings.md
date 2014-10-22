@@ -2,6 +2,19 @@
 
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2014-10-21
+----------
+August - Mostly working on release management and the asset bug (2.2.1).  Taking a closer look at the debian image, which breaks imagemagick badly and rmagick is broken.  For now we'll hold off on debian updates.
+
+Gabe - The memory leaks are still a thing.  Needs to investigate an issue with on/off time.  Search and resubmission are a work in progress.
+
+Kenley - No updates.  Has another ADT-1, which is clearly a sign that he should write an Android app.  Suggests an RCOS project to improve the mobile apps or chromecast support.
+
+Zach - A few small tweaks lately.
+
+Brian - 1) Frontend 2) Content API 3) Bug fixes + Tests.
+
+
 2014-09-16
 ----------
 

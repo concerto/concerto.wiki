@@ -5,6 +5,7 @@ _Docker images for Concerto are still a work-in-progress.  Nothing in this docum
 The latest Concerto image from GitHub is available in the Docker Registry.  Pull and run it using the following commands:
 
 `docker pull concerto/concerto-base`
+
 `docker run -d -p 8080:80 concerto/concerto-base:unstable`
 
 # Notes

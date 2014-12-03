@@ -2,6 +2,20 @@
 
 Look for a hangout from [Brian Michalski](https://plus.google.com/117988881056523353379) on Google+, email him if you don't see it _or_ join #concerto-dev on freenode (if the hangout doesn't work).
 
+2014-12-02
+----------
+Secret meetings were discussed at length.
+
+August - Mostly watching issues on the mailing list and thinking about the 2.3 release coming up.  Released 2.2.2 a few weeks ago which includes a small set of features and bug reports.  The goal for 2.3 is to improve the frontend, Gabe has found the existing frontend doesn't deploy at all but the new web component based ones seems to be working well.  The debian <-> rmagick <-> imagemagick war seems to have died down so these problems should be going away soon.  Every once in a while a crazy Concerto 1 user writes in with something.
+
+Kenley - Nothing exciting to report, has a new phone.
+
+Mike - Nothing to report this week either, does not have a new phone but has a new screen protector.
+
+Zach - Went to MA and his phone battery life improved.  Rails 4.2 RC came out on Friday, he has updated a branch (in theory) with this change.  Looking into some datetime formatting issues.  Will look into upgrading to lollipop.
+
+Brian - Need to migrate additional content type to the new frontend.
+
 2014-10-21
 ----------
 August - Mostly working on release management and the asset bug (2.2.1).  Taking a closer look at the debian image, which breaks imagemagick badly and rmagick is broken.  For now we'll hold off on debian updates.

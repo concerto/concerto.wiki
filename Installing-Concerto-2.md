@@ -6,9 +6,7 @@ Concerto can be installed via several methods
 
 * Virtual Machine Image: A total turnkey Concerto server inside a VM image. Simply download one of the images (VirtualBox, Xen, and Hyper-V images are available) and run it in any compatible VM software (such as VirtualBox) and log in via ssh to go through a simple setup procedure. All packages, configurations, and dependencies are already set up.
 
-* Installation Script: This script will only attempt to install and configure Concerto (and will bundle the gems inside of the Concerto directory - so as not to interfere with system-wide gems). It is more portable than the Debian package and will work on a wide variety of *nix systems without making very many assumptions about what may be running.
-
-* Manual Installation: Download the latest stable build of Concerto and build and install Concerto and its dependencies. No database configuration is necessary - as Concerto performs that upon startup.
+* Installation from Source: Download the latest stable build of Concerto and build and install Concerto and its dependencies.
 
 * [Capistrano](https://github.com/capistrano/capistrano): Use the included capistrano script to deploy to your server.  This is for experienced capistrano users.  See the directions [here](https://github.com/concerto/concerto/wiki/Capistrano-Deployment).
 
@@ -53,15 +51,7 @@ VirtualBox Image: [http://dl.concerto-signage.org/concerto_server-2.0.0_Build1.o
 * Login using the credentials in the OVA file comments and follow the initial configuration scripts - which will set a proper root password and proper database credentials for Concerto (using randomized passwords).
 * Make any network-specific changes to /etc/apache2/sites-available/concerto and restart Apache if needed
 
-##Installing Concerto from Source Using Install Script:
-The install.rb script will install Concerto from source, optionally configure a MySQL database, show a sample Apache configuration, and run a bundle install (with the ```--path=vendor/bundle``` option to avoid interfering with system-wide gem installations).
-
-NB: The same core dependencies are required before using the install script as for the other methods. (On apt-compatible systems these are ruby1.9.1-full zlib1g-dev build-essential imagemagick librmagick-ruby libmagickcore-dev libmagickwand-dev nodejs libruby1.9.1 libsqlite3-dev libmysqlclient-dev libmysqlclient18 libxslt-dev)
-
-* Generic Linux/Mac: ```curl https://get.concerto-signage.org | ruby```
-* Generic Linux/Mac with MySQL: Download [https://get.concerto-signage.org/install.rb](https://get.concerto-signage.org/install.rb) and run it like this: ```ruby install.rb -d mysql```
-
-##Manual Installation:
+##Installing from Source:
 NB: Upon startup, Concerto will create and configure a SQLite database. If you wish to alter this, edit config/database.yml appropriately. 
 A sample MySQL database configuration file is provided in config/database.yml.mysql - it can replace config/database.yml when edited.
 Upon its next startup, Concerto will populate whatever database you've specified.

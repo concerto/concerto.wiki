@@ -71,4 +71,20 @@ Prerequisites: As above, make sure you have Ruby, RubyGems, Bundler, ImageMagick
 
 ## Post Installation Tasks
 
-1. Start (or restart) Concerto background services.   Check for a ruby process owned by your web server user running clockwork
+1. Start (or restart) Concerto background services.   Check for a ruby process owned by your web server user running clockwork.
+
+### Optional
+
+If you like to have your logs rotated, you can add this (tweaked to your specific environment) to your /etc/logrotate.d directory-- I called my file `concerto`.
+
+```
+/usr/share/concerto/log/*.log {
+	create www-data www-data
+	su www-data www-data
+	missingok
+	compress
+	daily
+	dateext
+	rotate 30
+}
+```

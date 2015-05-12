@@ -6,7 +6,7 @@ Concerto can be installed via several methods
 
 * Virtual Machine Image: A total turnkey Concerto server inside a VM image. Simply download one of the images (VirtualBox, Xen, and Hyper-V images are available) and run it in any compatible VM software (such as VirtualBox) and log in via ssh to go through a simple setup procedure. All packages, configurations, and dependencies are already set up.
 
-* Installation from Source: Download the latest stable build of Concerto and build and install Concerto and its dependencies.
+* Installation from Source: Download the latest stable build of Concerto and build and install Concerto and its dependencies. Concerto requires a *nix-like operating system and has not been shown to work in any Windows environment.
 
 * [Capistrano](https://github.com/capistrano/capistrano): Use the included capistrano script to deploy to your server.  This is for experienced capistrano users.  See the directions [here](https://github.com/concerto/concerto/wiki/Capistrano-Deployment).
 
@@ -44,7 +44,7 @@ The more lightweight Concerto package (````concerto-lite````) will make relative
 ##Virtual Server Image (VirtualBox, VMWare, et. al.)
 The virtual server image contains a full-stack installation of the Concerto webserver with all components pre-configured. The default username is concerto and the password is truc9awr. Users are prompted to change this at first logon.
 
-VirtualBox Image: [http://dl.concerto-signage.org/concerto_server-2.0.0_Build1.ova](http://dl.concerto-signage.org/concerto_server-2.0.0_Build1.ova)
+VirtualBox Image: [http://dl.concerto-signage.org/concerto_server.ova](http://dl.concerto-signage.org/concerto_server.ova)
 
 * Download the appropriate VM image
 * Load it into your VM tool of choice
@@ -63,7 +63,11 @@ Prerequisites: As above, make sure you have Ruby, RubyGems, Bundler, ImageMagick
 
 1. ````git clone https://github.com/concerto/concerto.git````
 2. ````cd concerto````
-3. ````bundle install or bundle install --path vendor/bundle```` if you don't wish to install all of the Gem dependencies of Concerto/Rails globally (there are just over 115 of them). 
+3. When Concerto is started up, it will by default execute the following commands:
+ ````bundle install --path vendor/bundle````
+ ````bundle exec rake db:migrate````
+ ````bundle exec rake db:seed````
+However, they may also be run manually and automatic migration and bundle installation can be disabled in config/concerto.yml.
 4. Set up the appropriate webserver configuration (VHosts such as the one [here](https://github.com/concerto/concerto-debian/blob/master/concerto_full/etc/apache2/sites-available/concerto.conf)) (and restart for it to take effect) or simply type bundle exec rails server on the command line to get a quick development environment running (on localhost port 3000). Make sure that the permissions on the concerto directory allow the webserver user (generally www-data) access.
 5. If in production mode, run ````RAILS_ENV=production be rake assets:precompile````
 6. Install startup script by copying concerto-init.d to /etc/init.d/concerto and running update-rc.d concerto defaults

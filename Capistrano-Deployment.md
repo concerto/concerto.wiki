@@ -11,4 +11,9 @@ group :development do
 end
 ```
 
-By default cap deploys the latest release, however you can specify which branch you want, just specify it as a parameter: `cap -S branch="master" deploy`.
+By default cap deploys the latest release, however you can specify which branch you want, just specify it as an environment variable: `BRANCH=master cap production deploy`.
+
+In addition, you'll need to grant your deploy user sudo permissions by adding the following to a file in the /etc/sudoers.d directory.
+```
+deploy ALL=(ALL) NOPASSWD:/usr/bin/unlink, /usr/sbin/update-rc.d, /usr/bin/whoami, /usr/bin/env, /bin/sh
+```

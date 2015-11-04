@@ -1,3 +1,0 @@
-"Here is a PDF for the schema as of the 0.0.3.BravoChicken release.":https://github.com/concerto/concerto/blob/master/doc/db_schema.pdf?raw=true "And here is the raw MySql Workbench Diagram File":https://github.com/concerto/concerto/blob/master/doc/db_schema.mwb?raw=true
-
-!https://github.com/concerto/concerto/raw/master/doc/db_schema.jpg!

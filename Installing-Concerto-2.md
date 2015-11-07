@@ -62,15 +62,24 @@ Prerequisites: As above, make sure you have Ruby, RubyGems, Bundler, ImageMagick
 2. [For Apache & Passenger]: sudo apt-get install apache2-mpm-worker libcurl4-openssl-dev libssl-dev zlib1g-dev apache2-prefork-dev libapr1-dev libaprutil1-dev;sudo gem install passenger; sudo /usr/local/bin/passenger-install-apache2-module;
 
 1. ````git clone https://github.com/concerto/concerto.git````
+
 2. ````cd concerto````
+
 3. When Concerto is started up, it will by default execute the following commands:
  ````bundle install --path vendor/bundle````
  ````bundle exec rake db:migrate````
  ````bundle exec rake db:seed````
 However, they may also be run manually and automatic migration and bundle installation can be disabled in config/concerto.yml.
+
 4. Set up the appropriate webserver configuration (VHosts such as the one [here](https://github.com/concerto/concerto-debian/blob/master/concerto_full/etc/apache2/sites-available/concerto.conf)) (and restart for it to take effect) or simply type bundle exec rails server on the command line to get a quick development environment running (on localhost port 3000). Make sure that the permissions on the concerto directory allow the webserver user (generally www-data) access.
-5. If in production mode, run ````RAILS_ENV=production be rake assets:precompile````
+
+5. If in production mode (recommended), you will need to precompile static assets:
+  * For most environments, run ````RAILS_ENV=production bundle exec rake assets:precompile````
+  * When deployed to a sub-url (e.g., https://example.com/concerto/), run
+  ````bundle exec rake assets:precompile RAILS_ENV=production RAILS_RELATIVE_URL_ROOT="/concerto"````
+
 6. Install startup script by copying concerto-init.d to /etc/init.d/concerto and running update-rc.d concerto defaults
+
 7. Go the the Concerto URL to setup the initial admin user.
 
 ## Post Installation Tasks

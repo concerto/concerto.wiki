@@ -25,6 +25,10 @@ There are not many hooks in Concerto yet, but we will be adding them in places w
 * `:sidebar` view hook - takes place in the `templates#show` view and inserts code into the right-hand sidebar.
 * `:template_details` view hook - takes place in the `template#show` view and inserts code into the bottom area under the author details.
 
+## Dynamic Content Model
+
+* `:alter_content` hook - takes place in the refresh_content method and is used when a plugin needs to alter the dynamically generated content.   For example, the concerto_content_scheduling plugin needed to make sure that the schedule that was specified for the parent RSS item applied to all of the children RSS items, so it sets the extra data config item "schedule_info" on each child item.  The newly built content that is being iterated through is available in @content and the attributes to be assigned to the new child content item are in @new_attributes.
+
 ## Subscription Model
 
 * `:filter_contents` hook - takes place in the contents method and is used when a plugin has a need to influence the contents that are returned for a subscription (perhaps to alter what type of contents are returned to the frontend for a specific subscription).

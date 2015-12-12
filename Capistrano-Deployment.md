@@ -18,3 +18,5 @@ In addition, you'll need to grant your deploy user sudo permissions by adding th
 Defaults:deploy env_keep+=RAILS_RELATIVE_URL_ROOT
 deploy ALL=(ALL) NOPASSWD:/usr/bin/unlink, /usr/sbin/update-rc.d, /usr/bin/whoami, /usr/bin/env, /bin/sh
 ```
+
+I had to install those gems above, manually.  And you'll also need to make sure that your database.yml and concerto.yml files are in the shared/config directory on your server.

@@ -1,17 +1,29 @@
-Templates are a way of skinning your screens.  Templates are packaged into zip files and must include a background image and an XML descriptor file.  Templates may also include a css stylesheet.  The names of the files within the package are not important-- it's the file extension that is used to identify which file is which.
+Templates are a way of skinning your screens.  Templates are packaged into zip files and must include a background image and an XML descriptor file.  Templates may also include a CSS stylesheet.  The names of the files within the package are not important-- it's the file extension that is used to identify which file is which.
 
-# CSS 
-## Selectors for the Screen
-The outermost container for a screen is `div.screen`.  It includes, another `div.screen` which is styled with `width:100%, height:100%; position: relative;`.
+# CSS
+The frontend screen is rendered with some custom elements.  The hierarchy is as follows.
 
-Next is the `div.template` which is also styled at 100% by 100% and includes the background image of the template.  The template div contains a `div.position` for each position defined in the template.  These are styled with absolute positioning and any overflow is hidden.
+```
+body
+ concerto-screen
+   div.template
+     div.position
+       concerto-field
+         concerto-graphic|concerto-ticker|concerto-htmltext|concerto-client-time
+```
 
-Within each position div is the `div.field` for the field that the position contains.  These are styled at 100% by 100%.  The content of the fields vary over time as the content is displayed or refreshed.
+- The _div.template_ element also includes a style attribute that specifies the background image.
+- The _div.position_ element is repeated for each position in the template and includes a style attribute that specifies the location (top, left, width, and height) of the position.
+- The _concerto-field_ element contains one of the specific concerto content custom elements.
+- The _concerto-graphic_ element contains an _img#graphic_.
+- The _concerto-ticker_ element contains a _div.ticker_.
+- The _concerto-htmltext_ element contains a _div.htmltext_.
+- The _concerto-client-time_ element contains a _div.clientTime_.
 
-Each content item is contained within a div with a class name of the type (or kind) of content being rendered: `ticker`, `htmltext`, `clienttime`, `graphic`.  The style defined for each field in the template descriptor is applied to these divs.
+And you can, of course, view the page source of a screen to see exactly how your template renders and figure out what selectors you would need to customize it with CSS.
 
 ##  Fonts
-You may include fonts (such as google fonts) in your css file using the import rule, like so.  You should not specify the protocol in the url.  These import statements should occur before any styling directive.
+You may include fonts (such as google fonts) in your CSS file using the import rule, like so.  You should not specify the protocol in the url.  These import statements should occur before any styling directive.
 
 ```
 @import url(//fonts.googleapis.com/css?family=Exo+2);
@@ -25,7 +37,7 @@ You may include fonts (such as google fonts) in your css file using the import r
 ```
 
 # Template Descriptor File XML
-Here's a descriptor file for sample template.
+Here's a descriptor file for the Sample Template.
 
 ```
 <?xml version="1.0"?>
@@ -78,4 +90,4 @@ Style to be applied to the field's content when rendered within the template.  A
 #### left, top, width, height
 Positioning for the field with the top left being 0, 0 and the bottom, right being 1, 1.  Decimal/Float.
 
-A template may be imported by specifying a package (a zip file containing one image for the background, and an xml descriptor file) or by specifying an image file and a descriptor file.
+A template may be imported by specifying a package or it can be created from scratch.  You can create a new template from scratch by going to Screens, View All Templates and then New Template and then the Create from Scratch tab.  Once you create a template from scratch, you'll need to specify the position information for each position in the template.

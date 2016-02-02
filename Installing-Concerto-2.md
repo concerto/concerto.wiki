@@ -88,7 +88,7 @@ However, they may also be run manually and automatic migration and bundle instal
 
 ### Optional
 
-If you like to have your logs rotated, you can add this (tweaked to your specific environment) to your /etc/logrotate.d directory-- I called my file `concerto`.
+If you like to have your logs rotated, you can add this (tweaked to your specific environment) to your /etc/logrotate.d directory.  See also:  https://gorails.com/guides/rotating-rails-production-logs-with-logrotate
 
 ```
 /usr/share/concerto/log/*.log {

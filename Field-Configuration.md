@@ -22,7 +22,7 @@ Fields can be configured on a per-screen basis under `manage subscriptions`.  Th
 * slide-from-left-animation 
 * slide-from-right-animation 
 * replace (default)
-* transform (synonymous with 'replace')
+* transform-animation (synonymous with 'replace')
 
 **time_format** specifies the date and time format for the Time field.  The format specifier characters can be found [here](http://momentjs.com/docs/#/displaying/format/)
 

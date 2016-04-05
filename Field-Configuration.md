@@ -10,7 +10,7 @@ Fields can be configured on a per-screen basis under `manage subscriptions`.  Th
 * BaseShuffle - a non-weighted, non-shuffled ordering of content.  Content will be sequentially displayed in the order in which it was added within each subscribed feed.
 * WeightedShuffle (default) - content will be weighted (as specified in the subscriptions) and randomly shuffled. 
 
-**entry_transition** and **exit_transition** specify the transition effect for the content. Possible values are:  
+**entry_transition** and **exit_transition** specify the transition effect for the content. Animations included from Polymer's [neon-animation component](https://github.com/PolymerElements/neon-animation#included-animations). Possible values are:  
 * fade-in-animation 
 * fade-out-animation 
 * scale-down-animation 

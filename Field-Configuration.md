@@ -10,10 +10,19 @@ Fields can be configured on a per-screen basis under `manage subscriptions`.  Th
 * BaseShuffle - a non-weighted, non-shuffled ordering of content.  Content will be sequentially displayed in the order in which it was added within each subscribed feed.
 * WeightedShuffle (default) - content will be weighted (as specified in the subscriptions) and randomly shuffled. 
 
-**transition** specifies the transition effect for the content. Possible values are:  
-* slide 
-* replace
-* fade (default)
+**entry_transition** and **exit_transition** specify the transition effect for the content. Possible values are:  
+* fade-in-animation 
+* fade-out-animation 
+* scale-down-animation 
+* scale-up-animation 
+* slide-down-animation 
+* slide-up-animation 
+* slide-left-animation 
+* slide-right-animation 
+* slide-from-left-animation 
+* slide-from-right-animation 
+* replace (default)
+* transform (synonymous with 'replace')
 
 **time_format** specifies the date and time format for the Time field.  The format specifier characters can be found [here](http://momentjs.com/docs/#/displaying/format/)
 

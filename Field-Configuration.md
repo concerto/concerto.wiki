@@ -26,4 +26,10 @@ Fields can be configured on a per-screen basis under `manage subscriptions`.  Th
 
 **time_format** specifies the date and time format for the Time field.  The format specifier characters can be found [here](http://momentjs.com/docs/#/displaying/format/)
 
+Its worth noting that the formatting string can include non-formatting elements that are escaped using square brackets [].  This allows you to define custom CSS formatting, line breaks, etc such as the following:
+
+`[<div class=clientTime-date>]DD/MM[</div><div class=clientTime-time>]HH:mm[</div>]`
+
+You can then define custom CSS attributes in your template's CSS file or use any other in-line formatting that is desired.
+
 **url_parms** specifies any additional url parameters.  Currently this only applies to the concerto-remote-video content.  Do not include the leading parameter indicator of ? or & for the first parameter.  An example that indicates video should be sent at small/240p quality would be a value of `vq=small`.

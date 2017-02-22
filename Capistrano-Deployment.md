@@ -8,8 +8,6 @@ group :development do
   gem "capistrano-rails"
   gem "capistrano-passenger"
   gem "capistrano-rvm"
-  gem 'capistrano3-delayed-job'
-  gem 'capistrano-clockwork'
 end
 ```
 

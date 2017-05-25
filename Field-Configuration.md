@@ -8,6 +8,8 @@ Fields can be configured on a per-screen basis under `manage subscriptions`.  Th
 * BaseShuffle - a non-weighted, non-shuffled ordering of content.  Content will be sequentially displayed in the order in which it was added within each subscribed feed.
 * WeightedShuffle (default) - content will be weighted (as specified in the subscriptions) and randomly shuffled. 
 
+**disable_text_autosize** if set to 1 (checked) then autosizing will not occur on text/ticker content for the field.  See also max_text_autosize.
+
 **entry_transition** and **exit_transition** specify the transition effect for the content. Animations included from Polymer's [neon-animation component](https://github.com/PolymerElements/neon-animation#included-animations). Possible values are:  
 * fade-in-animation 
 * fade-out-animation 
@@ -21,6 +23,8 @@ Fields can be configured on a per-screen basis under `manage subscriptions`.  Th
 * slide-from-right-animation 
 * replace (default)
 * transform-animation (synonymous with 'replace')
+
+**max_text_autosize** the maximum font size in pixels that the font is allowed to grow to when autosizing for text/ticker fields.  This is an integer value.  The default is 200.  See also disable_text_autosize.
 
 **repeat_content** specifies whether or not the frontend should attempt to reload content if it is the same as what is currently displayed.  The default value, if not specified, is "Suppress".  To enable the frontend to reload the same piece of content (as opposed to just leaving it on the screen for another duration) set this value to "Reload".
 

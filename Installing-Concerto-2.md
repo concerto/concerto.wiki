@@ -1,6 +1,6 @@
-#Concerto 2 Digital Signage System
+# Concerto 2 Digital Signage System
 
-##Choosing an installation method
+## Choosing an installation method
 Concerto can be installed via several methods
 * Debian Package: By far the easiest method of installation on an APT-based Linux system. This will install the latest stable Concerto build and get things up and running quickly. But it does make a number of assumptions about your use of Apache, ruby, and rubygems - and choices made based on that may not be suitable for all users. See the details below.
 
@@ -10,7 +10,7 @@ Concerto can be installed via several methods
 
 * [Capistrano](https://github.com/capistrano/capistrano): Use the included capistrano script to deploy to your server.  This is for experienced capistrano users.  See the directions [here](https://github.com/concerto/concerto/wiki/Capistrano-Deployment).
 
-##Prerequisites
+## Prerequisites
 In general, Concerto 2 requires a webserver capable of serving Ruby on Rails applications and a recent version of Ruby, ImageMagick, RubyGems, and the Bundler gem to get started. Its many other requirements are satisfied through installing the gems specified in the Gemfile via Bundler. Depending on your installation method, much of this may be done for you. Some requirements of note:
 
 * A webserver (Apache 2 is highly recommended for this and Concerto provides VHost configurations for Apache to make this as simple as possible)
@@ -23,18 +23,18 @@ In general, Concerto 2 requires a webserver capable of serving Ruby on Rails app
 
 * Delayed Job is used to process certain long-running tasks asynchronously. It will be installed with all the other Concerto gems and run in the background unless disabled in the Dashboard.
 
-##Concerto Debian Packages
-###APT(Debian/Ubuntu) Full Concerto Package:
+## Concerto Debian Packages
+### APT(Debian/Ubuntu) Full Concerto Package:
 The full concerto package (````concerto-full````) will closely replicate the setup of the server virtual image. It includes Imagemagick, Ruby 1.9, the MySQL client libraries, Apache2, and all the required libraries for Passenger (though Passenger itself will be installed outside of Debian (as the repository version is generally horribly outdated). The package drops the Concerto source code in /usr/share/concerto and then performs a few post-install tasks:
 * Installation of global gem dependencies listed below
 * Compilation of Passenger Apache extensions
 * bundle install in the vendor/bundle directory of Concerto
 * Creation of sqlite-based database.yml in the Concerto config directory
 
-###APT(Debian/Ubuntu) Lite Concerto Package:
+### APT(Debian/Ubuntu) Lite Concerto Package:
 The more lightweight Concerto package (````concerto-lite````) will make relatively few assumptions about a system's setup. It requires ImageMagick, Ruby 1.9, the MySQL client libraries and the associated ruby bindings.
 
-###Installing Concerto as a Debian Package:
+### Installing Concerto as a Debian Package:
 * Install curl using: ````sudo apt-get install curl````
 * Add Concerto repository using: ````curl get.concerto-signage.org/add_repo.sh | sh````
 NOTE: The file "add_repo.sh" is missconfigured, because of a Typo in the echo part for generating repo.file.
@@ -43,7 +43,7 @@ NOTE: The file "add_repo.sh" is missconfigured, because of a Typo in the echo pa
 * Configure Concerto Vhost in ````/etc/apache2/sites-available/concerto```` as needed
 * Active Concerto VHost: ````sudo a2ensite concerto && sudo apache2ctl restart```` (making sure that any conflicting vhosts such as the default are disabled: ````sudo a2dissite 000-default````)
 
-##Virtual Server Image (VirtualBox, VMWare, et. al.)
+## Virtual Server Image (VirtualBox, VMWare, et. al.)
 The virtual server image contains a full-stack installation of the Concerto webserver with all components pre-configured. The default username is concerto and the password is truc9awr. Users are prompted to change this at first logon.
 
 VirtualBox Image: [http://dl.concerto-signage.org/concerto_server.ova](http://dl.concerto-signage.org/concerto_server.ova)
@@ -53,7 +53,7 @@ VirtualBox Image: [http://dl.concerto-signage.org/concerto_server.ova](http://dl
 * Login using the credentials in the OVA file comments and follow the initial configuration scripts - which will set a proper root password and proper database credentials for Concerto (using randomized passwords).
 * Make any network-specific changes to /etc/apache2/sites-available/concerto and restart Apache if needed
 
-##Installing from Source:
+## Installing from Source:
 NB: Upon startup, Concerto will create and configure a SQLite database. If you wish to alter this, edit config/database.yml appropriately. 
 A sample MySQL database configuration file is provided in config/database.yml.mysql - it can replace config/database.yml when edited.
 Upon its next startup, Concerto will populate whatever database you've specified.

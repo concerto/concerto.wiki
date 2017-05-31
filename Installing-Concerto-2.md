@@ -88,7 +88,7 @@ However, they may also be run manually and automatic migration and bundle instal
 
 1. Start (or restart) Concerto background services.   Check for a ruby process owned by your web server user running clockwork.
 
-### Optional
+### Rotating Logs
 
 If you like to have your logs rotated, you can add this (tweaked to your specific environment) to your /etc/logrotate.d directory.  See also:  https://gorails.com/guides/rotating-rails-production-logs-with-logrotate
 
@@ -103,3 +103,14 @@ If you like to have your logs rotated, you can add this (tweaked to your specifi
 	rotate 30
 }
 ```
+
+### Running in an Isolated Network
+
+If you want to run your Concerto installation in a subnet isolated from the internet then you will need to do the following.  Local RSS feed and IFrame content will still work (from sources inside your network), but weather obviously wont work.
+
+* Get your server up and working while connected to the internet.  You must be running at least version 2.3.5 (PR #1413 and PR #1414). 
+* Change the "notify developers of errors" setting to false/unchecked under System settings.
+* Change the `automatic_bundle_installation` and `airbrake_enabled_initially` settings to `false` in the concerto.yml file in the config directory.
+* Isolate your network from the internet, restart your concerto website and services.
+* If you've installed additional concerto plugins then test them to make sure they still work.
+* Add content and screens as needed.  The concerto player works fine.

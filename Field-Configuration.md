@@ -33,7 +33,7 @@ PriorityShuffle can be used, together with the [Concerto Content Scheduling](htt
 
 **repeat_content** specifies whether or not the frontend should attempt to reload content if it is the same as what is currently displayed.  The default value, if not specified, is "Suppress".  To enable the frontend to reload the same piece of content (as opposed to just leaving it on the screen for another duration) set this value to "Reload".
 
-**time_format** specifies the date and time format for the Time field.  The format specifier characters can be found [here](http://momentjs.com/docs/#/displaying/format/)
+**time_format** specifies the date and time format for the Time field.  The format specifier characters can be found [here](http://momentjs.com/docs/#/displaying/format/). We don't recommend displaying the "seconds" part of the Time field (any field with s or S) since its not updated on a per-second interval and will jump every 10-15 seconds.
 
 Its worth noting that the formatting string can include non-formatting elements that are escaped using square brackets [].  This allows you to define custom CSS formatting, line breaks, etc such as the following:
 

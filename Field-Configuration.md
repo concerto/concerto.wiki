@@ -7,6 +7,11 @@ Fields can be configured on a per-screen basis under `manage subscriptions`.  Th
 **shuffler** specifies the shuffle algorithm to use for the fields content.  The default shuffle is a weighted shuffle, if no value is specified.  If a value is specified that does not correspond to an existing shuffle class, then it will fall back to the base shuffle.  Possible values are:
 * BaseShuffle - a non-weighted, non-shuffled ordering of content.  Content will be sequentially displayed in the order in which it was added within each subscribed feed.
 * WeightedShuffle (default) - content will be weighted (as specified in the subscriptions) and randomly shuffled. 
+* PriorityShuffle  - is a "strict priority" shuffler where content is shown prioritized. The content weight is used as the priority, so a feed with higher weight will be shown exclusively over feeds of lower weights (priorities). 
+
+The use for PriorityShuffle means that even if a single item exists on a higher priority feed, then this item will be shown exclusively for the field. It was designed to be used for temporary announcements for example taking over a certain field without having to un-schedule other content. If two or more feeds have the same priority, the content of all of those feeds will be shown randomly just like WeightedShuffle does.  For example, a single field can have three feeds, one with weight 5 (lets call the feed "breaking announcements"), one with 3 ("Regular content") and one with 1 ("Filler feed"). If any content is added (and scheduled to be displayed) for the "Breaking Announcements" feed, only those items will display. The moment those items are no longer scheduled, then the "Regular content" is shown.. and if no content is scheduled there, only then will the "Filler feed" be shown.
+
+PriorityShuffle can be used, together with the [Concerto Content Scheduling](https://github.com/concerto-addons/concerto_content_scheduling) plugin to, for example, show ONLY the cafeteria's menu during lunch-time (By putting the lunch menu on a higher weight feed) and then resume to regular content at other times.
 
 **disable_text_autosize** if set to 1 (checked) then autosizing will not occur on text/ticker content for the field.  See also max_text_autosize.
 

@@ -36,11 +36,9 @@ The more lightweight Concerto package (````concerto-lite````) will make relative
 
 ### Installing Concerto as a Debian Package:
 * Install curl using: ````sudo apt-get install curl````
-* Add Concerto repository using: ````curl get.concerto-signage.org/add_repo.sh | sh````
-NOTE: The file "add_repo.sh" is missconfigured, because of a Typo in the echo part for generating repo.file.
-
+* Add Concerto repository using: ````curl -k get.concerto-signage.org/add_repo.sh | sh````
 * Install Concerto via APT: ````sudo apt-get install concerto-full```` (or concerto-lite)
-* Configure Concerto Vhost in ````/etc/apache2/sites-available/concerto```` as needed
+* Configure Concerto Vhost in ````/etc/apache2/sites-available/concerto```` as needed-- at the very least you need to make sure the ServerName entry matches your server's hostname
 * Active Concerto VHost: ````sudo a2ensite concerto && sudo apache2ctl restart```` (making sure that any conflicting vhosts such as the default are disabled: ````sudo a2dissite 000-default````)
 
 ## Virtual Server Image (VirtualBox, VMWare, et. al.)

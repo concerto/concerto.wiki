@@ -1,4 +1,4 @@
-*Concerto 2* is the next generation Concerto digital signage system. The project is still in the early stages of development, so if you're interested in helping to make it even better than the original Concerto software, stick around. The links below should get you started.
+*Concerto 2* is the next generation Concerto digital signage system.  Concerto is reasonably mature at this point, but if you're interested in helping to make it even better, this is the place to be.
 
 For information on Concerto V1 (the stable, PHP-based version of the platform), take a look at "concerto-signage.org":http://www.concerto-signage.org. Another great resource for help with Concerto V1 is the "FAQ":https://github.com/concerto/concerto_v1/wiki/FAQ  right here on GitHub.
 
@@ -6,6 +6,7 @@ h2. Getting Started Resources
 
 * [[Installation Guide|Installing-Concerto-2]]
 * [[Migrating from V1|Importing-from-V1]]
+* [[User Manual|Concerto 2 User Manual]] - WIP
 
 h2. Concerto 2 Development Resources
 

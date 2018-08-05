@@ -1,4 +1,4 @@
-On this page, we're going to go over all the necessary work to have a Linux server set up to run the OVA virtual machine image in which Concerto is packaged.  
+On this page, we're going to go over all the necessary work to get a Linux server set up to run the OVA virtual machine image in which Concerto is packaged.  
 
 Yes, it's packaged a number of other ways, and you may well have reasons to install it that way for production use, but for your first install -- unless you do not have and cannot easily get a 64 bit machine that can reasonably run it as a virtual machine -- you really should install the VM, if for no other reason that it's much easier to do the base install and take a checkpoint to which you can revert when necessary, than to redo the install/VM creation.  If you don't really understand what that means, that's ok; we'll explain more as we go along.
 

@@ -4,7 +4,7 @@ It uses Ruby on Rails, Phusion Passenger, a webserver (usually Apache 2), and a 
 
 As is true with many large software systems these days, Concerto 2 is both available as a preconfigured Virtual Machine, and much much easier to install that way.  We *strongly* recommend that you do so for your first install, as it's much easier not to have to fight with the suspension and brakes while you're learning to drive.
 
-What is usually the most current tagged version of Concerto is available prepackaged as a .OVA VM package, and to run that, you'll need the appropriate tools installed on your target Linux machine.  
+What is usually the most current tagged version of Concerto is available prepackaged as a .OVA VM package, and to run that, you'll need the [[appropriate tools|Setting up Linux Virtualization]] installed on your target Linux machine.  
 
 You'll also need a machine that can do VT-x virtualization.  VT-d device virtualization is nice, but probably not necessary; most current machines that do one automatically do the other anyway.  These are generally knobs in your BIOS; we'll tell you how to find them when we get to that step in the install.
 

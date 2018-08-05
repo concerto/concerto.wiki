@@ -1,0 +1,1 @@
+On this page we'll explain how to get current virtualization running on current Linux OS installations.  Initially, that will be KVM and virt-manager on an LTS version of Ubuntu Linux.  This page will likely be expanded over time to cover other, and older, installs.

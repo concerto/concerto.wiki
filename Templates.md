@@ -1,4 +1,4 @@
-Templates are a way of skinning your screens.  Templates are packaged into zip files and must include a background image and an XML descriptor file.  Templates may also include a CSS stylesheet.  The names of the files within the package are not important-- it's the file extension that is used to identify which file is which.
+Templates are a way of skinning your screens.  Templates are packaged into zip files and must include a background image and an XML descriptor file.  Templates may also include a CSS stylesheet.  When you edit a template, there are two buttons under "New Background Image and/or Custom CSS".  You use one button to upload the css file and one for the image file-- doesn't matter which one.  The names of the files within the package are not important-- it's the file extension that is used to identify which file is which.
 
 # CSS
 The frontend screen is rendered with some custom elements.  The hierarchy is as follows.

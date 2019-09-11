@@ -40,7 +40,9 @@ After this package is installed, just browse to the server and you should be up 
 ### Lite Concerto Package
 The more lightweight Concerto package (`concerto-lite`) will make relatively few assumptions about a system's setup. It requires ImageMagick, NodeJS, Ruby, the MySQL client libraries and the associated ruby bindings.
 
-### Installing Concerto as a Debian Package:
+### Installing Concerto as a Debian Package
+This is assuming you are running as a non-root user that has sudo ability, on Debian 9 (stretch) or Ubuntu (xenial) or later.
+
 * Install curl: `sudo apt-get install curl`
 * Add Concerto repository and key: `curl -k get.concerto-signage.org/add_repo.sh | sh`
 * Install Concerto via APT: `sudo apt-get install concerto-full` (or concerto-lite)

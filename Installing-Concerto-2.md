@@ -69,7 +69,7 @@ Prerequisites: As above, make sure you have Ruby, RubyGems, Bundler, ImageMagick
 
 ```
 # install dependencies
-sudo apt-get install -y build-essential apt-transport-https libapache2-mod-passenger ruby2.3 ruby-dev libruby imagemagick ruby-rmagick libmagickcore-dev libmagickwand-dev libssl-dev zlib1g-dev libsqlite3-dev default-mysql-server default-mysql-client ruby-mysql2 default-libmysqlclient-dev apache2 libxslt1-dev nodejs git
+sudo apt-get install -y build-essential apt-transport-https libapache2-mod-passenger ruby-full ruby-dev libruby imagemagick ruby-rmagick libmagickcore-dev libmagickwand-dev libssl-dev zlib1g-dev libsqlite3-dev default-mysql-server libpq-dev default-mysql-client ruby-mysql2 default-libmysqlclient-dev apache2 libxslt1-dev nodejs git
 
 gem install bundler
 
@@ -93,7 +93,7 @@ bundle exec rake db:seed
 
 ```
 
-Next, set up the appropriate webserver configuration (VHosts such as the one [here](https://github.com/concerto/concerto-debian/blob/master/concerto_full/etc/apache2/sites-available/concerto.conf)) (and restart for it to take effect) or simply type bundle exec rails server on the command line to get a quick development environment running (on localhost port 3000). Make sure that the permissions on the concerto directory allow the webserver user (generally www-data) access.
+Next, set up the appropriate webserver configuration (VHosts such as the one [here](https://github.com/concerto/concerto-debian/blob/master/concerto_full/etc/apache2/sites-available/concerto.conf)) (and restart for it to take effect) or simply type `bundle exec rails server` on the command line to get a quick development environment running (on localhost port 3000). Make sure that the permissions on the concerto directory allow the webserver user (generally www-data) access.
 
 If in production mode (recommended), you will need to precompile static assets:
   * For most environments, run `RAILS_ENV=production bundle exec rake assets:precompile`
